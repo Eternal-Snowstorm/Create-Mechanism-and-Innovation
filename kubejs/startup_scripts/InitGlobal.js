@@ -89,7 +89,7 @@ let metals = {
 		t: 1060,
 		n: "v"
 	},
-	energized_superconductive_alloy: {
+	energized_superconductive: {
 		t: 2048,
 		n: "c"
 	},
