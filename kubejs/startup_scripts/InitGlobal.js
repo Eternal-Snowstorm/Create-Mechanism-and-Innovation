@@ -37,7 +37,7 @@ let metals = {
 		t: 1024,
 		n: "c"
 	},
-	black_tungsten: {
+	black_tungsten_aloy: {
 		t: 3410,
 		n: "c"
 	},
