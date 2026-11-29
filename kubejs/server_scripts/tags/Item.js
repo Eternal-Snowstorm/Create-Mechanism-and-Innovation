@@ -926,8 +926,8 @@ ServerEvents.tags("item", (event) => {
 		.add("edenring:pulse_tree_crafting_table")
 		.add("edenring:brain_tree_crafting_table")
 
-		// 超导锭
-		event.get("forge:ingots/energized_superconductive")
+	// 超导锭
+	event.get("forge:ingots/energized_superconductive")
 		.add("neoecoae:energized_superconductive_ingot")
 
 	// 遍历粉碎矿石
