@@ -1,18 +1,18 @@
-filename = 'modernfix-forge-5.28.8-mc1.20.1.jar'
+filename = 'modernfix-forge-5.28.9-mc1.20.1.jar'
 name = 'ModernFix'
 side = 'server'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'modernfix-forge-5.28.8+mc1.20.1.jar'
+x-prismlauncher-version-number = 'modernfix-forge-5.28.9+mc1.20.1.jar'
 
 [download]
-hash = 'cd3f8766aeb138e344a752ac6479f98980344464'
+hash = '3bc9424f39067142bea6852c33cd6e88d8e9adf9'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9791665
+file-id = 9861334
 project-id = 790626

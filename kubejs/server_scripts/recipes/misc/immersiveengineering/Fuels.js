@@ -8,6 +8,12 @@ ServerEvents.recipes((event) => {
 	addFuel("forge:diesel", 2113)
 	addFuel("tconstruct:blazing_blood", 2638)
 
+	/**
+	 * 
+	 * @param {Special.FluidTag} tag 
+	 * @param {number} temperature 
+	 * @returns 
+	 */
 	function addFuel(tag, temperature) {
 		return event.custom({
 			type: "immersiveengineering:generator_fuel",
