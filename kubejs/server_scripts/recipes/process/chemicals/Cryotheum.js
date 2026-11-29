@@ -10,6 +10,7 @@ ServerEvents.recipes((event) => {
 			"2x ae2:charged_certus_quartz_crystal"
 		])
 		.energy(4000)
+		.processingTicks(1)
 		.id("neoecoae:integrated_working_station/cryotheum_solution")
 
 	neoecoae.integrated_working_station()
@@ -19,4 +20,5 @@ ServerEvents.recipes((event) => {
 			"4x neoecoae:cryotheum"
 		])
 		.energy(4000)
+		.processingTicks(1)
 })
