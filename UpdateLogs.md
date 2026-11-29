@@ -1007,7 +1007,6 @@
  - `Masterful Machinary`
  - `AAE`
  - `信雅互联`
- - `continuity-3.0.0+1.20.1.forge`
  - `齿轮与麦穗`
  - `晶莹剔透`
  - `CustomMachinery`
