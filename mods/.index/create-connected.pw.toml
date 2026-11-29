@@ -1,25 +1,25 @@
-filename = 'create_connected-1.2.3-mc1.20.1-all.jar'
+filename = 'create_connected-1.2.4-mc1.20.1-all.jar'
 name = 'Create: Connected'
-side = ''
+side = 'server'
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'create_connected 1.2.3-mc1.20.1'
+x-prismlauncher-version-number = 'create_connected 1.2.4-mc1.20.1'
 
 [download]
-hash = '98b4a41c452476496713df16ce4d52fc9f476508'
+hash = '063c79dae9a12be3e6f1b5abee6e8b625b8b0f0d'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8290615
+file-id = 9869508
 project-id = 947914
-
-[[x-prismlauncher-dependencies]]
-addonId = '328085'
-type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = '238222'
 type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'

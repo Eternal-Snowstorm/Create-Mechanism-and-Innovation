@@ -1,25 +1,25 @@
-filename = 'jei-1.20.1-forge-15.75.0.243.jar'
+filename = 'jei-1.20.1-forge-15.75.0.244.jar'
 name = 'Just Enough Items'
 side = 'server'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '15.75.0.243 for Forge 1.20.1'
+x-prismlauncher-version-number = '15.75.0.244 for Forge 1.20.1'
 
 [download]
-hash = 'e0a97aaf1b4c8a3abd011ebac10e82c8c1f7e3ce'
+hash = 'b937806f542099faf1b8df9b88ab425158a55183'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9827054
+file-id = 9882487
 project-id = 238222
-
-[[x-prismlauncher-dependencies]]
-addonId = '1700987'
-type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '1689768'
 type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1700987'
+type = 'OPTIONAL'
