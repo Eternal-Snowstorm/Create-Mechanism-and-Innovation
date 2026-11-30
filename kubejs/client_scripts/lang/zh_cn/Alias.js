@@ -4,7 +4,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	addAliasLang("fluid_transporter.2", "铜溜槽")
 	addAliasLang("salts", "盐巴")
 	addAliasLang("caustic_soda_solution.1","氢氧化钠")
-	addAliasLang("caustic_soda_solution.2","氢氧化钠溶液")
+	addAliasLang("caustic_soda_solution.2","碱液")
 
 	/**
 	 * @param {string} key
