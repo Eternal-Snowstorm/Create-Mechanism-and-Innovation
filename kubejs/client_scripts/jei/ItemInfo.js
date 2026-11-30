@@ -4,7 +4,7 @@ JEIEvents.information((event) => {
 		event.addItem(name, Component.translatable(itemInfoTranKey))
 	}
 
-	addJEIInfo("minecraft:andesite")
+	// addJEIInfo("minecraft:andesite")
 	addJEIInfo("cmi:hydrogen_oxygen_fuel_bucket")
 	addJEIInfo("cmi:bucket")
 	addJEIInfo("#ad_astra:power_consumption_machines")
