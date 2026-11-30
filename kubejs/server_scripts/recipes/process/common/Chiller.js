@@ -14,4 +14,9 @@ ServerEvents.recipes((event) => {
 	thermal.chiller("tconstruct:clear_glass", [
 		Fluid.of("tconstruct:molten_glass", 1000)
 	]).energy(1000)
+
+	// 锂粉
+	thermal.chiller("mekanism:dust_lithium", [
+		Fluid.of("mekanism:lithium", 500)
+	]).energy(5000)
 })
