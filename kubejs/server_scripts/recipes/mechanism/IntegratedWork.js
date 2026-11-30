@@ -1,12 +1,8 @@
 ServerEvents.recipes((event) => {
 	let { neoecoae } = event.getRecipes()
 
-	function addRecipe() {
-		return neoecoae.integrated_working_station()
-	}
-
 	// 气密构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.AIR.COM)
 		.inputItems([Mechanisms.AIR.BAS,
 			"steam_letters:empty_steam_container",
@@ -18,7 +14,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 
 	// 计算构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.COMPUTE.COM)
 		.inputItems([Mechanisms.COMPUTE.BAS,
 		Processor.CONCURRENT,
@@ -30,7 +26,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 
 	// 基础通用构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.BASIC.COM)
 		.inputItems([Mechanisms.BASIC.BAS,
 			"#forge:circuits/basic",
@@ -42,7 +38,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 
 	// 高级通用构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ADVANCED.COM)
 		.inputItems([Mechanisms.ADVANCED.BAS,
 			"#forge:circuits/advanced",
@@ -54,7 +50,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 
 	// 精英通用构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ELITE.COM)
 		.inputItems([Mechanisms.ELITE.BAS,
 			"#forge:circuits/elite",
@@ -66,7 +62,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 
 	// 终极通用构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ULTIMATE.COM)
 		.inputItems([Mechanisms.ULTIMATE.BAS,
 			"#forge:circuits/ultimate",
@@ -78,7 +74,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 
 	// 航空构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.AERO.COM)
 		.inputItems([Mechanisms.AERO.BAS,
 			"ad_astra:oxygen_gear",
@@ -90,7 +86,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 
 	// 宇航构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ASTRO.COM)
 		.inputItems([Mechanisms.ASTRO.BAS,
 			"cmi:nuke_cooler",
@@ -102,7 +98,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 
 	// 核能构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.NUKE.COM)
 		.inputItems([Mechanisms.NUKE.BAS,
 			"#forge:plates/composite_tungsten_steel",
@@ -114,7 +110,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 
 	// 反物质构件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ANTI.COM)
 		.inputItems([Mechanisms.ANTI.BAS,
 			"#forge:pellets/plutonium",

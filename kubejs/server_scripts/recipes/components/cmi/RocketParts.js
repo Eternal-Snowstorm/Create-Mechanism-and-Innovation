@@ -1,12 +1,8 @@
 ServerEvents.recipes((event) => {
 	let { neoecoae } = event.getRecipes()
 
-	function addRecipe() {
-		return neoecoae.integrated_working_station()
-	}
-
 	// T1火箭组件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_1_rocket_nose_cone")
 		.energy(16000)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
@@ -19,7 +15,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.AERO.COM
 		])
 
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_1_rocket_body")
 		.energy(4000)
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 100))
@@ -29,7 +25,7 @@ ServerEvents.recipes((event) => {
 			"#forge:plates/aluminum_alloy"
 		])
 
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_1_rocket_fin")
 		.energy(4000)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
@@ -39,7 +35,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// T2火箭组件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_2_rocket_nose_cone")
 		.energy(16000)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
@@ -52,7 +48,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.AERO.COM
 		])
 
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_2_rocket_body")
 		.energy(4000)
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 100))
@@ -62,7 +58,7 @@ ServerEvents.recipes((event) => {
 			"#forge:plates/aluminum_alloy"
 		])
 
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_2_rocket_fin")
 		.energy(4000)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
@@ -72,7 +68,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// T3火箭组件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_3_rocket_nose_cone")
 		.energy(16000)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
@@ -85,7 +81,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.ASTRO.COM
 		])
 
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_3_rocket_body")
 		.energy(4000)
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 100))
@@ -95,7 +91,7 @@ ServerEvents.recipes((event) => {
 			"#forge:plates/titanium"
 		])
 
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_3_rocket_fin")
 		.energy(4000)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
@@ -105,7 +101,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// T4火箭组件
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_4_rocket_nose_cone")
 		.energy(16000)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
@@ -118,7 +114,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.ASTRO.COM
 		])
 
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_4_rocket_body")
 		.energy(4000)
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 100))
@@ -128,7 +124,7 @@ ServerEvents.recipes((event) => {
 			"#forge:plates/titanium"
 		])
 
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tier_4_rocket_fin")
 		.energy(4000)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))

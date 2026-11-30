@@ -1,12 +1,8 @@
 ServerEvents.recipes((event) => {
 	let { neoecoae } = event.getRecipes()
 
-	function addRecipe() {
-		return neoecoae.integrated_working_station()
-	}
-
 	// 引擎框架
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("ad_astra:engine_frame")
 		.energy(4000)
 		.inputItems([
@@ -17,7 +13,7 @@ ServerEvents.recipes((event) => {
 		.id("ad_astra:engine_frame")
 
 	// T1 引擎
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("ad_astra:steel_engine")
 		.energy(16000)
 		.inputItems([
@@ -29,7 +25,7 @@ ServerEvents.recipes((event) => {
 		.id("ad_astra:steel_engine")
 
 	// T1 储罐
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("ad_astra:steel_tank")
 		.energy(16000)
 		.inputItems([
@@ -41,7 +37,7 @@ ServerEvents.recipes((event) => {
 		.id("ad_astra:steel_tank")
 
 	// T2 引擎
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("ad_astra:desh_engine")
 		.energy(16000)
 		.inputItems([
@@ -53,7 +49,7 @@ ServerEvents.recipes((event) => {
 		.id("ad_astra:desh_engine")
 
 	// T2 储罐
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("ad_astra:desh_tank")
 		.energy(16000)
 		.inputItems([
@@ -65,7 +61,7 @@ ServerEvents.recipes((event) => {
 		.id("ad_astra:desh_tank")
 
 	// T3 引擎
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("ad_astra:ostrum_engine")
 		.energy(16000)
 		.inputItems([
@@ -77,7 +73,7 @@ ServerEvents.recipes((event) => {
 		.id("ad_astra:ostrum_engine")
 
 	// T3 储罐
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("ad_astra:ostrum_tank")
 		.energy(16000)
 		.inputItems([
@@ -89,7 +85,7 @@ ServerEvents.recipes((event) => {
 		.id("ad_astra:ostrum_tank")
 
 	// T4 引擎
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("ad_astra:calorite_engine")
 		.energy(16000)
 		.inputItems([
@@ -101,7 +97,7 @@ ServerEvents.recipes((event) => {
 		.id("ad_astra:calorite_engine")
 
 	// T4 储罐
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("ad_astra:calorite_tank")
 		.energy(16000)
 		.inputItems([

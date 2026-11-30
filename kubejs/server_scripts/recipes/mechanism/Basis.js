@@ -1,10 +1,6 @@
 ServerEvents.recipes((event) => {
 	let { thermal_extra, neoecoae } = event.getRecipes()
 
-	function addRecipe() {
-		return neoecoae.integrated_working_station()
-	}
-
 	// 末影构件基座
 	thermal_extra.component_assembly(`4x ${Mechanisms.ENDER.BAS.getId()}`, [
 		"#forge:plates/enderium",
@@ -13,7 +9,7 @@ ServerEvents.recipes((event) => {
 	])
 
 	// 气密构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.AIR.BAS)
 		.energy(2000)
 		.inputFluid(Fluid.of("tconstruct:molten_glass", 1000))
@@ -25,7 +21,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 基础通用构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.BASIC.BAS)
 		.energy(2000)
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 100))
@@ -37,7 +33,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 高级通用构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ADVANCED.BAS)
 		.energy(2000)
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 100))
@@ -49,7 +45,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 精英通用构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ELITE.BAS)
 		.energy(2000)
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 100))
@@ -61,7 +57,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 终级通用构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ULTIMATE.BAS)
 		.energy(2000)
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 100))
@@ -73,7 +69,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 计算构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.COMPUTE.BAS)
 		.inputFluid(Fluid.of("immersiveengineering:redstone_acid", 100))
 		.energy(2000)
@@ -85,7 +81,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 航空构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.AERO.BAS)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
 		.energy(2000)
@@ -97,7 +93,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 宇航构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ASTRO.BAS)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
 		.energy(2000)
@@ -109,7 +105,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 核构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.NUKE.BAS)
 		.inputFluid(Fluid.tag("tag", "forge:cements", 1000))
 		.energy(2000)
@@ -121,7 +117,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 反物质构件基座
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput(Mechanisms.ANTI.BAS)
 		.inputFluid(Fluid.of("neoecoae:cryotheum_solution", 90))
 		.energy(2000)
