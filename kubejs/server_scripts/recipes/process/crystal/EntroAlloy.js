@@ -20,16 +20,6 @@ ServerEvents.recipes((event) => {
 		])
 		.duration(20 * 2)
 
-	// 恩特罗化合物
-	cmi.chemical_reactor()
-		.inputFluids([
-			Fluid.of("cmi:molten_silicon_containing_compound", 50),
-			MBDFluidIngredient.ofTagId("cmi:delta_unstable_solution", 50),
-			Fluid.of("cmi:pure_crystal_source", 50)
-		])
-		.outputItems("4x cmi:entro_compound")
-		.duration(20 * 2)
-
 	// 液晶态埃忒恩
 	cmi.chemical_reactor()
 		.inputItems("cmi:etrium_mixture")
