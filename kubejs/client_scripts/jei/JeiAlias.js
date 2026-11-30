@@ -10,4 +10,10 @@ NebulaEvents.registerJeiAliases((event) => {
 
 	// 盐 & 盐巴
 	event.addIngredientAlias("#forge:dusts/salt", "alias.cmi.salts")
+
+	// 烧碱溶液 & (氢氧化钠 & 氢氧化钠溶液)
+	event.addFluidAliases("cmi:caustic_soda_solution", [
+		"alias.cmi.caustic_soda_solution.1",
+		"alias.cmi.caustic_soda_solution.2"
+	])
 })

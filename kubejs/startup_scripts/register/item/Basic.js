@@ -186,6 +186,10 @@ StartupEvents.registry("item", (event) => {
 	addMaterial("grass_string")
 		.tag("forge:string")
 
+	addMaterial("seaweed_ash")
+		.tag("forge:dusts")
+		.tag("forge:dusts/seaweed_ash")
+
 	// 溴化阻燃剂
 	addMaterial("brominated_flame_retardants")
 

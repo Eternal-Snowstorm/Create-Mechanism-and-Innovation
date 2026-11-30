@@ -100,6 +100,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	addItemLang("red_mud", "赤泥")
 	addItemLang("aluminum_oxide", "氧化铝")
 	addItemLang("trinitrotoluene", "三硝基甲苯")
+	addItemLang("seaweed_ash", "海藻灰")
 	addItemLang("nitrocellulose", "硝化纤维")
 	addItemLang("void_dust", "虚空粉")
 	addItemLang("chaotic_void_dust", "混沌虚空粉")

@@ -49,6 +49,9 @@ StartupEvents.registry("fluid", (event) => {
 	// 浓缩海水
 	addAloneFluid("concentrated_sea_water")
 
+	// 烧碱溶液
+	addAloneFluid("caustic_soda_solution")
+
 	// 含锂电解液
 	addColorFluid("lithium_containing_electrolyte", 0x555100)
 
@@ -144,5 +147,4 @@ StartupEvents.registry("fluid", (event) => {
 
 	// 固化幻晶
 	addColorFluid("dreamcore_solidified", 0xE8AEFF)
-
 })

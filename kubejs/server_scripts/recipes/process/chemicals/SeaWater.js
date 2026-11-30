@@ -35,8 +35,6 @@ ServerEvents.recipes((event) => {
 	cmi.electrolyzer()
 		.inputFluids(Fluid.of("cmi:sea_water", 1000))
 		.outputFluids(Fluid.of("cmi:caustic_soda_solution", 200))
-		// outputItems 是 varargs(InputItem...), 数量和 "Nx id" 都写在字符串里 ——
-		// 多写的 `, 1` 会被当成第二个 InputItem(数字解析不出原料), 生成一个幽灵槽位
 		.outputItems("mekanism:salt")
 		.duration(20 * 10)
 
@@ -66,6 +64,29 @@ ServerEvents.recipes((event) => {
 		.outputFluids(Fluid.of("cmi:lithium_containing_electrolyte", 100))
 		.outputItems("mekanism:salt")
 		.duration(20 * 5)
+
+	// 海藻灰
+	event.custom({
+		"type": "immersiveindustry:rotary_kiln",
+		"input": Item.of("minecraft:dried_kelp").toJson(),
+		"result": Item.of("cmi:seaweed_ash").toJson(),
+		"time": 20 * 2
+	})
+
+	// 海藻灰
+	event.custom({
+		"type": "immersiveindustry:rotary_kiln",
+		"input": Item.of("minecraft:dried_kelp_block").toJson(),
+		"result": Item.of("cmi:seaweed_ash", 9).toJson(),
+		"time": 20 * (2 * 5)
+	})
+
+	// 卤水再生
+	create.mixing(Fluid.of("cmi:alkaline_brine", 100), [
+		"4x cmi:seaweed_ash",
+		Fluid.of("cmi:waste_brine", 100),
+		Fluid.of("cmi:caustic_soda_solution", 100)
+	])
 
 	// 含锂电解液(大电解机)
 	event.custom({
