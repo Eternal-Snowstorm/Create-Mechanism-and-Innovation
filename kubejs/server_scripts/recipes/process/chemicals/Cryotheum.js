@@ -13,6 +13,7 @@ ServerEvents.recipes((event) => {
 		.processingTicks(1)
 		.id("neoecoae:integrated_working_station/cryotheum_solution")
 
+	// 极寒之凛冰
 	neoecoae.integrated_working_station()
 		.fluidOutput(Fluid.of("cmi:glacious_cryotheum", 1000))
 		.inputFluid(Fluid.of("neoecoae:cryotheum_solution", 1000))
@@ -21,4 +22,12 @@ ServerEvents.recipes((event) => {
 		])
 		.energy(4000)
 		.processingTicks(1)
+
+	// 蓝冰
+	neoecoae.integrated_working_station()
+		.itemOutput("64x minecraft:blue_ice")
+		.inputFluid(Fluid.of("minecraft:water", 8000))
+		.inputItems("neoecoae:cryotheum")
+		.energy(4000)
+		.processingTicks(10)
 })

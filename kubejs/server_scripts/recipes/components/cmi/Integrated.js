@@ -1,12 +1,8 @@
 ServerEvents.recipes((event) => {
 	let { neoecoae } = event.getRecipes()
 
-	function addRecipe() {
-		return neoecoae.integrated_working_station()
-	}
-
 	// 气密机壳
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("2x cmi:airtight_casing")
 		.energy(2000)
 		.inputFluid(Fluid.of("cmi:structural_plastic", 200))
@@ -17,7 +13,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 碳聚合催化片
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:carbon_polymerization_catalytic_plate")
 		.energy(2000)
 		.inputFluid(Fluid.of("tconstruct:molten_chromium", 45))
@@ -27,7 +23,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 钨钢板
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:incomplete_tungsten_steel_plate")
 		.energy(2000)
 		.inputFluid(Fluid.of("immersiveengineering:redstone_acid", 100))
@@ -38,7 +34,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 复合板
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:incomplete_composite_carbon_fiber_plate")
 		.energy(2000)
 		.inputFluid(Fluid.of("cmi:structural_plastic", 50))
@@ -48,7 +44,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 空燃料棒
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:empty_fuel_rod")
 		.energy(2000)
 		.inputFluid(Fluid.of("tconstruct:molten_lead", 90 * 8))
@@ -59,7 +55,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 裂变核心
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("alexscaves:fissile_core")
 		.energy(16000)
 		.inputFluid(Fluid.tag("tag", "forge:cements", 1000))
@@ -70,7 +66,7 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 钛合金线圈
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:titanium_alloy_coil")
 		.energy(2000)
 		.inputItems([
@@ -79,42 +75,42 @@ ServerEvents.recipes((event) => {
 		])
 
 	// 雷达天线临时配方
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:power_supply")
 		.energy(16000)
 		.inputItems([
 			"4x #forge:plates/osmium",
 			"#cmi:batteries"
 		])
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:transformer")
 		.energy(16000)
 		.inputItems([
 			"4x #forge:plates/osmium",
 			"#cmi:coils"
 		])
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:tracking_array")
 		.energy(16000)
 		.inputItems([
 			"4x #forge:plates/osmium",
 			Mechanisms.AERO.COM
 		])
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:modem")
 		.energy(16000)
 		.inputItems([
 			"4x #forge:plates/osmium",
 			Mechanisms.SMART.COM
 		])
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:radar")
 		.energy(16000)
 		.inputItems([
 			"4x #forge:plates/osmium",
 			"ae2:wireless_receiver"
 		])
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:radar_antenna")
 		.energy(16000)
 		.inputItems([
@@ -126,7 +122,7 @@ ServerEvents.recipes((event) => {
 		])
 	
 	// 营养注射器
-	addRecipe()
+	neoecoae.integrated_working_station()
 		.itemOutput("cmi:nutrition_syringe")
 		.inputItems([
 			Mechanisms.PIG_IRON.COM,

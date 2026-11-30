@@ -20,6 +20,15 @@ ServerEvents.recipes((event) => {
 	], "#forge:raw_materials/osmium")
 		.energy(4000)
 
+	// 污浊锇粉
+	thermal_extra.nitratic_igniter([
+		Item.of("mekanism:dirty_dust_osmium"),
+		Item.of("mekanism:dirty_dust_osmium").withChance(0.3),
+		Item.of("mekanism:dirty_dust_osmium").withChance(0.15),
+		Item.of("mekanism:dirty_dust_osmium", 2).withChance(0.07),
+	], "2x #mekanism:clumps/osmium")
+		.energy(4000)
+
 	// 粗钨粉
 	thermal_extra.nitratic_igniter("cmi:raw_tungsten_dust", [
 		"cmi:raw_tungsten"
