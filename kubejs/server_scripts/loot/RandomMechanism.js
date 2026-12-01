@@ -1,5 +1,9 @@
 ServerEvents.genericLootTables((event) => {
-	// 按材质登记随机构件的抽奖物品
+	/**
+	 * 
+	 * @param {string} material 
+	 * @param {Internal.ItemStack} items 
+	 */
 	function addRandomMechanismLoot(material, items) {
 		event.addGeneric(`${Cmi.MODID}:gameplay/random_mechanisms/${material}`, (builder) => {
 			builder.addPool((pool) => {

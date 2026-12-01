@@ -1,14 +1,15 @@
-let $InteractionHand = Java.loadClass("net.minecraft.world.InteractionHand")
-let $LootParams$Builder = Java.loadClass("net.minecraft.world.level.storage.loot.LootParams$Builder")
-let $LootContextParams = Java.loadClass("net.minecraft.world.level.storage.loot.parameters.LootContextParams")
-let $LootContextParamSets = Java.loadClass("net.minecraft.world.level.storage.loot.parameters.LootContextParamSets")
-let $EntityType = Java.loadClass("net.minecraft.world.entity.EntityType")
-let $ResourceLocation = Java.loadClass("net.minecraft.resources.ResourceLocation")
-let $SoundEvent = Java.loadClass("net.minecraft.sounds.SoundEvent")
-let $SoundSource = Java.loadClass("net.minecraft.sounds.SoundSource")
+let $LootParams$Builder =
+	Java.loadClass("net.minecraft.world.level.storage.loot.LootParams$Builder")
+let $LootContextParams =
+	Java.loadClass("net.minecraft.world.level.storage.loot.parameters.LootContextParams")
+let $LootContextParamSets =
+	Java.loadClass("net.minecraft.world.level.storage.loot.parameters.LootContextParamSets")
+let $SoundEvent =
+	Java.loadClass("net.minecraft.sounds.SoundEvent")
+let $SoundSource =
+	Java.loadClass("net.minecraft.sounds.SoundSource")
 
 ItemEvents.rightClicked((event) => {
-	// 主手右键随机构件时按对应战利品表抽取
 	let { player, server, item, level, hand } = event
 	let { x, y, z } = player
 
@@ -24,12 +25,12 @@ ItemEvents.rightClicked((event) => {
 		"random"
 	]
 
-	if (hand !== $InteractionHand.MAIN_HAND) {
+	if (hand !== InteractionHand.MAIN_HAND) {
 		return
 	}
 
 	randomMechanisms.forEach((material) => {
-		if (player.mainHandItem.id !== `cmi:${material}_random_mechanism`) {
+		if (player.getMainHandItem().getId() !== `cmi:${material}_random_mechanism`) {
 			return
 		}
 
@@ -50,7 +51,7 @@ ItemEvents.rightClicked((event) => {
 
 		player.swing()
 
-		let sound = $SoundEvent.createVariableRangeEvent($ResourceLocation.tryParse("create:crafter_craft"))
+		let sound = $SoundEvent.createVariableRangeEvent("create:crafter_craft")
 		player.playNotifySound(sound, $SoundSource.VOICE, 2, 1)
 
 		let r = Math.random()
