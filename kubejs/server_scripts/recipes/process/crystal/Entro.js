@@ -1,6 +1,21 @@
 ServerEvents.recipes((event) => {
 	let { cmi, mekanism, thermal, thermal_extra } = event.getRecipes()
 
+	// 原石制备
+	// 精晶原石
+	mekanism.metallurgic_infusing(
+		"cmi:spiritcore_ore",
+		"cmi:entro_crystal",
+		"cmi:chaotic_void"
+	)
+
+	// 恩特罗水晶
+	mekanism.metallurgic_infusing(
+		"cmi:entro_crystal",
+		"ae2:charged_certus_quartz_crystal",
+		"cmi:etrium"
+	)
+
 	// 电解
 	cmi.electrolyzer()
 		.inputItems("cmi:spiritcore_ore")
