@@ -161,4 +161,10 @@ ServerEvents.recipes((event) => {
 		"#forge:plates/vanadium",
 		"#forge:rods/copper"
 	]).energy(ENERGY)
+
+	// 空的烈焰人燃烧室
+	thermal_extra.component_assembly("2x create:empty_blaze_burner", [
+		"6x #forge:ingots/nether_brick",
+		"8x minecraft:iron_bars"
+	]).energy(ENERGY)
 })

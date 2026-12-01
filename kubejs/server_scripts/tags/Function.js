@@ -15,7 +15,7 @@ function splitTag(tag) {
  */
 
 /**
- * @param {Tag} tags
+ * @param {Tag[]} tags
  * @param {Tag} target
  */
 function advancedAdd(tags, target) {
@@ -25,6 +25,9 @@ function advancedAdd(tags, target) {
 	 */
 	function tempAddTag(tag) {
 		if (tag.includes("/")) {
+			/**
+			 * @type {Tag[]}
+			 */
 			let tagList = splitTag(tag)
 			tagList.forEach((singleTag) => {
 				this.add(singleTag, target)
