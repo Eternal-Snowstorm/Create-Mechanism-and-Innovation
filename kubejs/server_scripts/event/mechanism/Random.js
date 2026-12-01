@@ -43,7 +43,7 @@ ItemEvents.rightClicked((event) => {
 		let drops = table.getRandomItems(params)
 
 		for (let stack of drops) {
-			let entity = level.createEntity($EntityType.ITEM)
+			let entity = level.createEntity(EntityType.ITEM)
 			entity.setItem(stack)
 			entity.setPos(x, y, z)
 			entity.spawn()
