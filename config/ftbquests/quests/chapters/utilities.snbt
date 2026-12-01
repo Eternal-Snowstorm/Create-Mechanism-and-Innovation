@@ -588,6 +588,20 @@
 			x: 10.0d
 			y: 7.0d
 		}
+		{
+			dependencies: ["76DD35F7BAB2AF34"]
+			hide_dependency_lines: true
+			id: "256C6C201607525D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "更方便的东西"
+			tasks: [{
+				id: "07E1028A8A66D5A9"
+				item: "cmi:handheld_crafting_table"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 7.0d
+		}
 	]
 	title: "实用工具"
 }

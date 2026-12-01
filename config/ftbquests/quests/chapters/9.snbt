@@ -1,0 +1,19 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "9"
+	group: "050255AE19A93344"
+	icon: {
+		Count: 1
+		id: "ad_astra:tier_3_rocket"
+		tag: { }
+	}
+	id: "717D4813BC36E694"
+	order_index: 8
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [ ]
+	subtitle: ["上可九天揽月, 不过我们不止揽月"]
+	title: "揽星撷辰"
+}

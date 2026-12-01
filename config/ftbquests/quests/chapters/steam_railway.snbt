@@ -44,14 +44,14 @@
 				}
 			]
 			title: "非常重要的合金!"
-			x: -0.5d
+			x: -5.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["2E72074B83610585"]
 			description: [
 				"一个完整的单层冶炼炉结构:"
-				"{image:cmi:textures/images/tconstruct/smeltery.png width:143 height:125 align:center}"
+				"{image:cmi:textures/images/tconstruct/smeltery.png width:143 height:125 align:center fit:true}"
 			]
 			icon: "tconstruct:smeltery_controller"
 			id: "52AE29C9BB2B6F00"
@@ -83,7 +83,7 @@
 				}
 			]
 			title: "冶炼炉"
-			x: -2.5d
+			x: -7.0d
 			y: 0.5d
 		}
 		{
@@ -102,8 +102,8 @@
 				item: "cmi:railway_mechanism"
 				type: "item"
 			}]
-			x: 1.5d
-			y: 2.5d
+			x: -1.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["2FE21275DACCE692"]
@@ -128,7 +128,7 @@
 				title: "致密坚固板"
 				type: "item"
 			}]
-			x: -0.5d
+			x: -3.0d
 			y: 2.5d
 		}
 		{
@@ -154,7 +154,7 @@
 				title: "坚固板"
 				type: "item"
 			}]
-			x: -2.5d
+			x: -7.0d
 			y: 2.5d
 		}
 		{
@@ -167,7 +167,7 @@
 				title: "汽鸣铁道"
 				type: "checkmark"
 			}]
-			x: -4.5d
+			x: -9.0d
 			y: 1.5d
 		}
 		{
@@ -211,8 +211,8 @@
 				}
 			]
 			title: "列车套件"
-			x: 1.5d
-			y: 4.0d
+			x: -1.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["2FE21275DACCE692"]
@@ -224,8 +224,8 @@
 				item: "create:schedule"
 				type: "item"
 			}]
-			x: -2.5d
-			y: 4.0d
+			x: -5.0d
+			y: 3.5d
 		}
 		{
 			dependencies: [
@@ -247,13 +247,13 @@
 				""
 				"{@pagebreak}"
 				"在&6森林&r中的&e镍矿矿点&r"
-				"{image:cmi:textures/images/ore_node/nickel.png width:200 height:200 align:center}"
+				"{image:cmi:textures/images/ore_node/nickel.png width:200 height:200 align:center fit:true}"
 				"{@pagebreak}"
-				"在&b丛林边上&r的&b银矿矿点&r"
-				"{image:cmi:textures/images/ore_node/silver.png width:200 height:200 align:center}"
+				"在&b丛林边缘&r的&b银矿矿点&r"
+				"{image:cmi:textures/images/ore_node/silver.png width:200 height:200 align:center fit:true}"
 				"{@pagebreak}"
 				"在&c下界&r随机生成的&c钒矿矿点&r"
-				"{image:cmi:textures/images/ore_node/vanadium.png width:200 height:200 align:center}"
+				"{image:cmi:textures/images/ore_node/vanadium.png width:200 height:200 align:center fit:true}"
 				"{@pagebreak}"
 				"&e白桦树林&r中的&6油页岩矿点&r"
 				"{image:cmi:textures/images/ore_node/oil_shale.png width:200 height:200 align:center}"
@@ -311,8 +311,8 @@
 				}
 			]
 			title: "来自远方的矿石"
-			x: -0.5d
-			y: 5.5d
+			x: -3.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["2F00DD29F68238BA"]
@@ -326,8 +326,8 @@
 				item: "steam_letters:steam_mechanism"
 				type: "item"
 			}]
-			x: -0.5d
-			y: -1.5d
+			x: -1.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["5BB078BA5116FE68"]
@@ -371,7 +371,7 @@
 				}
 			]
 			title: "人类的科技就是烧开水..."
-			x: -2.5d
+			x: 1.0d
 			y: -1.5d
 		}
 		{
@@ -411,7 +411,7 @@
 				}
 			]
 			title: "...当然烧了开水也得用"
-			x: -4.5d
+			x: 4.0d
 			y: -1.5d
 		}
 		{
@@ -468,8 +468,8 @@
 				}
 			]
 			title: "潜水套装"
-			x: 2.0d
-			y: -1.5d
+			x: 1.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["08A35C2D450B20F3"]
@@ -495,8 +495,8 @@
 				title: "前往下界维度"
 				type: "dimension"
 			}]
-			x: 4.5d
-			y: -1.5d
+			x: 4.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["667B8EFCF3ACD51D"]
@@ -543,8 +543,8 @@
 				}
 			]
 			title: "下界的一些材料"
-			x: 4.5d
-			y: 0.5d
+			x: 4.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["2802F9503EB14965"]
@@ -564,8 +564,8 @@
 				}
 			]
 			title: "熔铸炉碎片"
-			x: 4.5d
-			y: 2.5d
+			x: 4.0d
+			y: 5.5d
 		}
 		{
 			dependencies: ["470156018DA261F4"]
@@ -580,16 +580,13 @@
 				type: "item"
 			}]
 			x: 7.0d
-			y: 4.5d
+			y: 3.0d
 		}
 		{
-			dependencies: [
-				"4A19D6FEC975D2B9"
-				"470156018DA261F4"
-			]
+			dependencies: ["4A19D6FEC975D2B9"]
 			description: [
 				"一个完整的单层熔铸炉结构:"
-				"{image:cmi:textures/images/tconstruct/foundry.png width:147 height:120 align:center}"
+				"{image:cmi:textures/images/tconstruct/foundry.png width:147 height:120 align:center fit:true}"
 			]
 			icon: "tconstruct:foundry_controller"
 			id: "5095EB55709B5982"
@@ -607,7 +604,7 @@
 				}
 			]
 			shape: "gear"
-			size: 1.5d
+			size: 2.0d
 			subtitle: "冶炼炉分支"
 			tasks: [
 				{
@@ -631,10 +628,16 @@
 					item: "tconstruct:scorched_faucet"
 					type: "item"
 				}
+				{
+					count: 38L
+					id: "1B648DE927BC7323"
+					item: { Count: 38, id: "tconstruct:scorched_bricks" }
+					type: "item"
+				}
 			]
 			title: "熔铸炉"
-			x: 4.5d
-			y: 4.5d
+			x: 10.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["4A19D6FEC975D2B9"]
@@ -646,40 +649,8 @@
 				item: "create:blaze_burner"
 				type: "item"
 			}]
-			x: 7.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["12CEF39F02D4EB3A"]
-			id: "3D5497B8DC0ED5B6"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4DA038AAA531C439"
-				item: "mekanism:steam_bucket"
-				type: "item"
-			}]
-			title: "蒸汽"
-			x: -0.5d
-			y: -4.0d
-		}
-		{
-			dependencies: ["6FE26470A8A3B7B1"]
-			id: "354FD58AE7B802BC"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "680C74AB729DB665"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/sulfur"
-					}
-				}
-				title: "硫粉"
-				type: "item"
-			}]
-			x: -2.5d
-			y: -4.0d
+			x: 8.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["5BB078BA5116FE68"]
@@ -690,15 +661,11 @@
 				item: "vintageimprovements:vacuum_chamber"
 				type: "item"
 			}]
-			x: 2.0d
-			y: -4.0d
+			x: 1.0d
+			y: -0.5d
 		}
 		{
-			dependencies: [
-				"354FD58AE7B802BC"
-				"3D5497B8DC0ED5B6"
-				"78250BAEED3506BA"
-			]
+			dependencies: ["78250BAEED3506BA"]
 			id: "4C2F1D5F0FAA50F3"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "更高效的方式"
@@ -707,20 +674,8 @@
 				item: "cmi:cured_rubber_bucket"
 				type: "item"
 			}]
-			x: -0.5d
-			y: -6.5d
-		}
-		{
-			dependencies: ["4C2F1D5F0FAA50F3"]
-			id: "74A6E21C20513CEE"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "00AC5371336EC8A7"
-				item: "thermal:cured_rubber"
-				type: "item"
-			}]
-			x: 2.0d
-			y: -6.5d
+			x: 4.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["12CEF39F02D4EB3A"]
@@ -740,18 +695,17 @@
 				type: "item"
 			}]
 			title: "整点太阳能的"
-			x: -4.5d
-			y: -4.0d
+			x: 2.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["470156018DA261F4"]
 			description: [
-				"高级焦炉首次工作时间为普通焦炉的4倍, 随着配方运行次数的增加逐步减少所需时间并提高并行数量. 因此可以先用高级焦炉去运行时间短的配方, 再把原料换成长时间的配方, 通过这样的方式可以尽快的提升高级焦炉的效率"
+				"&6高级焦炉&r首次工作时间为&6普通焦炉&r的 4 倍, 随着配方运行次数的增加逐步减少所需时间并提高并行数量. 因此可以先用&6高级焦炉&r去运行时间短的配方, 再把原料换成长时间的配方, 通过这样的方式可以尽快的提升&6高级焦炉&r的效率."
 				""
-				"因此无需堆叠大量普通焦炉, 即可获得相当于8台普通焦炉的持续产能, 使工业产线更加紧凑与高效"
+				"因此无需堆叠大量&6普通焦炉&r, 即可获得相当于 8 台&6普通焦炉&r的持续产能, 使工业产线更加紧凑与高效."
 				""
-				"一台高级焦炉至少需要一个输入总线和输出总线, 并且IO只能在接口的正面进行, 具体可以在JEI内查看结构"
-				"{image:cmi:textures/images/cmi/reinforced_coke_oven.png width:113 height:117 align:center}"
+				"一台&6高级焦炉&r至少需要一个&b输入总线&r和&b输出总线&r, 并且 I/O 只能在接口的正面进行, 具体可以在&eJEI&r内查看结构.{image:cmi:textures/images/cmi/reinforced_coke_oven.png width:113 height:117 align:center}"
 			]
 			icon: "cmi:reinforced_coke_oven"
 			id: "7FDB7DDAD23BB4C1"
@@ -803,7 +757,7 @@
 				}
 			]
 			x: 7.0d
-			y: 0.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["2F00DD29F68238BA"]
@@ -828,7 +782,7 @@
 				title: "流体管道"
 				type: "item"
 			}]
-			x: 1.5d
+			x: -3.0d
 			y: 1.0d
 		}
 		{
@@ -854,7 +808,7 @@
 				type: "item"
 			}]
 			title: "升级太麻烦?"
-			x: -6.5d
+			x: 6.0d
 			y: -1.5d
 		}
 		{
@@ -873,7 +827,7 @@
 				item: "steam_letters:bronze_steam_pump"
 				type: "item"
 			}]
-			x: 1.5d
+			x: -3.0d
 			y: 0.0d
 		}
 		{
@@ -896,9 +850,10 @@
 				type: "item"
 			}]
 			title: "自动铺铁轨?!"
-			x: -0.5d
-			y: 4.0d
+			x: 1.0d
+			y: 2.5d
 		}
 	]
+	subtitle: ["来自蒸汽的信"]
 	title: "汽鸣铁道"
 }

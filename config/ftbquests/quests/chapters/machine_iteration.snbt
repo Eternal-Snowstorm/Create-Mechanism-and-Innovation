@@ -3,9 +3,9 @@
 	default_quest_shape: ""
 	filename: "machine_iteration"
 	group: "050255AE19A93344"
-	icon: "immersiveengineering:auto_workbench"
+	icon: "minecraft:tnt"
 	id: "09152524BFC19470"
-	order_index: 5
+	order_index: 10
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
@@ -14,6 +14,8 @@
 			dependencies: [
 				"0CD54F7B95129990"
 				"4E3F0997BCE2FCD4"
+				"14470BD1A85DE01D"
+				"047D688C22CEF372"
 			]
 			id: "1A5E08FD7A606C72"
 			quest_enhance_disable_scroll_paging: false
@@ -24,11 +26,14 @@
 				item: "cmi:heavy_engineering_mechanism"
 				type: "item"
 			}]
-			x: 16.5d
-			y: -3.0d
+			x: 17.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["1311CB2F207423BB"]
+			dependencies: [
+				"1311CB2F207423BB"
+				"30325AE2447E2B6E"
+			]
 			id: "3FAF92A93ACD3FEB"
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"
@@ -42,7 +47,11 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["3994F9957791D4AC"]
+			dependencies: [
+				"3994F9957791D4AC"
+				"6A3C0677D5EF3980"
+				"71ED607B88A38F5C"
+			]
 			id: "0CD54F7B95129990"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -50,11 +59,14 @@
 				item: "cmi:heavy_engineering_mechanism_augment"
 				type: "item"
 			}]
-			x: 18.5d
-			y: -4.0d
+			x: 19.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["1628C208DB18AE01"]
+			dependencies: [
+				"1628C208DB18AE01"
+				"68120C1BF672B278"
+			]
 			id: "1311CB2F207423BB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -66,7 +78,10 @@
 			y: 1.0d
 		}
 		{
-			dependencies: ["16FAD51B29F98F9A"]
+			dependencies: [
+				"16FAD51B29F98F9A"
+				"470753577D52924C"
+			]
 			icon: "thermal_extra:lubricant_bucket"
 			id: "4E3F0997BCE2FCD4"
 			quest_enhance_disable_scroll_paging: false
@@ -75,8 +90,8 @@
 				type: "checkmark"
 			}]
 			title: "润滑油"
-			x: 14.5d
-			y: -4.0d
+			x: 17.0d
+			y: -8.5d
 		}
 		{
 			dependencies: [
@@ -160,8 +175,8 @@
 				item: "immersiveengineering:component_steel"
 				type: "item"
 			}]
-			x: 16.5d
-			y: -5.0d
+			x: 19.0d
+			y: -8.0d
 		}
 		{
 			dependencies: ["1A5E08FD7A606C72"]
@@ -172,7 +187,7 @@
 				item: "immersiveengineering:heavy_engineering"
 				type: "item"
 			}]
-			x: 16.5d
+			x: 17.0d
 			y: -1.0d
 		}
 		{
@@ -187,7 +202,7 @@
 				item: "immersiveengineering:arc_furnace"
 				type: "item"
 			}]
-			x: 14.5d
+			x: 15.0d
 			y: 0.0d
 		}
 		{
@@ -202,7 +217,7 @@
 				item: "immersiveengineering:metal_press"
 				type: "item"
 			}]
-			x: 18.5d
+			x: 19.0d
 			y: -2.0d
 		}
 		{
@@ -217,7 +232,7 @@
 				item: "immersiveengineering:refinery"
 				type: "item"
 			}]
-			x: 14.5d
+			x: 15.0d
 			y: -2.0d
 		}
 		{
@@ -232,7 +247,7 @@
 				item: "cmi:electrolyzer"
 				type: "item"
 			}]
-			x: 18.5d
+			x: 19.0d
 			y: 0.0d
 		}
 		{
@@ -252,7 +267,7 @@
 				title: "铝锭"
 				type: "item"
 			}]
-			x: 18.5d
+			x: 19.0d
 			y: 2.0d
 		}
 		{
@@ -272,7 +287,7 @@
 				title: "不锈钢锭"
 				type: "item"
 			}]
-			x: 14.5d
+			x: 15.0d
 			y: 2.0d
 		}
 		{
@@ -289,99 +304,7 @@
 				type: "item"
 			}]
 			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["3FAF92A93ACD3FEB"]
-			id: "14A9BE3930DB9A7F"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "用处没那么大的机器(大概"
-			tasks: [
-				{
-					id: "574DF144B28D334B"
-					item: "thermal:machine_insolator"
-					type: "item"
-				}
-				{
-					id: "6B2270B6E8A57CCD"
-					item: "thermal_extra:fluid_mixer"
-					type: "item"
-				}
-				{
-					id: "4BD569E3A936DF9D"
-					item: "thermal:machine_press"
-					type: "item"
-				}
-				{
-					id: "03935F56FD69EF01"
-					item: "thermal:machine_crucible"
-					type: "item"
-				}
-			]
-			title: "一些机器"
-			x: 8.0d
 			y: -3.0d
-		}
-		{
-			dependencies: ["3FAF92A93ACD3FEB"]
-			id: "6D23F6076CEF75A4"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "3AF1C81CE467603A"
-				item: {
-					Count: 1
-					id: "thermal_extra:cod_jerky"
-					tag: {
-						RepairCost: 0
-						display: {
-							Name: "{\"text\":\"请你吃小鱼干\"}"
-						}
-					}
-				}
-				type: "item"
-			}]
-			shape: "hexagon"
-			size: 2.0d
-			subtitle: "低温干燥机?"
-			tasks: [{
-				id: "3F9A9415E29BAF2A"
-				item: "thermal_extra:endothermic_dehydrator"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["3FAF92A93ACD3FEB"]
-			id: "0951D03AB81B63C9"
-			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			size: 2.0d
-			subtitle: "更高级的流体精炼机"
-			tasks: [{
-				id: "7C090DF5CDF78858"
-				item: "thermal_extra:advanced_refinery"
-				type: "item"
-			}]
-			x: 6.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["3FAF92A93ACD3FEB"]
-			description: ["制作一些高精尖材料"]
-			id: "3BAF24E7D930B0E8"
-			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			size: 2.0d
-			subtitle: "热解物品"
-			tasks: [{
-				id: "5A4EC793C9CB1045"
-				item: "thermal:machine_pyrolyzer"
-				type: "item"
-			}]
-			x: 10.0d
-			y: -2.0d
 		}
 		{
 			dependencies: ["5968CB2295B8464D"]
@@ -393,21 +316,8 @@
 				item: "tconstruct:clear_glass"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["6D23F6076CEF75A4"]
-			id: "463224731EF080C5"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "钨制造"
-			tasks: [{
-				id: "6A529F0A3D2ECCBE"
-				item: "cmi:tungsten_reactant"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 2.0d
+			x: 4.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["575D0E9BC127BF1C"]
@@ -420,7 +330,7 @@
 				item: "immersiveindustry:car_kiln"
 				type: "item"
 			}]
-			x: 16.5d
+			x: 17.0d
 			y: 1.0d
 		}
 		{
@@ -431,12 +341,98 @@
 			subtitle: "坚固金属"
 			tasks: [{
 				id: "16DAC49F4E1FCFCE"
-				item: "mekanism:ingot_osmium"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/osmium"
+					}
+				}
+				title: "锇锭"
 				type: "item"
 			}]
-			x: 16.5d
+			x: 17.0d
 			y: 3.0d
 		}
+		{
+			dependencies: ["105E3D4384304F97"]
+			id: "68120C1BF672B278"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "31E7DC0E6BDF2A50"
+				item: "thermal:signalum_gear"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "105E3D4384304F97"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7C9CF5E8793FE876"
+				item: "thermal:signalum_ingot"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			id: "30325AE2447E2B6E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6898037B19C9E5FD"
+				item: "cmi:flux_mechanism_part"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			id: "470753577D52924C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3FE766CE1FF2EA78"
+				title: "重油分馏"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5F0BB5EE6AFEE840"]
+			id: "6A3C0677D5EF3980"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6942FA281D8D4B5B"
+				item: "thermal:electrum_gear"
+				type: "item"
+			}]
+			x: 21.0d
+			y: -5.0d
+		}
+		{
+			id: "71ED607B88A38F5C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3AE14B1C02C2A63A"
+				item: "immersiveengineering:electron_tube"
+				type: "item"
+			}]
+			x: 21.0d
+			y: -7.0d
+		}
+		{
+			id: "047D688C22CEF372"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3059300B8DF3A67E"
+				item: "thermal:constantan_ingot"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -5.0d
+		}
 	]
-	title: "机器迭代(WIP)"
+	title: "机器迭代(待重置0"
 }

@@ -81,15 +81,15 @@
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "IRON!"
 			tasks: [{
-				id: "7D2AA0D21C95E91B"
-				title: "熔融铁"
-				type: "checkmark"
+				id: "1796B5748C04FF37"
+				item: "tconstruct:molten_iron_bucket"
+				type: "item"
 			}]
 			x: -9.5d
 			y: 14.0d
 		}
 		{
-			dependencies: ["73D78755B4430729"]
+			dependencies: ["26DFF62383774404"]
 			hide_dependency_lines: true
 			id: "0498E2991294B14D"
 			quest_enhance_disable_scroll_paging: false
@@ -346,9 +346,9 @@
 			id: "23C01A41EBA593FC"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "5094E3A154CD1DB1"
-				title: "生物柴油"
-				type: "checkmark"
+				id: "6A6219BAB2EE023D"
+				item: "createdieselgenerators:biodiesel_bucket"
+				type: "item"
 			}]
 			x: -11.5d
 			y: 13.0d
@@ -378,9 +378,9 @@
 			y: 14.0d
 		}
 		{
-			dependencies: ["21B1DA369A461281"]
+			dependencies: ["26DFF62383774404"]
 			description: ["想要杂酚油, 我必须先做一台焦炉 "]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			id: "2CCDB1390C34C80A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -408,11 +408,14 @@
 			description: [
 				"结构是一个3*3*3的冶炼炉砖块立方体, 在结构搭建好后使用工程师锤对着任意4个面的中心右键即可完成构造"
 				""
-				"{image:cmi:textures/images/ie/coke_oven.png width:142 height:160 align:center}"
+				"{image:cmi:textures/images/ie/coke_oven.png width:142 height:160 align:center fit:true}"
 			]
 			icon: "immersiveengineering:coke_oven"
+			icon_scale: 2.0d
 			id: "12A2C0FB29927390"
 			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
 			subtitle: "杂酚油的来源"
 			tasks: [{
 				id: "6EFA2FDE5732A407"
@@ -522,9 +525,9 @@
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "好酸!"
 			tasks: [{
-				id: "0E2AB642B36EB7AA"
-				title: "醋"
-				type: "checkmark"
+				id: "1B6486A8693C7EF7"
+				item: "cmi:vinegar_bucket"
+				type: "item"
 			}]
 			title: "醋"
 			x: -13.5d
@@ -554,7 +557,14 @@
 			subtitle: "硫磺粉末"
 			tasks: [{
 				id: "1D3ABB165889ABB1"
-				item: "alexscaves:sulfur_dust"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/sulfur"
+					}
+				}
+				title: "硫粉"
 				type: "item"
 			}]
 			x: -11.5d
@@ -588,7 +598,14 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "260B84045CFBC4CC"
-				item: "cmi:rubber_plate"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:plates/rubber"
+					}
+				}
+				title: "橡胶板"
 				type: "item"
 			}]
 			x: -13.5d
@@ -637,58 +654,6 @@
 			}]
 			x: -5.5d
 			y: 21.5d
-		}
-		{
-			dependencies: ["26DFF62383774404"]
-			icon: "cmi:rubber_tree_bark"
-			id: "795C395B35395809"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			size: 1.0d
-			subtitle: "橡胶树上获取的边角料"
-			tasks: [{
-				id: "5143A31D987F40D1"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "thermal:rubberwood_leaves"
-							}
-							{
-								Count: 1b
-								id: "cmi:rubber_tree_bark"
-							}
-						]
-					}
-				}
-				title: "橡胶树边角料"
-				type: "item"
-			}]
-			x: -13.5d
-			y: 23.5d
-		}
-		{
-			dependencies: ["795C395B35395809"]
-			id: "2EE13016985061C5"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4824EB82274F2DA8"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/rubber"
-					}
-				}
-				title: "橡胶粉"
-				type: "item"
-			}]
-			x: -11.5d
-			y: 22.5d
 		}
 		{
 			dependencies: ["24384207DB9668D9"]
@@ -751,10 +716,6 @@
 		}
 		{
 			dependencies: ["63BF49635AEF3AF8"]
-			description: [
-				"开采得到的&a粗矿&r需要先经过粉碎轮处理, 破碎后形成粒度更细的&b粉碎矿&r"
-				"随后对&b粉碎矿&r进行水洗处理, 通过清洗与分离最终获得&c矿粉&r"
-			]
 			id: "0A7ACD83404B2AFA"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "搭配磁铁非常好玩"
@@ -818,6 +779,7 @@
 		{
 			dependencies: ["45F48FA80A7D0340"]
 			icon: "immersiveengineering:workbench"
+			icon_scale: 2.0d
 			id: "24FBD0678ECC293A"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -878,16 +840,21 @@
 				{
 					id: "6142060D6BC72388"
 					item: "create:large_water_wheel"
+					optional_task: true
+					title: "请输入文本"
 					type: "item"
 				}
 				{
 					id: "609A9DC13B32D0C6"
 					item: "create:windmill_bearing"
+					optional_task: true
+					title: "你真有那么多风帆？"
 					type: "item"
 				}
 				{
 					id: "3A539E78CE899B58"
 					item: "create:hand_crank"
+					optional_task: true
 					title: "你确定?"
 					type: "item"
 				}
@@ -980,16 +947,16 @@
 		{
 			dependencies: ["28DFB902C00FCB4D"]
 			description: [
-				"动态储罐是一种多方块流体储存结构, 其容量会根据结构规模自动变化."
+				"&6动态储罐&r是一种多方块流体储存结构, 其容量会根据结构规模自动变化."
 				""
-				"动态储罐的容量非常恐怖, 哪怕是最小的结构都可以存储 432,000,000 mB 流体"
+				"&6动态储罐&r的容量非常恐怖, 哪怕是最小&63*3*3&r的结构都可以存储 &b432,000,000 mB&r 流体."
 				""
 				"搭建要求:"
-				" - 结构最小尺寸为 3×3×3"
-				" - 储罐内部必须保持 中空"
-				" - 至少在任意一个外侧面安装1个{mekanism:dynamic_valve, 1}动态储罐阀门"
-				" - 储罐的框架需使用有效的动态储罐方块构成. "
-				"{@pagebreak}"
+				""
+				"* 结构最小尺寸为 &e3x3x3&r"
+				"* 储罐内部必须保持&a中空&r"
+				"* 至少在任意一个外侧面安装 1 个{mekanism:dynamic_valve, 1}动态储罐阀门"
+				"* 储罐的框架需使用有效的&6动态储罐方块&r构成."
 			]
 			icon: "mekanism:dynamic_valve"
 			id: "71449F7653BC203B"
@@ -1149,10 +1116,10 @@
 		{
 			dependencies: ["28DFB902C00FCB4D"]
 			description: [
-				"这是一台早期的发电机, 虽然发电效率低下, 却能够为设备提供基础的充电服务"
+				"这是一台早期的&6发电机&r, 虽然发电效率低下, 却能够为设备提供基础的充电服务."
 				""
-				"在发电机内部放入燃料即可发电. 将工匠工作台紧贴发电机放置, 即可为工匠工作台充电"
-				"将需要充电的物品放入工匠工作台电力条下方的物品槽中, 即可为物品充电"
+				"在&6发电机&r内部放入&a燃料&r即可发电. 将&6工匠工作台&r紧贴&6发电机&r放置, 即可为&6工匠工作台&r充电."
+				"将需要充电的物品放入&6工匠工作台&r&b电力条&r下方的物品槽中, 即可为物品充电."
 			]
 			id: "0F6D17B7AF1897C4"
 			quest_enhance_disable_scroll_paging: false
@@ -1221,7 +1188,6 @@
 		}
 		{
 			dependencies: [
-				"2EE13016985061C5"
 				"50B5CFD57763580A"
 				"664B44589F807708"
 				"14FCB2B036726682"
@@ -1230,9 +1196,9 @@
 			id: "3D4750217EE8ECD1"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "367793F8DFF295ED"
-				title: "熔融硫化橡胶"
-				type: "checkmark"
+				id: "499D201D43F35028"
+				item: "cmi:cured_rubber_bucket"
+				type: "item"
 			}]
 			x: -11.5d
 			y: 20.5d
@@ -1240,10 +1206,10 @@
 		{
 			dependencies: ["29ACEBA79B437ADD"]
 			description: [
-				"把桶/碗放在树液漏斗下面之后会发现只能收集植物胶乳但是取不出来, 因为这个玩意就是收集用的, 需要用其他方式把胶乳导出来. 这个时候就可以&6用浇筑口&r把液体输出出来, 等后面就可以用流体管道输出了. "
+				"把桶/碗放在&6树液漏斗&r下面之后会发现只能收集&b植物胶乳&r但是取不出来, 因为这个玩意就是收集用的, 需要用其他方式把胶乳导出来. 这个时候就可以&6用浇筑口&r把液体输出出来, 等后面就可以用&b流体管道&r输出了."
 				"{image:cmi:textures/images/example/shuyedaochu.png width:199 height:204 align:center fit:true}"
 			]
-			hide_dependency_lines: true
+			hide_dependency_lines: false
 			hide_until_deps_complete: true
 			icon: "tconstruct:seared_faucet"
 			id: "4770FD5523E851D4"

@@ -13,6 +13,7 @@
 	quests: [
 		{
 			dependencies: ["2613E62AF5BCD9AC"]
+			hide_until_deps_complete: true
 			icon: "tconstruct:encyclopedia"
 			id: "5D0FEBD3FC3443C6"
 			quest_enhance_disable_scroll_paging: false
@@ -49,12 +50,12 @@
 				type: "item"
 			}]
 			title: "知识扩充"
-			x: 0.0d
-			y: 16.5d
+			x: -8.5d
+			y: 12.0d
 		}
 		{
 			dependencies: ["21ED583750523195"]
-			description: ["这是我为数不多能徒手挖掘的材料"]
+			description: ["这是为数不多能徒手挖掘的材料"]
 			id: "5DC78DC9A01883A1"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
@@ -76,7 +77,7 @@
 				type: "item"
 			}]
 			title: "从木头开始..."
-			x: -6.0d
+			x: -13.5d
 			y: 14.5d
 		}
 		{
@@ -90,15 +91,15 @@
 				item: "minecraft:coal"
 				type: "item"
 			}]
-			subtitle: "“热”门话题"
+			subtitle: "\"热?\"门话题"
 			tasks: [{
 				id: "6A00F0BE88FC4155"
 				item: "minecraft:furnace"
 				type: "item"
 			}]
 			title: "熔炉"
-			x: 4.0d
-			y: 18.5d
+			x: -2.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["4EAFBA3A19526127"]
@@ -113,8 +114,8 @@
 				type: "item"
 			}]
 			title: "模具"
-			x: -2.0d
-			y: 15.5d
+			x: -9.5d
+			y: 14.5d
 		}
 		{
 			dependencies: ["5DC78DC9A01883A1"]
@@ -134,7 +135,7 @@
 				type: "item"
 			}]
 			title: "木板"
-			x: -4.0d
+			x: -11.5d
 			y: 14.5d
 		}
 		{
@@ -148,18 +149,18 @@
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"
 			size: 2.0d
-			subtitle: "我的第一个构件"
+			subtitle: "你的第一个构件"
 			tags: ["achievement_toast_glow"]
 			tasks: [{
 				id: "014C592CAD33B89B"
 				item: "cmi:wooden_mechanism"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 11.5d
+			x: -10.5d
+			y: 12.0d
 		}
 		{
-			dependencies: ["2613E62AF5BCD9AC"]
+			dependencies: ["597382C5C0B525D0"]
 			description: ["它兼备&6镐&f, &6斧&f和&6锹&f的功能, 几乎能满足所有的挖掘需求. 唯一的缺点就是没有攻击力"]
 			icon: {
 				Count: 1
@@ -262,8 +263,8 @@
 				type: "item"
 			}]
 			title: "镐尖斧"
-			x: 2.0d
-			y: 15.5d
+			x: -6.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["07FD61829D499994"]
@@ -276,14 +277,14 @@
 				type: "item"
 			}]
 			title: "砖泥"
-			x: 6.0d
-			y: 11.5d
+			x: -3.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["3A4EA6A20A0727AA"]
 			id: "1231A867DC253AAA"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "原神, 启动!"
+			subtitle: "Dr.Stone"
 			tasks: [{
 				id: "02D9C6FC1909A08D"
 				item: {
@@ -296,8 +297,8 @@
 				title: "石头"
 				type: "item"
 			}]
-			x: 2.0d
-			y: 17.5d
+			x: -4.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["3A4EA6A20A0727AA"]
@@ -316,8 +317,8 @@
 				type: "item"
 			}]
 			title: "粗铜"
-			x: 4.0d
-			y: 16.5d
+			x: -5.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["17AEC8F5B7867AFE"]
@@ -336,8 +337,8 @@
 				item: "tconstruct:seared_brick"
 				type: "item"
 			}]
-			x: 8.0d
-			y: 11.5d
+			x: -1.5d
+			y: 16.5d
 		}
 		{
 			dependencies: [
@@ -354,11 +355,11 @@
 				item: "cmi:stone_mechanism"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 12.5d
+			x: 1.5d
+			y: 15.5d
 		}
 		{
-			dependencies: ["2613E62AF5BCD9AC"]
+			dependencies: ["597382C5C0B525D0"]
 			description: ["做把锹能让我更快地收集材料...或者还有&6更快的选择&f?"]
 			icon: {
 				Count: 1
@@ -375,8 +376,8 @@
 				type: "checkmark"
 			}]
 			title: "更便捷的工具"
-			x: 2.0d
-			y: 13.5d
+			x: -6.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["4840B337A93659FC"]
@@ -423,8 +424,8 @@
 				}
 			]
 			title: "原料采集"
-			x: 4.0d
-			y: 12.5d
+			x: -4.5d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -438,27 +439,20 @@
 			]
 			id: "2613E62AF5BCD9AC"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "我曾经是一枚工匠！"
-			tasks: [
-				{
-					id: "638DC71493B9BC58"
-					item: "craftingstationjei:crafting_station"
-					type: "item"
-				}
-				{
-					id: "401EBA558009E73E"
-					item: "tconstruct:tinker_station"
-					type: "item"
-				}
-				{
-					id: "34634124027B1B8B"
-					item: "tconstruct:part_builder"
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "4C232DB6EF190D82"
+				item: "tconstruct:encyclopedia"
+				type: "item"
+			}]
+			subtitle: "快捷访问周围容器"
+			tasks: [{
+				id: "638DC71493B9BC58"
+				item: "craftingstationjei:crafting_station"
+				type: "item"
+			}]
 			title: "工匠的第一步"
-			x: 0.0d
-			y: 14.5d
+			x: -8.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["29C10567663F027F"]
@@ -483,8 +477,8 @@
 				title: "铜部件"
 				type: "item"
 			}]
-			x: 8.0d
-			y: 17.5d
+			x: -1.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["3A4EA6A20A0727AA"]
@@ -502,7 +496,7 @@
 				type: "observation"
 			}]
 			title: "石英矿"
-			x: 4.0d
+			x: -5.5d
 			y: 14.5d
 		}
 		{
@@ -526,8 +520,8 @@
 				title: "磨制石英棱镜"
 				type: "item"
 			}]
-			x: 8.0d
-			y: 15.5d
+			x: -1.5d
+			y: 14.5d
 		}
 		{
 			dependencies: ["5DEF00C4138EE4FB"]
@@ -545,18 +539,19 @@
 				title: "石英"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 15.5d
+			x: -3.5d
+			y: 14.5d
 		}
 		{
 			dependencies: [
 				"73D78755B4430729"
-				"3D854C186FF6E897"
+				"1B8F6734F2F83AE3"
 			]
+			dependency_requirement: "one_started"
 			description: [
 				"有了这些, 我就能搭出一套简易的熔炼设备, &6思索&f应该能提供帮助..."
 				"一个完整的固体燃料熔化炉结构:"
-				"{image:cmi:textures/images/tconstruct/seared_melter_1.png width:133 height:115 align:center}"
+				"{image:cmi:textures/images/tconstruct/seared_melter_1.png width:133 height:115 align:center fit:true}"
 			]
 			icon: "tconstruct:seared_melter"
 			id: "26DFF62383774404"
@@ -580,6 +575,7 @@
 			]
 			shape: "gear"
 			size: 2.0d
+			subtitle: "解锁下一章！"
 			tasks: [
 				{
 					id: "5E298608B9B56D28"
@@ -609,8 +605,8 @@
 				}
 			]
 			title: "初级冶炼"
-			x: 10.0d
-			y: 14.5d
+			x: 4.0d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -633,39 +629,34 @@
 				type: "item"
 			}]
 			title: "铜锭"
-			x: 6.0d
-			y: 17.5d
+			x: -3.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["4EAFBA3A19526127"]
 			id: "76DD35F7BAB2AF34"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
+				icon: "minecraft:crafting_table"
 				id: "74F9735622F1DEC4"
-				item: "minecraft:crafting_table"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:workbenches"
+					}
+				}
+				title: "工作台"
 				type: "item"
 			}]
-			x: -2.0d
+			x: -10.5d
 			y: 13.5d
-		}
-		{
-			dependencies: ["76DD35F7BAB2AF34"]
-			hide_dependency_lines: true
-			id: "256C6C201607525D"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "更方便的东西"
-			tasks: [{
-				id: "07E1028A8A66D5A9"
-				item: "cmi:handheld_crafting_table"
-				type: "item"
-			}]
-			x: 0.0d
-			y: 12.5d
 		}
 		{
 			dependencies: ["07FD61829D499994"]
 			id: "23E3A74C5D9EEEBF"
 			quest_enhance_disable_scroll_paging: false
+			subtitle: "HAMMER！"
 			tasks: [{
 				icon: {
 					Count: 1
@@ -685,8 +676,8 @@
 				title: "锤子"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 13.5d
+			x: -2.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["23E3A74C5D9EEEBF"]
@@ -704,15 +695,16 @@
 				title: "石板"
 				type: "item"
 			}]
-			x: 8.0d
-			y: 13.5d
+			x: -0.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["26DFF62383774404"]
 			description: [
 				"一个完整的流体燃料熔化炉结构:"
-				"{image:cmi:textures/images/tconstruct/seared_melter_2.png width:133 height:115 align:center}"
+				"{image:cmi:textures/images/tconstruct/seared_melter_2.png width:133 height:115 align:center fit:true}"
 			]
+			hide_until_deps_complete: true
 			id: "7C35ECF218BDC872"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
@@ -723,17 +715,15 @@
 				type: "item"
 			}]
 			title: "流体燃料选择"
-			x: 10.0d
-			y: 16.5d
+			x: 4.0d
+			y: 14.0d
 		}
 		{
 			dependencies: ["21ED583750523195"]
 			description: [
-				"在星球地层里发现了一种特殊的晶体矿物"
-				"它的表面上一直浮动着奇怪的光辉, 似乎蕴含着能量"
-				"手上暂时没有什么鉴定材料, 但是我有一种直觉, 我可以用特殊的结构把它的能量激发出来"
-				"我需要给这种用于激发晶体能量的结构起一个名字"
-				"就叫...构件吧"
+				"在星球地层中发现了一种特殊的&b晶体矿物&r, 其表面持续浮动着异常光辉, 内部似乎蕴含着尚未释放的能量."
+				""
+				"当前手中缺乏用于成分鉴定的仪器与材料, 但基于勘测直觉, 可以通过搭建特定的多方块结构来激发并引导这股晶体能量. 现将这种用于激发晶体能量的结构正式命名为:&6构件&r."
 			]
 			id: "79EF51A3C7D8075C"
 			quest_enhance_disable_scroll_paging: false
@@ -754,16 +744,20 @@
 				type: "observation"
 			}]
 			title: "梦幻般的晶体"
-			x: -7.0d
-			y: 13.0d
+			x: -14.5d
+			y: 15.5d
 		}
 		{
 			description: [
-				"妈的, 烧的真他妈充分."
-				"要不是紧急逃生仓, 我怕是也和这船体一样支离破碎了. "
-				"空气含氧量34%, 地表重力加速度10.28m*s^-2, 有地球生物存活...啊, 这就是伊甸了. "
-				"重力, 我操的只是略不正常, 比上次那个巴...巴兰尼科夫先生发现的星球好太多了."
-				"既然这样, 得赶紧想办法活下去, 才能争取与地球的通讯..."
+				"本节点是开荒引导系统 &bL-01&r 的首次接入记录."
+				"从此刻起, 你看到的每一条任务, 都来自本单元的分析与建议."
+				"本单元只提供判定, 数据与备选方案, 不替你下决定."
+				""
+				"作为本星系第一批开拓者, 你当前仅携带&6基础工具&r与&6初始套件&r, 没有外部补给, 也没有后续后援."
+				"确认目标: 勘察地表, 采集资源, 建立第一条能够稳定运转的产线, 直到这片营地达成自持."
+				""
+				"本单元将持续分析星球环境与获取物资, 判定其类型与用途, 并给出下一步建议."
+				"按住 &e[W]&r 查看&a思索&r, 使用 &e[R]&r 与 &e[U]&r 查询配方, 任务节点会随开拓进度自动解锁."
 			]
 			disable_toast: true
 			icon: {
@@ -781,14 +775,14 @@
 			}]
 			shape: "gear"
 			size: 1.8d
-			subtitle: "紧急求助!紧急求助!"
+			subtitle: "开荒人员已抵达任务地点, 开始任务"
 			tasks: [{
 				id: "22D0220F20C29089"
 				title: "从航天事故生还"
 				type: "checkmark"
 			}]
-			title: "劫后余生"
-			x: -9.0d
+			title: "落地第一天"
+			x: -16.0d
 			y: 14.5d
 		}
 		{
@@ -799,6 +793,7 @@
 				"橡胶木板可以用于修复这把弓, 请一定要活下去. "
 			]
 			hide_dependency_lines: true
+			hide_until_deps_complete: true
 			icon: {
 				Count: 1
 				id: "minecraft:iron_sword"
@@ -866,8 +861,8 @@
 				title: "如果您处于困境"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 10.5d
+			x: -16.0d
+			y: 13.0d
 		}
 		{
 			dependencies: ["79EF51A3C7D8075C"]
@@ -878,13 +873,14 @@
 				item: "cmi:basic_mechanism_part"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 13.0d
+			x: -12.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["26DFF62383774404"]
 			description: ["村庄的工匠小屋中有大量的&6冶炼炉元件&r, 或许可以帮助你快速发展"]
 			id: "35D993D8B21B6A08"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			size: 1.5d
 			tasks: [{
@@ -895,11 +891,11 @@
 				type: "structure"
 			}]
 			title: "到达村庄"
-			x: 12.5d
-			y: 14.5d
+			x: 6.0d
+			y: 15.5d
 		}
 		{
-			dependencies: ["21ED583750523195"]
+			dependencies: ["4EAFBA3A19526127"]
 			id: "1EBE557E214AC530"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -907,8 +903,8 @@
 				item: "farmersdelight:cutting_board"
 				type: "item"
 			}]
-			x: -7.0d
-			y: 16.0d
+			x: -10.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["1EBE557E214AC530"]
@@ -924,17 +920,18 @@
 						value: "cmi:tree_barks"
 					}
 				}
-				title: "Any #cmi:tree_barks"
+				title: "树皮"
 				type: "item"
 			}]
 			title: "树皮"
-			x: -5.0d
-			y: 16.0d
+			x: -8.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["35D993D8B21B6A08"]
 			description: ["工匠砧可以制作更多工具, 以及一些具有&4特殊功能&r的工具"]
 			id: "6AF60377F2DAB309"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "你应该能找到"
 			tasks: [{
@@ -942,11 +939,11 @@
 				item: "tconstruct:tinkers_anvil"
 				type: "item"
 			}]
-			x: 14.5d
-			y: 14.5d
+			x: 8.0d
+			y: 15.5d
 		}
 		{
-			dependencies: ["6AF60377F2DAB309"]
+			dependencies: ["26DFF62383774404"]
 			description: ["                  这是你应得的"]
 			hide_dependency_lines: true
 			icon: {
@@ -997,36 +994,35 @@
 			}
 			id: "13E71E8494A3B774"
 			invisible: true
+			optional: true
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "37A2E609A9AEEAD9"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
 			subtitle: "你很清楚什么工具适应什么需求"
 			tags: ["achievement_toast_glow"]
-			tasks: [
-				{
-					id: "62D37CCF4C0F737A"
-					item: {
-						Count: 1
-						id: "tconstruct:sledge_hammer"
-						tag: {
-							Damage: 0
-							tic_broken: 0b
-						}
+			tasks: [{
+				id: "62D37CCF4C0F737A"
+				item: {
+					Count: 1
+					id: "tconstruct:sledge_hammer"
+					tag: {
+						Damage: 0
+						tic_broken: 0b
 					}
-					title: "任意 大锤"
-					type: "item"
 				}
-				{
-					count: 16L
-					id: "3DF1CBE5B92EA172"
-					item: "create:andesite_alloy"
-					type: "item"
-				}
-			]
+				title: "任意 大锤"
+				type: "item"
+			}]
 			title: "任意 大锤"
-			x: 17.5d
-			y: 15.5d
+			x: 9.0d
+			y: 14.5d
 		}
 		{
-			dependencies: ["6AF60377F2DAB309"]
+			dependencies: ["26DFF62383774404"]
 			description: ["                  这是你应得的"]
 			hide_dependency_lines: true
 			icon: {
@@ -1077,6 +1073,7 @@
 			}
 			id: "7987BD41A7A33F99"
 			invisible: true
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 16
@@ -1099,11 +1096,11 @@
 				type: "item"
 			}]
 			title: "板斧"
-			x: 16.0d
+			x: 10.5d
 			y: 15.0d
 		}
 		{
-			dependencies: ["6AF60377F2DAB309"]
+			dependencies: ["26DFF62383774404"]
 			description: [
 				"                  这是你应得的"
 				""
@@ -1158,6 +1155,7 @@
 			}
 			id: "0C1214BEA3AA5904"
 			invisible: true
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 16
@@ -1180,11 +1178,11 @@
 				type: "item"
 			}]
 			title: "矿脉锤"
-			x: 16.0d
-			y: 14.0d
+			x: 10.5d
+			y: 16.0d
 		}
 		{
-			dependencies: ["6AF60377F2DAB309"]
+			dependencies: ["26DFF62383774404"]
 			description: ["                  这是你应得的"]
 			hide_dependency_lines: true
 			icon: {
@@ -1238,6 +1236,7 @@
 			}
 			id: "27027EE58989C749"
 			invisible: true
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				count: 16
@@ -1261,9 +1260,72 @@
 				type: "item"
 			}]
 			title: "任意 开掘铲"
-			x: 17.5d
-			y: 13.5d
+			x: 9.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["73153E1AFAD14636"]
+			id: "597382C5C0B525D0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7FC38307C4C1599B"
+				item: "tconstruct:part_chest"
+				type: "item"
+			}]
+			subtitle: "我曾经是一枚工匠！"
+			tasks: [
+				{
+					id: "789F189E40301A81"
+					item: "tconstruct:tinker_station"
+					type: "item"
+				}
+				{
+					id: "750929D03F00DB77"
+					item: "tconstruct:part_builder"
+					type: "item"
+				}
+			]
+			title: "工匠的第一步"
+			x: -7.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["3D854C186FF6E897"]
+			id: "1B8F6734F2F83AE3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "783A5E1D5D82D7F4"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "tconstruct:seared_fuel_gauge"
+							}
+							{
+								Count: 1b
+								id: "tconstruct:seared_ingot_gauge"
+							}
+							{
+								Count: 1b
+								id: "tconstruct:seared_fuel_tank"
+							}
+							{
+								Count: 1b
+								id: "tconstruct:seared_ingot_tank"
+							}
+						]
+					}
+				}
+				title: "焦黑储罐"
+				type: "item"
+			}]
+			title: "磨制石英制品"
+			x: 0.5d
+			y: 14.5d
 		}
 	]
-	title: "炽焰匠心"
+	title: "炽焰匠心(已封包 修改请确认闪电羿已同意)"
 }

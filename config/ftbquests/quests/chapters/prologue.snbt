@@ -83,7 +83,7 @@
 			y: -4.5d
 		}
 		{
-			click: "file:kubejs/assets/cmi/texts/doc.txt"
+			click: "file:kubejs/assets/cmi/texts/docs.txt"
 			height: 1.0d
 			hover: [
 				"文档"
@@ -225,7 +225,7 @@
 		{
 			description: [
 				"对于魔改包玩家来说, 本整合包的魔改程度可能还不够高."
-				"因为这个整合包还在较为早期的测试阶段, 很多内容(尤其是从MEK开始的内容)还没做完."
+				"因为这个整合包还在较为早期的测试阶段, 很多内容还没做完."
 				"也请各位玩家见谅qwq"
 				""
 				"任务里的产线设计灵感来源于PVZ2早期的迷宫地图."
