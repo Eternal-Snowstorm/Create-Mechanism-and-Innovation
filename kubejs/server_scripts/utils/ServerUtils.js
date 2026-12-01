@@ -228,7 +228,7 @@ let Material = Object.freeze({
 })
 
 // 处理器
-let Print = Object.freeze({
+const Print = Object.freeze({
 	LOGIC: "ae2:printed_logic_processor",
 	CALCULATION: "ae2:printed_calculation_processor",
 	ENGINEERING: "ae2:printed_engineering_processor",
@@ -236,7 +236,7 @@ let Print = Object.freeze({
 	SUPERCONDUCTING: "neoecoae:superconducting_processor_print"
 })
 
-let Processor = Object.freeze({
+const Processor = Object.freeze({
 	CONTROL: "create_connected:control_chip",
 	LOGIC: "ae2:logic_processor",
 	CALCULATION: "ae2:calculation_processor",
@@ -246,7 +246,7 @@ let Processor = Object.freeze({
 })
 
 // 机壳系列
-let Casing = Object.freeze({
+const Casing = Object.freeze({
 	ANDESITE: "create:andesite_casing",
 	COPPER: "create:copper_casing",
 	BRONZE: "steam_letters:bronze_casing",
@@ -264,7 +264,7 @@ let Casing = Object.freeze({
 })
 
 // 木材系列
-let Wood = Object.freeze({
+const Wood = Object.freeze({
 	OAK: Object.freeze({
 		NAME: "oak",
 		SAPLING: "minecraft:oak_sapling",

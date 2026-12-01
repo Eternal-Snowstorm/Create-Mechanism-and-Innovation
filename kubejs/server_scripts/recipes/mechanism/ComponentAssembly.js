@@ -1,84 +1,226 @@
 ServerEvents.recipes((event) => {
 	let { thermal_extra } = event.getRecipes()
 
-	// 金质构件
-	thermal_extra.component_assembly(Mechanisms.GOLD.COM, [
+	/**
+	 * 配方构建器
+	 * @param {Object} mechanism
+	 * @param {Internal.Ingredient[]|(Internal.InputFluid_|InputItem_)[]} ingredients
+	 */
+	function addMechanism(mechanism, ingredients) {
+		/**
+		 * 
+		 * @param {ConcatArray<Internal.Ingredient>[]} part 
+		 * @returns 
+		 */
+		function add(part) {
+			return thermal_extra.component_assembly(
+				mechanism.COM,
+				ingredients.concat(part)
+			)
+		}
+
+		return {
+			basic: () => {
+				return add(Mechanisms.PART.BASIC)
+			},
+			magic: () => {
+				return add(Mechanisms.PART.MAGIC)
+			},
+			mecha: () => {
+				return add(Mechanisms.PART.MECHA)
+			},
+			engin: () => {
+				return add(Mechanisms.PART.ENGIN)
+			},
+			flux: () => {
+				return add(Mechanisms.PART.FLUX)
+			},
+			general: () => {
+				return add(Mechanisms.PART.GENERAL)
+			},
+			space: () => {
+				return add(Mechanisms.PART.SPACE)
+			},
+			quantum: () => {
+				return add(Mechanisms.PART.QUANTUM)
+			},
+			final: () => {
+				return add(Mechanisms.PART.FINAL)
+			}
+		}
+	}
+
+	// 存储
+	addMechanism(Mechanisms.WOODEN, [
+		"#forge:rods/wooden",
+		"#cmi:tree_barks",
+		"#minecraft:logs"
+	]).basic()
+
+	// 热能
+	addMechanism(Mechanisms.STONE, [
+		"tconstruct:scorched_brick",
+		"#forge:clay",
+		"#forge:stone"
+	]).basic()
+
+	// 流体
+	addMechanism(Mechanisms.COPPER, [
+		Fluid.of("minecraft:water", 1000),
+		"#forge:glass",
+		"thermal:cured_rubber"
+	]).mecha()
+
+	// 磁力
+	addMechanism(Mechanisms.IRON, [
+		"#forge:nuggets/iron",
+		"#vintageimprovements:springs/iron",
+		"#forge:wires/iron"
+	]).basic()
+
+	// 自然
+	addMechanism(Mechanisms.NATURE, [
+		"#minecraft:small_flowers",
+		Fluid.of("minecraft:water", 1000),
+		"#forge:seeds"
+	]).magic()
+
+	// 生铁
+	addMechanism(Mechanisms.PIG_IRON, [
+		Fluid.of("tconstruct:molten_pig_iron", 810),
+		"#forge:rods/pig_iron"
+	]).magic()
+
+	// 秘药
+	addMechanism(Mechanisms.POTION, [
+		"minecraft:golden_apple",
+		"minecraft:golden_carrot",
+		"minecraft:glistering_melon_slice"
+	]).magic()
+
+	// 多彩
+	addMechanism(Mechanisms.COLOR, [
+		"#forge:dyes/red",
+		"#forge:dyes/green",
+		"#forge:dyes/blue",
+	]).magic()
+
+	// 附魔
+	addMechanism(Mechanisms.ENCHANTED, [
+		"create:experience_nugget",
+		Fluid.of("create_enchantment_industry:experience", 50)
+	]).magic()
+
+	// 下界
+	addMechanism(Mechanisms.NETHER, [
+		"minecraft:magma_cream",
+		Fluid.of("tconstruct:liquid_soul"),
+		"#forge:nuggets/gold"
+	]).magic()
+
+	// 幽匿
+	addMechanism(Mechanisms.SCULK, [
+		"minecraft:echo_shard",
+		"#forge:gems/charged_amethyst"
+	]).magic()
+
+	// 末影
+	addMechanism(Mechanisms.ENDER, [
+		"#forge:ender_pearls",
+		Fluid.of("thermal:ender", 250),
+		"#forge:gems/sapphire"
+	]).magic()
+
+	// 动能
+	addMechanism(Mechanisms.ANDESITE, [
+		Fluid.of("cmi:molten_andesite_alloy", 90),
+		"#create:incomplete_cogwheels",
+		"#create:incomplete_large_cogwheels",
+	]).mecha()
+
+	// 铁路
+	addMechanism(Mechanisms.RAILWAY, [
+		Fluid.of("cmi:molten_industrial_iron", 90),
+		"#create:incomplete_cogwheels",
+		"#forge:plates/brass"
+	]).mecha()
+
+	// 线圈
+	addMechanism(Mechanisms.COIL, [
+		"cmi:motor_rotor",
+		Fluid.of("immersiveengineering:redstone_acid"),
+		"#forge:plates/electrum"
+	]).engin()
+
+	// 并行
+	addMechanism(Mechanisms.GOLD, [
 		"#forge:plates/gold",
 		Mechanisms.GOLD.AUG,
 		"#forge:nuggets/gold",
-		"#forge:dusts/cinnabar",
-		Mechanisms.PART.FLUX
-	])
+		"#forge:dusts/cinnabar"
+	]).flux()
 
-	// 感光构件
-	thermal_extra.component_assembly(Mechanisms.PHOTO.COM, [
+	// 感光
+	addMechanism(Mechanisms.PHOTO, [
 		"#forge:prisms/polished_quartz",
 		"cmi:resonant_tube",
 		"#forge:prisms/pure_quartz",
-		"#forge:dusts/amethyst",
-		Mechanisms.PART.FLUX
-	])
+		"#forge:dusts/amethyst"
+	]).flux()
 
-	// 热力构件
-	thermal_extra.component_assembly(Mechanisms.THERMAL.COM, [
+	// 热力
+	addMechanism(Mechanisms.THERMAL, [
 		"#forge:plates/invar",
 		Mechanisms.THERMAL.AUG,
 		"#forge:rods/nickel",
-		"#forge:wires/copper",
-		Mechanisms.PART.FLUX
-	])
+		"#forge:wires/copper"
+	]).flux()
 
-	// 强化构件
-	thermal_extra.component_assembly(Mechanisms.REINFORCED.COM, [
+	// 强化
+	addMechanism(Mechanisms.REINFORCED, [
 		"#forge:plates/electrum",
 		Mechanisms.REINFORCED.AUG,
 		"#forge:rods/nickel",
-		"#forge:wires/signalum",
-		Mechanisms.PART.FLUX
-	])
+		"#forge:wires/signalum"
+	]).flux()
 
-	// 线圈构件
-	thermal_extra.component_assembly(Mechanisms.COIL.COM, [
+	// 线圈
+	addMechanism(Mechanisms.COIL, [
 		Fluid.of("immersiveengineering:redstone_acid", 200),
 		"#forge:plates/iron",
 		"cmi:motor_rotor",
-		"#forge:plates/electrum",
-		Mechanisms.PART.ENGIN
-	])
+		"#forge:plates/electrum"
+	]).engin()
 
-	// 钴质构件
-	thermal_extra.component_assembly(Mechanisms.COBALT.COM, [
+	// 钴质
+	addMechanism(Mechanisms.COBALT, [
 		Fluid.of("tconstruct:molten_cobalt", 90),
 		"#forge:plates/cobalt",
 		Mechanisms.COBALT.AUG,
-		"#forge:dusts/apatite",
-		Mechanisms.PART.ENGIN
-	])
+		"#forge:dusts/apatite"
+	]).engin()
 
-	// 智能构件
-	thermal_extra.component_assembly(Mechanisms.SMART.COM, [
+	// 智能
+	addMechanism(Mechanisms.SMART, [
 		Fluid.of("immersiveengineering:redstone_acid", 100),
 		"#forge:plates/silver",
 		Mechanisms.SMART.AUG,
-		"ae2:fluix_crystal",
-		Mechanisms.PART.ENGIN
-	])
+		"ae2:fluix_crystal"
+	]).engin()
 
-	// 轻工构件
-	thermal_extra.component_assembly(Mechanisms.LIGHT.COM, [
+	// 轻工
+	addMechanism(Mechanisms.LIGHT, [
 		Fluid.of("immersiveengineering:creosote", 100),
 		"#forge:plates/industrial_iron",
 		Mechanisms.LIGHT.AUG,
-		"#forge:rods/constantan",
-		Mechanisms.PART.ENGIN
-	])
+		"#forge:rods/constantan"
+	]).engin()
 
-	// 重工构件
-	thermal_extra.component_assembly(Mechanisms.HEAVY.COM, [
+	// 重工
+	addMechanism(Mechanisms.HEAVY, [
 		Fluid.of("thermal_extra:lubricant", 100),
 		"#forge:plates/steel",
 		Mechanisms.HEAVY.AUG,
-		"#forge:rods/invar",
-		Mechanisms.PART.ENGIN
-	])
+		"#forge:rods/invar"
+	]).engin()
 })
