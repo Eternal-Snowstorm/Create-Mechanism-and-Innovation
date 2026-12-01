@@ -10,7 +10,19 @@ function splitTag(tag) {
 	return tagList
 }
 
+/**
+ * @typedef {Special.ItemTag | Special.BlockTag | Special.FluidTag | Special.EntityTypeTag | Special.BiomeTag} Tag
+ */
+
+/**
+ * @param {Tag} tags
+ * @param {Tag} target
+ */
 function advancedAdd(tags, target) {
+	/**
+	 * 
+	 * @param {string} tag 
+	 */
 	function tempAddTag(tag) {
 		if (tag.includes("/")) {
 			let tagList = splitTag(tag)
