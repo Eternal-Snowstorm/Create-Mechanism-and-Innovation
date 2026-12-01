@@ -1,18 +1,19 @@
-filename = 'sophisticatedcore-1.20.1-1.5.41.2500.jar'
+filename = 'sophisticatedcore-1.20.1-1.5.42.2509.jar'
 name = 'Sophisticated Core'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'sophisticatedcore-1.20.1-1.5.41.2500.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'sophisticatedcore-1.20.1-1.5.42.2509.jar'
 
 [download]
-hash = 'dd2a903250c5d7fd8f5ef5a0ca83babf27303bb6'
+hash = '9e7eff323116c0fe976f929a0397a7836cb50120'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9806985
+file-id = 9893429
 project-id = 618298

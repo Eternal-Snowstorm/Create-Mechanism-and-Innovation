@@ -1,35 +1,32 @@
-filename = 'MultiBuilderTool-1.20.1-1.0.31.jar'
+filename = 'MultiBuilderTool-1.20.1-1.0.32.jar'
 name = 'Multibuilder Tool'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'MultiBuilderTool-1.20.1-1.0.31.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'MultiBuilderTool-1.20.1-1.0.32'
 
 [download]
-hash = 'ad2fffedf58b03deaec98e7818903f72455935bf'
+hash = 'db5e246788cc5946a240681855e373bf6e93eebb'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9753076
+file-id = 9914530
 project-id = 827020
 
 [[x-prismlauncher-dependencies]]
-addonId = '1343065'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '840010'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '231951'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
 addonId = '1337238'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '898746'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1343065'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -41,7 +38,11 @@ addonId = '224791'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '898746'
+addonId = '231951'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '840010'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]

@@ -109,6 +109,7 @@ ea6930c226929c0f65c0d5a3f74b63ea4e0958bd	mods/JavaScriptJS-2001-1.0.3.jar	https:
 8ee6cbc4b777c2e2604dbd7e38ca719ca46c8c1b	mods/JEIGuess-0.7.0.jar	https://edge.forgecdn.net/files/9571/308/JEIGuess-0.7.0.jar	curseforge:1696705	
 0aa9c598105938ee0be35f1c1b31ab5d936b0ef6	mods/jeiintegration_1.20.1-10.0.0.jar	https://edge.forgecdn.net/files/4999/754/jeiintegration_1.20.1-10.0.0.jar	curseforge:265917	
 b937806f542099faf1b8df9b88ab425158a55183	mods/jei-1.20.1-forge-15.75.0.244.jar	https://edge.forgecdn.net/files/9882/487/jei-1.20.1-forge-15.75.0.244.jar	curseforge:238222	
+85171dfdeb2fddb4d3435a1bbbdce4f4d2e508bd	mods/jeioptimizer-1.20.1-1.2.7-15.74.jar	https://edge.forgecdn.net/files/9493/620/jeioptimizer-1.20.1-1.2.7-15.74.jar	curseforge:1570444	
 8e505494868ab0dbda2aab68d0d65480e558b690	mods/JEI Ores-1.20.1-1.0.3.jar	https://edge.forgecdn.net/files/8581/528/JEI%20Ores-1.20.1-1.0.3.jar	curseforge:1425991	
 a2d05f0e70ac59ea44f44642f94c0f99f4e80417	mods/jupiter-2.3.7-1.20.1-forge.jar	https://edge.forgecdn.net/files/7738/299/jupiter-2.3.7-1.20.1-forge.jar	curseforge:1072905	
 d5f0f8447612b30ae9b94ddd2b4d711cdf6d0f57	mods/jecharacters-1.20.1-forge-4.6.12.jar	https://edge.forgecdn.net/files/9163/762/jecharacters-1.20.1-forge-4.6.12.jar	curseforge:250702	
@@ -146,7 +147,7 @@ fcebe51e3c2ca34793f9b132fa05b5494ffc76a4	mods/ModernUI-Forge-1.20.1-3.12.0.1-uni
 3bc9424f39067142bea6852c33cd6e88d8e9adf9	mods/modernfix-forge-5.28.9-mc1.20.1.jar	https://edge.forgecdn.net/files/9861/334/modernfix-forge-5.28.9-mc1.20.1.jar	curseforge:790626	
 31f9486bebffd731966227c526d7363f27ba5c8f	mods/moreburners-1.20.1-0.3.5.jar	https://edge.forgecdn.net/files/7395/216/moreburners-1.20.1-0.3.5.jar	curseforge:1111030	
 d751153e722a4e014691c83f39f5b07c6ec5333c	mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar	https://edge.forgecdn.net/files/5338/457/MouseTweaks-forge-mc1.20.1-2.25.1.jar	curseforge:60089	
-ad2fffedf58b03deaec98e7818903f72455935bf	mods/MultiBuilderTool-1.20.1-1.0.31.jar	https://edge.forgecdn.net/files/9753/76/MultiBuilderTool-1.20.1-1.0.31.jar	curseforge:827020	
+db5e246788cc5946a240681855e373bf6e93eebb	mods/MultiBuilderTool-1.20.1-1.0.32.jar	https://edge.forgecdn.net/files/9914/530/MultiBuilderTool-1.20.1-1.0.32.jar	curseforge:827020	mods/MultiBuilderTool-1.20.1-1.0.31.jar
 b065ae0efa569626ef2b29d5a2bf7f6aa0ddba38	mods/multiblocked2-1.20.1-1.0.40.jar	https://edge.forgecdn.net/files/9788/394/multiblocked2-1.20.1-1.0.40.jar	curseforge:1104057	
 661313382f1764e14df775b0061050d946699de6	mods/MyNethersDelight-1.20.1-1.10.4-backport.1.jar	https://edge.forgecdn.net/files/8636/385/MyNethersDelight-1.20.1-1.10.4-backport.1.jar	curseforge:1003673	
 a8589de59cdd8fed9c29610e624063a2990e422b	mods/NaturesCompass-1.20.1-1.12.0-forge.jar	https://edge.forgecdn.net/files/7892/948/NaturesCompass-1.20.1-1.12.0-forge.jar	curseforge:252848	
@@ -188,7 +189,7 @@ e963794076d2799db02eb91c4d61278ae8d4f179	mods/OctoLib-FORGE-0.5.0.2-1.20.1.jar	h
 c6a8b553bc95a39b16af4d272c8afccf6df55d70	mods/smartercontraptionstorage-1.20.1-6.0.0-1.4.5.jar	https://edge.forgecdn.net/files/7383/922/smartercontraptionstorage-1.20.1-6.0.0-1.4.5.jar	curseforge:1050582	
 3fd79132dba444bd109b5de4ad75dee06a48e130	mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar	https://edge.forgecdn.net/files/5016/280/smoothboot%28reloaded%29-mc1.20.1-0.0.4.jar	curseforge:633412	
 0942539932930b2f3ccf2e42cdbe5aad6dd1a7fd	mods/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar	https://edge.forgecdn.net/files/9758/729/sophisticatedbackpacks-1.20.1-3.26.22.2264.jar	curseforge:422301	
-dd2a903250c5d7fd8f5ef5a0ca83babf27303bb6	mods/sophisticatedcore-1.20.1-1.5.41.2500.jar	https://edge.forgecdn.net/files/9806/985/sophisticatedcore-1.20.1-1.5.41.2500.jar	curseforge:618298	
+9e7eff323116c0fe976f929a0397a7836cb50120	mods/sophisticatedcore-1.20.1-1.5.42.2509.jar	https://edge.forgecdn.net/files/9893/429/sophisticatedcore-1.20.1-1.5.42.2509.jar	curseforge:618298	mods/sophisticatedcore-1.20.1-1.5.41.2500.jar
 b4d4caae7a79ad13f10ad1948e48b17fabae90a4	mods/SophisticatedSorter-forge-1.20.1-1.1.1.jar	https://edge.forgecdn.net/files/8879/811/SophisticatedSorter-forge-1.20.1-1.1.1.jar	curseforge:1375092	
 231fb325368c0660954f47bfb03493f5246fa4d1	mods/spark-1.10.53-forge.jar	https://edge.forgecdn.net/files/4738/952/spark-1.10.53-forge.jar	curseforge:361579	
 f7fa1fd0c633b10f98d7f0f97766b95aac1a2dc0	mods/solcarrot-1.20.1-1.15.1.jar	https://edge.forgecdn.net/files/4888/575/solcarrot-1.20.1-1.15.1.jar	curseforge:277616	
