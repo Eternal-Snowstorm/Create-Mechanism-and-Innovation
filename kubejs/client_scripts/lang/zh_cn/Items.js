@@ -49,6 +49,15 @@ ClientEvents.lang("zh_cn", (event) => {
 		event.add(`item.${Cmi.MODID}.bronze_${key}_cast`, `${name}青铜质铸模`)
 	}
 
+	/**
+	 * 
+	 * @param {string} key 
+	 * @param {string} name 
+	 */
+	function addMoleLang(key, name) {
+		event.add(`mold.createdieselgenerators.${key}`, `${name}铸模`)
+	}
+
 	// 锭
 	addItemLang("overcharged_alloy_ingot", "超载合金锭")
 	addItemLang("electrolized_redstone", "电离中和红石")
@@ -396,6 +405,9 @@ ClientEvents.lang("zh_cn", (event) => {
 
 	addItemLang("vanadium_ore_chunk", "钒矿物碎块")
 	addItemLang("platinum_ore_chunk", "铂矿物碎块")
+
+	// CDG铸模
+	addMoleLang("plate", "板")
 
 	// 元件
 	addItemLang("obsidian_cell", "黑曜石元件")
