@@ -1,0 +1,26 @@
+filename = 'creategearsandtavern-1.2.0-1.20.1.jar'
+name = 'Create: Gears and Tavern'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Gears and Tavern-1.2.0-1.20.1.jar'
+
+[download]
+hash = 'ffa0b23f8259d5871ce3b0e4e36d3a9d2e6926ab'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9625448
+project-id = 1504275
+
+[[x-prismlauncher-dependencies]]
+addonId = '1475175'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '328085'
+type = 'REQUIRED'
