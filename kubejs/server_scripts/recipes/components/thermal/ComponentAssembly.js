@@ -3,7 +3,7 @@ ServerEvents.recipes((event) => {
 	const ENERGY = 16000
 
 	// 热力单元
-	thermal_extra.component_assembly("cmi:thermal_unit", [
+	thermal_extra.component_assembly("2x cmi:thermal_unit", [
 		Fluid.of("thermal:resin", 50),
 		"#forge:plates/signalum",
 		"#forge:plates/invar"
