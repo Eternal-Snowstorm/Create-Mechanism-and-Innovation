@@ -9,7 +9,7 @@ ServerEvents.recipes((event) => {
 		Fluid.of("cmi:sulfric_diesel", 500),
 		Fluid.of("cmi:kerosene", 500),
 		Fluid.of("thermal_extra:naphtha", 500)
-	], Fluid.of("createdieselgenerators:crude_oil", 2000))
+	], CreateFluidIngredient.ofTagId("forge:oil", 3000))
 		.heatRequirement(CmiHeatLevel.HEATED)
 		.id("createdieselgenerators:distillation/crude_oil")
 
