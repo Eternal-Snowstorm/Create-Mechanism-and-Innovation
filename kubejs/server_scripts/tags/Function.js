@@ -15,7 +15,7 @@ function splitTag(tag) {
  */
 
 /**
- * @param {Tag[]} tags
+ * @param {Tag[] | Tag} tags
  * @param {Tag} target
  */
 function advancedAdd(tags, target) {

@@ -131,10 +131,11 @@ StartupEvents.registry("item", (event) => {
 		"blitz",
 		"blizz"
 	]
-
 	unitTypes.forEach((type) => {
 		addItem(`${type}_unit`)
 			.texture(Cmi.loadResource(`item/material/unit/${type}`))
+			.tag(Cmi.loadResource("units"))
+			.tag(Cmi.loadResource(`units/${type}`))
 
 		addItem(`${type}_general_component`)
 			.modelJson(componentModel(type))
@@ -362,14 +363,14 @@ StartupEvents.registry("item", (event) => {
 		}
 	}
 
-	addItem("incomplete_cogwheel")
+	addItem("incomplete_cogwheel", "create:sequenced_assembly")
 		.modelJson({
 			"parent": "create:block/cogwheel_shaftless"
 		})
 		.tag("create:incomplete_cogwheels")
 		.tag(Cmi.loadResource("incomplete_items"))
 
-	addItem("incomplete_large_cogwheel")
+	addItem("incomplete_large_cogwheel", "create:sequenced_assembly")
 		.modelJson({
 			"parent": "create:block/large_cogwheel_shaftless"
 		})

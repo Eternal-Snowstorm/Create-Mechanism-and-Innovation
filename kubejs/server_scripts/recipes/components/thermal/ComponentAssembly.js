@@ -167,4 +167,16 @@ ServerEvents.recipes((event) => {
 		"6x #forge:ingots/nether_brick",
 		"8x minecraft:iron_bars"
 	]).energy(ENERGY)
+
+	// 铸铁蒸汽升级组件
+	thermal_extra.component_assembly("cmi:steam_cast_iron_upgrade", [
+		"2x #forge:plates/bronze",
+		Fluid.of("cmi:molten_cast_iron", 90 * 4)
+	])
+
+	// 钢制蒸汽升级组件
+	thermal_extra.component_assembly("cmi:steam_steel_upgrade", [
+		"2x #forge:plates/cast_iron",
+		Fluid.of("tconstruct:molten_steel", 90 * 4)
+	])
 })

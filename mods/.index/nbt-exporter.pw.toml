@@ -1,0 +1,19 @@
+filename = 'nbt_exporter-1.0.3.jar'
+name = 'NBT Exporter'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'nbt_exporter-1.0.3.jar'
+
+[download]
+hash = '8cc12c759feda22e21af7571f9cfc02e259c7e2e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9948138
+project-id = 1566447

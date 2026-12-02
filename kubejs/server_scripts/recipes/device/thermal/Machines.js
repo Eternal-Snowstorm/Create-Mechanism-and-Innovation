@@ -84,7 +84,7 @@ ServerEvents.recipes((event) => {
 	// 脱水机
 	addComponRecipe(thermal_extra, "thermal_extra:endothermic_dehydrator", [
 		Casing.THERMAL,
-		Mechanisms.REINFORCED.COM,
+		Mechanisms.THERMAL.COM,
 		"cmi:blaze_unit",
 		Mechanisms.NETHER.COM
 	]).id("thermal_extra:crafting/endothermic_dehydrator")
@@ -148,7 +148,7 @@ ServerEvents.recipes((event) => {
 	// 冷冻机
 	addComponRecipe(thermal_extra, "thermal:machine_chiller", [
 		Casing.THERMAL,
-		Mechanisms.REINFORCED.COM,
+		Mechanisms.THERMAL.COM,
 		"cmi:blizz_unit",
 		"create:propeller"
 	]).id("thermal:machine_chiller")

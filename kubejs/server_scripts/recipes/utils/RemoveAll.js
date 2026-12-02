@@ -263,7 +263,20 @@ ServerEvents.recipes((event) => {
 		"moreburners:item_application/heat_converter",
 		"createaddition:liquid_burning/biodiesel",
 		"createaddition:crafting/capacitor_1",
-		"createaddition:crafting/modular_accumulator_electrum"
+		"createaddition:crafting/modular_accumulator_electrum",
+		"vintageimprovements:crushing/basalt",
+		"thermal:bronze_dust_4",
+		"thermal_extra:soul_infused_dust",
+		"thermal_extra:shellite_dust",
+		"thermal_extra:twinite_dust",
+		"thermal_extra:dragonsteel_dust",
+		"thermal_extra:abyssal_dust",
+		"thermal:invar_dust_3",
+		"thermal:signalum_dust_4",
+		"thermal:lumium_dust_4",
+		"thermal:enderium_dust_2",
+		"createaddition:compat/immersiveengineering/crushing/coke_block",
+		"createaddition:compat/immersiveengineering/crushing/coal_coke"
 	])
 
 	let removedMods = [
