@@ -103,7 +103,7 @@ StartupEvents.registry("block", (event) => {
 		.soundType(SoundType.DEEPSLATE)
 		.hardness(15)
 		.resistance(15)
-		.tagBlock(CmiMiningLevel.NETHER.tag())
+		.tagBlock(CmiMiningLevel.DIAMOND.tag())
 		.tagBlock(CmiToolType.PICKAXE.tag())
 		.requiresTool(true)
 
