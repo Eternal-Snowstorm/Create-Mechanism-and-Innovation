@@ -14,8 +14,7 @@ ServerEvents.recipes((event) => {
 	})
 
 	// 树脂
-	thermal.crucible(
-		Fluid.of("thermal:resin", 50),
+	thermal.crucible(Fluid.of("thermal:resin", 50), [
 		"#cmi:tree_barks"
-	)
+	])
 })
