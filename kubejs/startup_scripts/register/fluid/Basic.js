@@ -119,4 +119,6 @@ StartupEvents.registry("fluid", (event) => {
 	addAloneFluid("ink")
 	// 创造溶液
 	addAloneFluid("creative_solution")
+	//液态幻晶
+	addColorFluid("liquid_dreamcore")
 })

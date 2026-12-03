@@ -147,4 +147,10 @@ ServerEvents.recipes((event) => {
 			.time(40)
 			.temperature(CmiMetal.getMetal(type).getMeltingPoint())
 	})
+
+	// 液态幻晶
+	tconstruct.melting(Fluid.of("cmi:liquid_dreamcore", 100))
+		.ingredient("cmi:dreamcore")
+		.time(20 * 5)
+		.temperature(2000)
 })
