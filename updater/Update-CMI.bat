@@ -1,6 +1,7 @@
 @echo off
 rem ===========================================================================
-rem  CMI pack updater - one-click GitHub sync entry point (Windows)
+rem  CMI pack updater - one-click pack sync entry point (Windows)
+rem  Update source is configured in updater/config.json (update.preferGithub).
 rem
 rem  Double-click this file to bring this pack up to date with the GitHub repo.
 rem  It only calls update-cmi.ps1 next to it; keep both files in one folder.

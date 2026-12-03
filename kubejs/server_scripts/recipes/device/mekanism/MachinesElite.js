@@ -1,24 +1,39 @@
 ServerEvents.recipes((event) => {
 	let { neoecoae } = event.getRecipes()
 
-	// 同位素离心机
+	// 中子活化器
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:isotopic_centrifuge")
+		.itemOutput("mekanism:solar_neutron_activator")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,
-			"2x #forge:plates/composite_tungsten_steel",
-			Mechanisms.ADVANCED.COM,
+			"2x #forge:plates/composite_carbon_fiber",
+			Mechanisms.ELITE.COM,
 			Mechanisms.AIR.COM,
-			Mechanisms.NUKE.COM,
+			"ad_astra:photovoltaic_vesnium_cell",
 			"cmi:blitz_general_component"
 		])
 		.energy(2000)
-		.id("mekanism:isotopic_centrifuge")
+		.id("mekanism:solar_neutron_activator")
+
+	// 加压反应室
+	neoecoae.integrated_working_station()
+		.itemOutput("mekmm:ultimate_pressurised_reacting_factory")
+		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
+		.inputItems([
+			Casing.STAINLESS_STEEL,
+			"2x #forge:plates/composite_carbon_fiber",
+			Mechanisms.ELITE.COM,
+			Mechanisms.AIR.COM,
+			"vintageimprovements:vacuum_chamber",
+			"cmi:blitz_general_component"
+		])
+		.energy(2000)
+		.id("mekanism:pressurized_reaction_chamber")
 
 	// 化学溶解室
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:chemical_dissolution_chamber")
+		.itemOutput("mekmm:ultimate_dissolving_factory")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,
@@ -33,7 +48,7 @@ ServerEvents.recipes((event) => {
 
 	// 化学清洗室
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:chemical_washer")
+		.itemOutput("mekmm:ultimate_washing_factory")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,
@@ -48,7 +63,7 @@ ServerEvents.recipes((event) => {
 
 	// 化学结晶室
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:chemical_crystallizer")
+		.itemOutput("mekmm:ultimate_crystallizing_factory")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,

@@ -139,7 +139,7 @@ ServerEvents.recipes((event) => {
 	tconstruct.melting(Fluid.of("cmi:liquid_crystal_dreamcore", 100))
 		.ingredient("cmi:dreamcore_crystal")
 		.time(20 * 5)
-		.temperature(2000)
+		.temperature(2048)
 
 	let barTypes = [
 		"brass",

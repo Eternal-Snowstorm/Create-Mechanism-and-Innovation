@@ -1,0 +1,67 @@
+{
+  "_doc": "CMI 整合包更新器配置. 改完保存, 下次双击 updater/Update-CMI.bat 即生效.",
+  "_doc_priority": "优先级: 命令行参数 > 本文件 > 脚本内置默认值. 本文件由 Git 跟踪, 且更新时你的修改会被原样保留.",
+  "update": {
+    "_doc": "Git 更新源",
+    "preferGithub": true,
+    "_doc_preferGithub": "true = 先连 GitHub; false = 完全跳过 GitHub, 直连 Gitee 镜像. 国内网络连不上 GitHub 时改成 false, 可省掉对 GitHub 的全部连接尝试.",
+    "fallbackToGitee": true,
+    "_doc_fallbackToGitee": "只在 preferGithub 为 true 时有效. true = GitHub 探测或下载失败后自动改连 Gitee 镜像; false = 直接报错.",
+    "remoteUrl": "",
+    "_doc_remoteUrl": "GitHub 主仓库地址. 留空 = 用脚本内置官方地址 https://github.com/Eternal-Snowstorm/Create-Mechanism-and-Innovation.git",
+    "branch": "",
+    "_doc_branch": "指定分支名. 留空 = 自动探测远端默认分支."
+  },
+  "gitee": {
+    "_doc": "Gitee 镜像",
+    "remote": "gitee",
+    "_doc_remote": "本地已配置的 Gitee 远程名. 玩家先跑过 setup-gitee-sync.bat 时复用该远程, 否则直接用下面的 url.",
+    "url": "https://gitee.com/eternalsnowstorm/mechanism-and-innovation",
+    "_doc_url": "Gitee 镜像地址. 留空 = 用脚本内置默认地址.",
+    "branch": "master",
+    "_doc_branch": "Gitee 镜像的分支名. 留空 = 用 master."
+  },
+  "network": {
+    "_doc": "网络与重试",
+    "retryCount": 3,
+    "_doc_retryCount": "每个更新源的最大连接尝试次数, 取值 0 到 10. 设 0 表示该源一次都不试.",
+    "retryDelaySeconds": 3,
+    "_doc_retryDelaySeconds": "每次重试前等待的秒数, 取值 0 到 60.",
+    "lowSpeedLimitBytes": 1000,
+    "_doc_lowSpeedLimitBytes": "断流判定阈值(字节/秒). 速度低于该值且持续 lowSpeedTimeSeconds 秒, 视为断线.",
+    "lowSpeedTimeSeconds": 20,
+    "_doc_lowSpeedTimeSeconds": "断流判定的持续秒数, 取值 1 到 600.",
+    "proxy": "",
+    "_doc_proxy": "下载 mod 使用的代理, 例如 http://127.0.0.1:7890. 留空 = 不使用代理."
+  },
+  "backup": {
+    "_doc": "本地改动备份",
+    "enabled": true,
+    "_doc_enabled": "true = 更新前把本地改动与同名文件备份到 dir; false = 不备份(覆盖后无法找回, 不推荐).",
+    "dir": "updater/.rollback",
+    "_doc_dir": "备份根目录, 相对整合包根目录.",
+    "maxFileSizeMB": 200,
+    "_doc_maxFileSizeMB": "单个文件超过该大小(MB)时不备份, 取值 0 到 4096. 设 0 表示不限制.",
+    "keepCount": 0,
+    "_doc_keepCount": "更新成功后保留最近多少个备份目录, 0 = 全部保留(不自动清理)."
+  },
+  "logs": {
+    "_doc": "日志",
+    "enabled": true,
+    "_doc_enabled": "true = 把本次更新过程写入 dir 下的日志文件; false = 只在窗口显示.",
+    "dir": "updater/logs",
+    "_doc_dir": "日志目录, 相对整合包根目录."
+  },
+  "mods": {
+    "_doc": "mod 下载, 对应 updater/mods-sync.ps1",
+    "enabled": true,
+    "_doc_enabled": "true = 仓库内容更新后按 update.tsv 下载与校验 mods; false = 只更新仓库内容.",
+    "mirrorForMods": true,
+    "_doc_mirrorForMods": "true = 主下载域名失败时自动切换备用域名; false = 只试主域名, 等价命令行 -NoMirror."
+  },
+  "runtime": {
+    "_doc": "运行时行为",
+    "checkJavaProcess": true,
+    "_doc_checkJavaProcess": "true = 检测到 Java 进程时先询问再继续(游戏运行中更新容易失败); false = 不询问, 直接更新."
+  }
+}

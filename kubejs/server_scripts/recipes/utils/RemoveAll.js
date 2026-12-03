@@ -276,7 +276,11 @@ ServerEvents.recipes((event) => {
 		"thermal:lumium_dust_4",
 		"thermal:enderium_dust_2",
 		"createaddition:compat/immersiveengineering/crushing/coke_block",
-		"createaddition:compat/immersiveengineering/crushing/coal_coke"
+		"createaddition:compat/immersiveengineering/crushing/coal_coke",
+		"mekanismgenerators:generator/heat",
+		"mekmm:large_electrolytic_separator",
+		"mekmm:large_heat_generator",
+		"mekmm:large_gas_burning_generator"
 	])
 
 	let removedMods = [

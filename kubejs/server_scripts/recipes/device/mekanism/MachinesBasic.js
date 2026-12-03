@@ -3,7 +3,7 @@ ServerEvents.recipes((event) => {
 
 	// 富集仓
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:enrichment_chamber")
+		.itemOutput("mekanism:ultimate_enriching_factory")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,
@@ -17,7 +17,7 @@ ServerEvents.recipes((event) => {
 
 	// 锯木机
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:precision_sawmill")
+		.itemOutput("mekanism:ultimate_sawing_factory")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,
@@ -31,7 +31,7 @@ ServerEvents.recipes((event) => {
 
 	// 融合机
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:combiner")
+		.itemOutput("mekanism:ultimate_combining_factory")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,
@@ -45,7 +45,7 @@ ServerEvents.recipes((event) => {
 
 	// 粉碎机
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:crusher")
+		.itemOutput("mekanism:ultimate_crushing_factory")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,
@@ -59,7 +59,7 @@ ServerEvents.recipes((event) => {
 
 	// 熔炼炉
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:energized_smelter")
+		.itemOutput("mekanism:ultimate_smelting_factory")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,
@@ -71,17 +71,17 @@ ServerEvents.recipes((event) => {
 		.energy(2000)
 		.id("mekanism:energized_smelter")
 
-	// 锇压缩仓
+	// 种植站
 	neoecoae.integrated_working_station()
-		.itemOutput("mekanism:osmium_compressor")
+		.itemOutput("mekmm:ultimate_planting_factory")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Casing.STAINLESS_STEEL,
-			"2x #forge:plates/composite_tungsten_steel",
-			Mechanisms.ADVANCED.COM,
-			Mechanisms.AIR.COM,
-			"cmi:blizz_general_component"
+			"2x #forge:plates/industrial_iron",
+			Mechanisms.BASIC.COM,
+			Mechanisms.NATURE.COM,
+			"cmi:blitz_general_component"
 		])
 		.energy(2000)
-		.id("mekanism:osmium_compressor")
+		.id("mekmm:planting_station")
 })

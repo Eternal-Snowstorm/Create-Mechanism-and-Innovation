@@ -1,4 +1,4 @@
-# 合作者 · 一键更新(GitHub 主源 + Gitee 镜像兜底)
+# 合作者 · 一键更新(更新源由 config.json 配置, 默认 GitHub 优先)
 
 > 本文件与 `Update-CMI.bat`, `update-cmi.ps1` 一起放在 **`updater/` 目录下, 随整合包分发给合作者**
 > (`updater/dev/` 才是被 `.gitignore` 忽略的开发目录). 
@@ -10,7 +10,8 @@
 | 文件 | 作用 |
 |---|---|
 | `Update-CMI.bat` | 双击入口(纯 ASCII, 只负责 `chcp`, 开场画面与调用下面那个脚本) |
-| `update-cmi.ps1` | 全部同步逻辑与中文提示(GitHub 优先, Gitee 镜像兜底) |
+| `update-cmi.ps1` | 全部同步逻辑与中文提示(更新源按 config.json 选择) |
+| `config.json` | 更新器配置: 是否优先 GitHub, 重试次数, 代理, 备份与日志开关等 |
 | `CLIENT-README.md` | 本说明 |
 | `dev\_bomprobe.ps1` | 开发组自检: 检查 `updater\` 与 `updater\dev\` 下的 `.ps1` 是否都是 UTF-8 with BOM |
 
@@ -23,7 +24,7 @@
 > 实在找不到时会弹窗让你手动选文件夹. 
 > `Update-CMI.bat` 与 `update-cmi.ps1` 必须放在**同一个文件夹**里(默认就是 `updater/`). 
 
-## 二, 更新源: 先 GitHub, 连不上自动走 Gitee
+## 二, 更新源: 默认 GitHub 优先, 可配置成直接走 Gitee
 
 脚本不再只认 GitHub 一个源头. 顺序是: 
 
@@ -34,7 +35,7 @@
 
 「连不上」包含两种实测会发生的两种情况, 两种都会触发兜底: 
 
-- **探测阶段失败**: `git ls-remote` 连不上 GitHub(被墙, 公司网络拦截, DNS 污染等), 重试 3 次后切 Gitee；
+- **探测阶段失败**: `git ls-remote` 连不上 GitHub(被墙, 公司网络拦截, DNS 污染等), 重试 `network.retryCount` 次(默认 3 次)后切 Gitee；
 - **下载阶段失败**: 探测通了但 `git fetch` 断流/超时(慢网, 丢包), 同样切 Gitee 重新下载. 
 
 兜底的几个细节: 
@@ -47,6 +48,39 @@
 - 窗口里会打印 `目标分支: main (来源: GitHub)` 或 `目标分支: master (来源: Gitee 镜像)`, 
   最后的总结里也有 `更新来源: GitHub / Gitee 镜像` 一行, 日志同样记录. 
 
+## 二点五, 配置文件 `updater/config.json`
+
+双击 `Update-CMI.bat` 之外, 还可以改 `updater/config.json` 调整更新行为.
+优先级为 **命令行参数 > `config.json` > 脚本内置默认值**. 文件写错不会让更新失败:
+脚本逐项校验, 出错的项**回退默认值**, 并在窗口里打印一行 `[配置] ...` 说明是哪一项.
+
+最常用的一项(国内网络必看):
+
+- `update.preferGithub`
+  - `true`(默认): 先连 GitHub, 连不上再按 `update.fallbackToGitee` 决定是否改连 Gitee 镜像;
+  - `false`: **完全跳过 GitHub**, 探测与下载一次都不碰 GitHub, 直接连 Gitee 镜像.
+    连不上 GitHub 时把它改成 `false`, 就不会再被 GitHub 的探测与重试卡住.
+
+其余可调项(完整说明见 `config.json` 里每个键旁的 `_doc_*` 字段):
+
+- `update.fallbackToGitee`: GitHub 失败后是否改连镜像, 默认 `true`;
+- `update.remoteUrl` / `update.branch`: 覆盖仓库地址与分支, 留空表示自动;
+- `gitee.remote` / `gitee.url` / `gitee.branch`: 镜像的远程名, 地址与分支;
+- `network.retryCount`: 每个源的最大连接尝试次数, 默认 `3`, 取值 `0` 到 `10`, 设 `0` 表示该源一次都不试;
+- `network.retryDelaySeconds`: 重试间隔秒数, 默认 `3`;
+- `network.lowSpeedLimitBytes` / `network.lowSpeedTimeSeconds`: 断流判定, 默认 `1000` 字节每秒与 `20` 秒;
+- `network.proxy`: 下载 mod 用的代理, 例如 `http://127.0.0.1:7890`;
+- `backup.enabled` / `backup.dir` / `backup.maxFileSizeMB` / `backup.keepCount`: 备份开关, 目录, 单文件上限(MB), 保留份数(0 = 全保留);
+- `logs.enabled` / `logs.dir`: 是否写日志文件与日志目录;
+- `mods.enabled`: 是否在仓库更新后按 `update.tsv` 下载 mods;
+- `mods.mirrorForMods`: mod 下载是否允许切换备用域名(等价命令行 `-NoMirror` 的反面);
+- `runtime.checkJavaProcess`: 检测到 Java 进程时是否先询问.
+
+**改过的 `config.json` 不会被更新覆盖**: 脚本在写入最新版之前把它读进内存, 写完再原样写回;
+若新版增加了配置项, 窗口里会提示 `新版配置多了这些项: ...`, 可按需手动补进去(不补也能跑, 缺的项用默认值).
+
+命令行也能临时覆盖, 例如 `Update-CMI.bat -Config 另一个配置.json` 或 `Update-CMI.bat -RemoteUrl <地址>`.
+
 ## 三, 为什么要用这个, 而不是让他自己 `git pull`
 
 合作者不用理解 Git. 这个脚本把「不熟悉 Git 的人同步时最常踩的坑」全部包掉了: 
@@ -57,7 +91,7 @@
 | 自己改过 `config` / `kubejs` 里的文件 | **先整份备份**到 `updater\.rollback\<时间戳>-before-github-update\modified-from-local\`, 再对齐最新版(不丢他的改动) |
 | 本地多出一些新版也有的同名文件 | 先把这些文件**移入备份**(`replaced-by-update\`), 否则 Git 会拒绝覆盖, 报"would be overwritten" |
 | 上次更新到一半关了窗口 | 自动清理残留的 `rebase` / `merge` / `index.lock`(这是「越更新越坏」的头号原因) |
-| 网络抖一下 | 自动重试 3 次, 每次间隔 3 秒 |
+| 网络抖一下 | 自动重试(次数与间隔见 `updater/config.json`, 默认 3 次 / 3 秒) |
 | **连不上 GitHub(被墙 / 公司网络 / 慢网断流)** | **自动改用 Gitee 镜像源, 不用手动切换, 不用开代理** |
 | 远程地址还指着旧的 Gitee 镜像 | 自动把 `origin` 切到 GitHub |
 | Git 报 `dubious ownership` | 自动把整合包目录加入 `safe.directory` |
