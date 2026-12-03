@@ -17,10 +17,11 @@ ServerEvents.recipes((event) => {
 
 	/**
 	 * 
-	 * @param {Number} temperature
+	 * @param {number} temperature
 	 */
 	AlloyingRecipe.prototype.temperature = function (temperature) {
 		this.meltingPoint = temperature
+		return this
 	}
 
 	/**
@@ -149,6 +150,7 @@ ServerEvents.recipes((event) => {
 		.mixing()
 
 	new AlloyingRecipe("lumium", 4)
+		.temperature(1564)
 		.input([
 			Fluid.of("tconstruct:molten_gold", 90),
 			Fluid.of("tconstruct:molten_tin", 270),
