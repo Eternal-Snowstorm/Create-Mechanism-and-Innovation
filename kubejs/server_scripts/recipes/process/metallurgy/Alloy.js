@@ -140,10 +140,12 @@ ServerEvents.recipes((event) => {
 		.mixing()
 
 	new AlloyingRecipe("lumium", 4)
+		.temperature(2000)
 		.input([
 			Fluid.of("tconstruct:molten_gold", 90),
 			Fluid.of("tconstruct:molten_tin", 270),
-			Fluid.of("thermal:glowstone", 500)
+			Fluid.of("thermal:glowstone", 500),
+			Fluid.of("cmi:liquid_dreamcore", 100)
 		])
 		.alloy("tconstruct:smeltery/alloys/molten_lumium")
 		.mixing()
@@ -208,4 +210,55 @@ ServerEvents.recipes((event) => {
 		])
 		.alloy("tconstruct:smeltery/alloys/molten_knightslime")
 		.mixing()
+
+	new AlloyingRecipe("soul_infused", 2)
+		.temperature(2000)
+		.input([
+			Fluid.of("tconstruct:liquid_soul", 500),
+			Fluid.of("tconstruct:molten_iron", 90),
+			Fluid.of("tconstruct:molten_copper", 90),
+			Fluid.of("cmi:liquid_dreamcore", 100)
+		])
+		.alloy("tconstruct:smeltery/alloys/molten_soul_infused")
+		.mixing()
+
+	new AlloyingRecipe("twinte", 2)
+		.temperature(2000)
+		.input([
+			Fluid.of("tconstruct:molten_tin", 180),
+			Fluid.of("tconstruct:molten_obsidian", 250),
+			Fluid.of("tconstruct:blazing_blood", 100),
+			Fluid.of("cmi:liquid_dreamcore", 100)
+		])
+		.alloy("tconstruct:smeltery/alloys/molten_twinte")
+		.mixing()
+
+	new AlloyingRecipe("shellite", 2)
+		.temperature(2000)
+		.input([
+			Fluid.of("tconstruct:molten_lead", 90),
+			Fluid.of("tconstruct:molten_nickel", 90),
+			Fluid.of("tconstruct:ender_slime", 250),
+			Fluid.of("cmi:liquid_dreamcore", 100)
+		])
+
+	new AlloyingRecipe("dragonsteel", 2)
+		.temperature(2115)
+		.input([
+			Fluid.of("thermal:resonating_ender", 250),
+			Fluid.of("thermal:destabilized_redstone", 100),
+			Fluid.of("create_central_kitchen:dragon_breath", 250),
+			Fluid.of("thermal:energized_glowstone", 250),
+			Fluid.of("cmi:liquid_dreamcore", 100)
+		])
+
+	new AlloyingRecipe("abyssal", 2)
+		.temperature(2000)
+		.input([
+			Fluid.of("create_central_kitchen:dragon_breath", 250),
+			Fluid.of("thermal:energized_glowstone", 250),
+			Fluid.of("tconstruct:molten_netherite", 90),
+			Fluid.of("tconstruct:molten_amethyst", 100),
+			Fluid.of("cmi:liquid_dreamcore", 100)
+		])
 })
