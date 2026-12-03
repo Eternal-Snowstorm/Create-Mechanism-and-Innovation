@@ -17,6 +17,14 @@ ServerEvents.recipes((event) => {
 
 	/**
 	 * 
+	 * @param {Number} temperature
+	 */
+	AlloyingRecipe.prototype.temperature = function (temperature) {
+		this.meltingPoint = temperature
+	}
+
+	/**
+	 * 
 	 * @param {Internal.InputFluid[]} input 
 	 */
 	AlloyingRecipe.prototype.input = function (input) {
@@ -33,6 +41,7 @@ ServerEvents.recipes((event) => {
 		let tconBuilder = tconstruct.alloy(this.resultFluid)
 			.temperature(this.meltingPoint)
 			.inputs(this.alloyInput)
+
 
 		if (id != null) {
 			tconBuilder.id(id)
