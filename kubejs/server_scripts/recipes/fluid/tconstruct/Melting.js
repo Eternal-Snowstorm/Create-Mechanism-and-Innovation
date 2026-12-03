@@ -135,6 +135,12 @@ ServerEvents.recipes((event) => {
 		.time(2 * 20)
 		.temperature(CmiMetal.getMetal("andesite_alloy").getMeltingPoint())
 
+	// 液态幻晶
+	tconstruct.melting(Fluid.of("cmi:liquid_crystal_dreamcore", 100))
+		.ingredient("cmi:dreamcore_crystal")
+		.time(20 * 5)
+		.temperature(2000)
+
 	let barTypes = [
 		"brass",
 		"copper",

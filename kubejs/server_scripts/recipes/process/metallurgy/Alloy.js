@@ -18,6 +18,15 @@ ServerEvents.recipes((event) => {
 
 	/**
 	 * 
+	 * @param {number} temperature
+	 */
+	AlloyingRecipe.prototype.temperature = function (temperature) {
+		this.meltingPoint = temperature
+		return this
+	}
+
+	/**
+	 * 
 	 * @param {Internal.InputFluid[]} input 
 	 */
 	AlloyingRecipe.prototype.input = function (input) {
@@ -34,6 +43,7 @@ ServerEvents.recipes((event) => {
 		let tconBuilder = tconstruct.alloy(this.resultFluid)
 			.temperature(this.meltingPoint)
 			.inputs(this.alloyInput)
+
 
 		if (id != null) {
 			tconBuilder.id(id)
@@ -151,10 +161,12 @@ ServerEvents.recipes((event) => {
 
 	// 流明
 	new AlloyingRecipe("lumium", 4)
+		.temperature(1564)
 		.input([
 			Fluid.of("tconstruct:molten_gold", 90),
 			Fluid.of("tconstruct:molten_tin", 270),
-			Fluid.of("thermal:glowstone", 500)
+			Fluid.of("thermal:glowstone", 500),
+			Fluid.of("cmi:liquid_crystal_dreamcore", 100)
 		])
 		.alloy("tconstruct:smeltery/alloys/molten_lumium")
 		.mixing()
@@ -226,4 +238,55 @@ ServerEvents.recipes((event) => {
 		])
 		.alloy("tconstruct:smeltery/alloys/molten_knightslime")
 		.mixing()
+
+	new AlloyingRecipe("soul_infused", 2)
+		.temperature(2011)
+		.input([
+			Fluid.of("tconstruct:liquid_soul", 500),
+			Fluid.of("tconstruct:molten_iron", 90),
+			Fluid.of("tconstruct:molten_copper", 90),
+			Fluid.of("cmi:liquid_crystal_dreamcore", 100)
+		])
+		.alloy("tconstruct:smeltery/alloys/molten_soul_infused")
+		.mixing()
+
+	new AlloyingRecipe("twinite", 2)
+		.temperature(1952)
+		.input([
+			Fluid.of("tconstruct:molten_tin", 180),
+			Fluid.of("tconstruct:molten_obsidian", 250),
+			Fluid.of("tconstruct:blazing_blood", 100),
+			Fluid.of("cmi:liquid_crystal_dreamcore", 100)
+		])
+		.alloy("tconstruct:smeltery/alloys/molten_twinte")
+		.mixing()
+
+	new AlloyingRecipe("shellite", 2)
+		.temperature(2004)
+		.input([
+			Fluid.of("tconstruct:molten_lead", 90),
+			Fluid.of("tconstruct:molten_nickel", 90),
+			Fluid.of("tconstruct:ender_slime", 250),
+			Fluid.of("cmi:liquid_crystal_dreamcore", 100)
+		])
+
+	new AlloyingRecipe("dragonsteel", 2)
+		.temperature(2115)
+		.input([
+			Fluid.of("thermal:ender", 250),
+			Fluid.of("thermal:redstone", 100),
+			Fluid.of("create_dragons_plus:dragon_breath", 250),
+			Fluid.of("thermal:glowstone", 250),
+			Fluid.of("cmi:liquid_crystal_dreamcore", 100)
+		])
+
+	new AlloyingRecipe("abyssal", 2)
+		.temperature(2017)
+		.input([
+			Fluid.of("create_dragons_plus:dragon_breath", 250),
+			Fluid.of("thermal:glowstone", 250),
+			Fluid.of("tconstruct:molten_netherite", 90),
+			Fluid.of("tconstruct:molten_amethyst", 100),
+			Fluid.of("cmi:liquid_crystal_dreamcore", 100)
+		])
 })

@@ -88,6 +88,8 @@ StartupEvents.registry("fluid", (event) => {
 	addThickColorFluid("molten_pure_silicon", 0x182431)
 	// 半熔融锇
 	addThickColorFluid("semi_molten_osmium", 0xA6CCF2)
+	//液态幻晶
+	addThickColorFluid("liquid_crystal_dreamcore", 0xEE8ED7)
 	// 沥青
 	addAloneFluid("bitumen")
 	// 油页岩蒸汽
