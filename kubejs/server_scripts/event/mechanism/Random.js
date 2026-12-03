@@ -42,12 +42,12 @@ ItemEvents.rightClicked((event) => {
 			.create($LootContextParamSets.CHEST)
 		let drops = table.getRandomItems(params)
 
-		for (let stack of drops) {
+		drops.forEach((stack) => {
 			let entity = level.createEntity(EntityType.ITEM)
 			entity.setItem(stack)
 			entity.setPos(x, y, z)
 			entity.spawn()
-		}
+		})
 
 		player.swing()
 
