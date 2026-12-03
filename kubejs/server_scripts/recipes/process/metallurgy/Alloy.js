@@ -12,6 +12,7 @@ ServerEvents.recipes((event) => {
 		this.resultFluid = Fluid.of(resolveMoltenFluid(material), 90 * count)
 		this.meltingPoint = CmiMetal.getMetal(material).getMeltingPoint()
 		this.alloyInput = []
+
 		return this
 	}
 
@@ -66,6 +67,7 @@ ServerEvents.recipes((event) => {
 		return this
 	}
 
+	// 生铁
 	new AlloyingRecipe("pig_iron", 2)
 		.input([
 			Fluid.of("tconstruct:molten_iron", 90),
@@ -74,6 +76,7 @@ ServerEvents.recipes((event) => {
 		])
 		.mixing("createaddition:compat/tconstruct/pig_iron")
 
+	// 生铁
 	new AlloyingRecipe("pig_iron", 2)
 		.input([
 			Fluid.of("tconstruct:molten_iron", 90),
@@ -82,6 +85,7 @@ ServerEvents.recipes((event) => {
 		])
 		.alloy("tconstruct:smeltery/alloys/molten_pig_iron")
 
+	// 黄铜
 	new AlloyingRecipe("brass", 4)
 		.input([
 			Fluid.of("tconstruct:molten_copper", 270),
@@ -90,6 +94,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_brass")
 		.mixing("create:mixing/brass_ingot")
 
+	// 青铜
 	new AlloyingRecipe("bronze", 4)
 		.input([
 			Fluid.of("tconstruct:molten_copper", 270),
@@ -98,6 +103,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_bronze")
 		.mixing()
 
+	// 玫瑰金
 	new AlloyingRecipe("rose_gold", 4)
 		.input([
 			Fluid.of("tconstruct:molten_gold", 270),
@@ -106,6 +112,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_rose_gold")
 		.mixing("createaddition:compat/tconstruct/rose_gold")
 
+	// 琥珀金
 	new AlloyingRecipe("electrum", 4)
 		.input([
 			Fluid.of("tconstruct:molten_gold", 270),
@@ -114,6 +121,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_electrum")
 		.mixing("createaddition:mixing/electrum")
 
+	// 殷钢
 	new AlloyingRecipe("invar", 3)
 		.input([
 			Fluid.of("tconstruct:molten_iron", 180),
@@ -122,6 +130,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_invar")
 		.mixing()
 
+	// 康铜
 	new AlloyingRecipe("constantan", 2)
 		.input([
 			Fluid.of("tconstruct:molten_copper", 90),
@@ -130,6 +139,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_constantan")
 		.mixing()
 
+	// 信素
 	new AlloyingRecipe("signalum", 4)
 		.input([
 			Fluid.of("tconstruct:molten_lead", 90),
@@ -139,6 +149,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_signalum")
 		.mixing()
 
+	// 流明
 	new AlloyingRecipe("lumium", 4)
 		.input([
 			Fluid.of("tconstruct:molten_gold", 90),
@@ -148,6 +159,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_lumium")
 		.mixing()
 
+	// 紫水晶青铜
 	new AlloyingRecipe("amethyst_bronze", 1)
 		.input([
 			Fluid.of("tconstruct:molten_copper", 90),
@@ -156,6 +168,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_amethyst_bronze")
 		.mixing("createaddition:compat/tconstruct/amethyst_bronze")
 
+	// 黑色科林斯青铜
 	new AlloyingRecipe("hepatizon", 2)
 		.input([
 			Fluid.of("tconstruct:molten_obsidian", 1000),
@@ -165,6 +178,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_hepatizon")
 		.mixing("createaddition:compat/tconstruct/hepatizon")
 
+	// 玛玉灵
 	new AlloyingRecipe("manyullyn", 4)
 		.input([
 			Fluid.of("tconstruct:molten_cobalt", 270),
@@ -173,6 +187,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_manyullyn")
 		.mixing("createaddition:compat/tconstruct/manyullyn")
 
+	// 黏钢
 	new AlloyingRecipe("slimesteel", 2)
 		.input([
 			Fluid.of("tconstruct:molten_iron", 90),
@@ -182,6 +197,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_slimesteel")
 		.mixing("createaddition:compat/tconstruct/slimesteel")
 
+	// 皇后史莱姆
 	new AlloyingRecipe("queens_slime", 2)
 		.input([
 			Fluid.of("tconstruct:molten_cobalt", 90),
@@ -191,6 +207,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_queens_slime")
 		.mixing("createaddition:compat/tconstruct/queens_slime")
 
+	// 余烬黏液
 	new AlloyingRecipe("cinderslime", 2)
 		.input([
 			Fluid.of("tconstruct:molten_gold", 90),
@@ -200,6 +217,7 @@ ServerEvents.recipes((event) => {
 		.alloy("tconstruct:smeltery/alloys/molten_cinderslime")
 		.mixing()
 
+	// 骑士史莱姆
 	new AlloyingRecipe("knightslime", 2)
 		.input([
 			Fluid.of("tconstruct:molten_cobalt", 90),
