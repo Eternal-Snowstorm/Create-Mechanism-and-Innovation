@@ -74,6 +74,7 @@ ServerEvents.recipes((event) => {
 		let { type, material } = entry
 
 		let slimeSawdust = `cmi:${type}_slime_sawdust`
+		let slimeLeaves = `tconstruct:${type}_slime_leaves`
 		let slimeBall = Ingredient.getFirstItemId(`#forge:slimeball/${type}`)
 
 		// 粉碎原木
@@ -96,11 +97,39 @@ ServerEvents.recipes((event) => {
 			`8x ${slimeSawdust}`
 		]).energy(4000)
 
+		// 离心
+		thermal.centrifuge([
+			slimeBall,
+			"mekanism:sawdust"
+		], [
+			`16x ${slimeLeaves}`
+		]).energy(4000)
+
+		// 离心
+		thermal.centrifuge([
+			slimeBall,
+			"mekanism:sawdust"
+		], [
+			"16x tconstruct:blood_slime_leaves"
+		]).energy(4000)
+
 		// 压块塑形
 		create.compacting([
 			"mekanism:sawdust",
 			Fluid.of("cmi:resin_slime", 125)
 		], `8x ${slimeSawdust}`)
+
+		// 压块塑形
+		create.compacting([
+			"mekanism:sawdust",
+			Fluid.of("cmi:resin_slime", 125)
+		], `16x ${slimeLeaves}`)
+
+		// 压块塑形
+		create.compacting([
+			"mekanism:sawdust",
+			Fluid.of("cmi:resin_slime", 125)
+		], "16x tconstruct:blood_slime_leaves")
 	})
 
 	// 加热搅拌
