@@ -8,12 +8,6 @@ ServerEvents.recipes((event) => {
 		cIO: true
 	})
 
-	// 工业铁
-	addMachinePart("industrial_iron", "cmi:industrial_frame", {
-		fO: true,
-		eI: true
-	})
-
 	// 钢制
 	addMachinePart("steel", "cmi:steel_casing", {
 		iIO: true,

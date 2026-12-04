@@ -13,16 +13,6 @@ ServerEvents.recipes((event) => {
 		D: "tconstruct:scorched_bricks"
 	})
 
-	// 橡胶提取器
-	kubejs.shaped("cmi:improved_rubber_extractor", [
-		"AAA",
-		"ABA",
-		"AAA"
-	], {
-		A: ["#forge:ingots/industrial_iron", "#forge:plates/industrial_iron"],
-		B: "thermal:device_tree_extractor"
-	})
-
 	// 反应釜
 	thermal_extra.component_assembly("cmi:chemical_reactor", [
 		Casing.STEEL,
