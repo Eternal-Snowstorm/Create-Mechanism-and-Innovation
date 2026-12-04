@@ -81,7 +81,7 @@ ServerEvents.recipes((event) => {
 		create.crushing([
 			Item.of(slimeSawdust, 21),
 			Item.of(slimeSawdust).withChance(0.5)
-		], `tconstruct:${material}_log`)
+		], `#tconstruct:${material}_logs`)
 
 		// 粉碎木板
 		create.crushing([
