@@ -1,14 +1,20 @@
 StartupEvents.registry("item", (event) => {
 	function cellModel() {
 		return {
-			"parent": "minecraft:item/generated",
-			"textures": {
-				"layer0": "cmi:item/material/cell/inside",
-				"layer1": "cmi:item/material/cell/casing"
+			parent: "minecraft:item/generated",
+			textures: {
+				layer0: "cmi:item/material/cell/inside",
+				layer1: "cmi:item/material/cell/casing"
 			}
 		}
 	}
 
+	/**
+	 * 
+	 * @param {string} name 
+	 * @param {MaterialColor} color 
+	 * @returns 
+	 */
 	function addCellItem(name, color) {
 		let builder = event.create(`${Cmi.MODID}:${name}_cell`)
 

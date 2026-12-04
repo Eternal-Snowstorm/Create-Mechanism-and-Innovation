@@ -121,4 +121,8 @@ StartupEvents.registry("fluid", (event) => {
 	addAloneFluid("ink")
 	// 创造溶液
 	addAloneFluid("creative_solution")
+	// 树脂粘液
+	addAloneFluid("resin_slime")
+	// 纯净树脂粘液
+	addAloneFluid("pure_resin_slime")
 })

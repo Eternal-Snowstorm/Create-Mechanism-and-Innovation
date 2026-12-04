@@ -21,6 +21,7 @@ type MaterialColor =
 	| Internal.ItemTintFunction_
 	| Internal.BlockTintFunction_
 	| dev.latvian.mods.rhino.mod.util.color.Color_
+	| number
 
 // 工具类型
 type ToolType = "pickaxe" | "axe" | "shovel" | "hoe" | "sword"

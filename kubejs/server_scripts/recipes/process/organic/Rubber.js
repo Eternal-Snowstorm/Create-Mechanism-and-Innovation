@@ -1,5 +1,5 @@
 ServerEvents.recipes((event) => {
-	let { farmersdelight, create, tconstruct, vintageimprovements } = event.getRecipes()
+	let { farmersdelight, create, tconstruct, thermal, thermal_extra, vintageimprovements } = event.getRecipes()
 
 	// 橡胶粉
 	vintageimprovements.vibrating(Item.of("cmi:rubber_dust").withChance(0.15), [
@@ -49,4 +49,75 @@ ServerEvents.recipes((event) => {
 		CreateFluidIngredient.ofTagId("forge:steam", 200),
 		Fluid.of("thermal:latex", 500)
 	]).secondaryFluidInput(0).heatRequirement(CmiHeatLevel.GRILLED)
+
+	// ---------------------------黏液处理--------------------------- //
+
+	let slimeType = [
+		{
+			type: "earth",
+			material: "greenheart"
+		},
+		{
+			type: "sky",
+			material: "skyroot"
+		},
+		{
+			type: "ichor",
+			material: "bloodshroom"
+		},
+		{
+			type: "ender",
+			material: "enderbark"
+		}
+	]
+	slimeType.forEach((entry) => {
+		let { type, material } = entry
+
+		let slimeSawdust = `cmi:${type}_slime_sawdust`
+		let slimeBall = Ingredient.getFirstItemId(`#forge:slimeball/${type}`)
+
+		// 粉碎原木
+		create.crushing([
+			Item.of(slimeSawdust, 21),
+			Item.of(slimeSawdust).withChance(0.5)
+		], `tconstruct:${material}_log`)
+
+		// 粉碎木板
+		create.crushing([
+			Item.of(slimeSawdust, 7),
+			Item.of(slimeSawdust).withChance(0.5)
+		], `tconstruct:${material}_planks`)
+
+		// 离心
+		thermal.centrifuge([
+			slimeBall,
+			"mekanism:sawdust"
+		], [
+			`8x ${slimeSawdust}`
+		]).energy(4000)
+
+		// 压块塑形
+		create.compacting([
+			"mekanism:sawdust",
+			Fluid.of("cmi:resin_slime", 125)
+		], `8x ${slimeSawdust}`)
+	})
+
+	// 加热搅拌
+	create.mixing(Fluid.of("thermal:latex", 250), [
+		Fluid.of("cmi:resin_slime", 500),
+		"cmi:plant_ash"
+	]).heated()
+
+	// 加压
+	vintageimprovements.pressurizing(Fluid.of("cmi:pure_resin_slime", 500), [
+		Fluid.of("cmi:resin_slime", 500),
+		"cmi:plant_ash"
+	]).heated()
+
+	// 脱水
+	thermal_extra.endothermic_dehydrator(Fluid.of("cmi:cured_rubber", 500), [
+		Fluid.of("cmi:pure_resin_slime", 500),
+		"#forge:dusts/sulfur"
+	]).energy(4000)
 })

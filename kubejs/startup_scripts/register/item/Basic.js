@@ -406,4 +406,28 @@ StartupEvents.registry("item", (event) => {
 			.tag(`cmi:casing_framework`)
 			.tag(`cmi:casing_framework/${frame}`)
 	})
+
+	// 大地
+	addSlimeSawdust("earth", 0x7DC97E)
+	// 天空
+	addSlimeSawdust("sky", 0x3EB4B3)
+	// 余烬
+	addSlimeSawdust("ichor", 0xCC4100)
+	// 末影
+	addSlimeSawdust("ender", 0xA472BE)
+
+	/**
+	 * 
+	 * @param {string} name 
+	 * @param {MaterialColor} dustColor 
+	 */
+	function addSlimeSawdust(name, dustColor) {
+		let builder = addItem(`${name}_slime_sawdust`)
+
+		builder.color(dustColor)
+		builder.texture("cmi:item/material/rubber/slime_sawdust")
+		builder.tag("cmi:slime_sawdusts")
+
+		return builder
+	}
 })
