@@ -134,7 +134,6 @@ ClientEvents.highPriorityAssets((event) => {
 	addMainModel("chemical_reactor")
 	addMainModel("electrolyzer")
 	addMainModel("electronic_blast_furnace")
-	addMainModel("improved_rubber_extractor")
 	addMainModel("reinforced_chemical_reactor")
 	addMainModel("reinforced_coke_oven")
 	addMainModel("dimensionally_transcendent_mechanism_accelerator")
