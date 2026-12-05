@@ -11,10 +11,27 @@ ServerEvents.recipes((event) => {
 			Mechanisms.ELITE.COM,
 			Mechanisms.AIR.COM,
 			"ad_astra:photovoltaic_vesnium_cell",
+			"8x alexscaves:polymer_plate",
 			"cmi:blitz_general_component"
 		])
 		.energy(2000)
 		.id("mekanism:solar_neutron_activator")
+
+	neoecoae.large_integrated_working_station()
+		.itemOutput("mekmm:large_solar_neutron_activator")
+		.inputFluid(Fluid.of("cmi:silicon_rubber", 20000))
+		.inputItems([
+			`8x ${Casing.STAINLESS_STEEL}`,
+			"16x #forge:plates/energized_superconductive",
+			"16x #forge:plates/composite_carbon_fiber",
+			Mechanisms.ELITE.COM,
+			Mechanisms.AIR.COM,
+			"4x ad_astra:photovoltaic_vesnium_cell",
+			"32x alexscaves:polymer_plate",
+			"4x cmi:blitz_general_component"
+		])
+		.energy(2000)
+		.id("mekmm:large_solar_neutron_activator")
 
 	// 加压反应室
 	neoecoae.integrated_working_station()
@@ -26,6 +43,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.ELITE.COM,
 			Mechanisms.AIR.COM,
 			"vintageimprovements:vacuum_chamber",
+			"8x alexscaves:polymer_plate",
 			"cmi:blitz_general_component"
 		])
 		.energy(2000)
@@ -41,6 +59,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.ELITE.COM,
 			Mechanisms.AIR.COM,
 			"create:whisk",
+			"8x alexscaves:polymer_plate",
 			"cmi:basalz_general_component"
 		])
 		.energy(2000)
@@ -56,6 +75,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.ELITE.COM,
 			Mechanisms.AIR.COM,
 			"create:whisk",
+			"8x alexscaves:polymer_plate",
 			"cmi:blitz_general_component"
 		])
 		.energy(2000)
@@ -71,6 +91,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.ELITE.COM,
 			Mechanisms.AIR.COM,
 			"create:whisk",
+			"8x alexscaves:polymer_plate",
 			"cmi:blizz_general_component"
 		])
 		.energy(2000)
