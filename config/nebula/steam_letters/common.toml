@@ -174,7 +174,7 @@
 	#Range: 1.0 ~ 100.0
 	superheated_output_multiplier = 1.5
 	#Whether the running flywheel engine emits smoke particles from its exhaust port.
-	exhaust_particles = true
+	exhaust_particles = false
 	#Whether the running flywheel engine plays a sound from its exhaust port.
 	exhaust_sound = true
 
