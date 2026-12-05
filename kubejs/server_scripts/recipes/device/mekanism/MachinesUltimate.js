@@ -36,7 +36,7 @@ ServerEvents.recipes((event) => {
 
 	// 复制机
 	neoecoae.integrated_working_station()
-		.itemOutput("mekmm:ultimate_replicating_factory")
+		.itemOutput("mekmm:replicator")
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 200))
 		.inputItems([
 			Mechanisms.ULTIMATE.COM,
