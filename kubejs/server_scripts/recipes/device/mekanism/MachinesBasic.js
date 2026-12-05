@@ -10,7 +10,8 @@ ServerEvents.recipes((event) => {
 			"2x #forge:plates/industrial_iron",
 			Mechanisms.BASIC.COM,
 			Mechanisms.IRON.COM,
-			"cmi:blizz_general_component"
+			"cmi:blizz_general_component",
+			"4x #forge:plates/polyolefin"
 		])
 		.energy(2000)
 		.id("mekanism:enrichment_chamber")
@@ -24,7 +25,8 @@ ServerEvents.recipes((event) => {
 			"2x #forge:plates/industrial_iron",
 			Mechanisms.BASIC.COM,
 			"3x thermal:saw_blade",
-			"cmi:blizz_general_component"
+			"cmi:blizz_general_component",
+			"4x #forge:plates/polyolefin"
 		])
 		.energy(2000)
 		.id("mekanism:precision_sawmill")
@@ -38,7 +40,8 @@ ServerEvents.recipes((event) => {
 			"2x #forge:plates/industrial_iron",
 			Mechanisms.BASIC.COM,
 			Mechanisms.STONE.COM,
-			"cmi:blitz_general_component"
+			"cmi:blitz_general_component",
+			"4x #forge:plates/polyolefin"
 		])
 		.energy(2000)
 		.id("mekanism:combiner")
@@ -52,7 +55,8 @@ ServerEvents.recipes((event) => {
 			"2x #forge:plates/industrial_iron",
 			Mechanisms.BASIC.COM,
 			"2x #forge:gears/chromeplated_steel",
-			"cmi:basalz_general_component"
+			"cmi:basalz_general_component",
+			"4x #forge:plates/polyolefin"
 		])
 		.energy(2000)
 		.id("mekanism:crusher")
@@ -66,7 +70,8 @@ ServerEvents.recipes((event) => {
 			"2x #forge:plates/industrial_iron",
 			Mechanisms.BASIC.COM,
 			Mechanisms.NETHER.COM,
-			"cmi:blaze_general_component"
+			"cmi:blaze_general_component",
+			"4x #forge:plates/polyolefin"
 		])
 		.energy(2000)
 		.id("mekanism:energized_smelter")
@@ -80,7 +85,8 @@ ServerEvents.recipes((event) => {
 			"2x #forge:plates/industrial_iron",
 			Mechanisms.BASIC.COM,
 			Mechanisms.NATURE.COM,
-			"cmi:blitz_general_component"
+			"cmi:blitz_general_component",
+			"4x #forge:plates/polyolefin"
 		])
 		.energy(2000)
 		.id("mekmm:planting_station")

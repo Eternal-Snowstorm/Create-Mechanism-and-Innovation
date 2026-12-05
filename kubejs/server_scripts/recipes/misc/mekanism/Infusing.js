@@ -1,6 +1,13 @@
 ServerEvents.recipes((event) => {
 	let { mekanism } = event.getRecipes()
 
+	// 通量粉末
+	mekanism.metallurgic_infusing(
+		"fluxnetworks:flux_dust",
+		"#forge:dusts/void",
+		"1x mekanism:redstone"
+	)
+
 	// 水晶锭
 	mekanism.metallurgic_infusing(
 		"neoecoae:crystal_ingot",
