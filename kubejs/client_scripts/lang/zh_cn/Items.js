@@ -134,6 +134,10 @@ ClientEvents.lang("zh_cn", (event) => {
 	addItemLang("entro_oxidizer", "恩特罗氧化剂")
 	addItemLang("sodium_reducing_agent", "钠还原剂")
 	addItemLang("venus_stone_dust", "金星岩粉")
+	addItemLang("earth_slime_sawdust", "大地粘液木屑")
+	addItemLang("sky_slime_sawdust", "碧空粘液木屑")
+	addItemLang("ichor_slime_sawdust", "灵浆粘液木屑")
+	addItemLang("ender_slime_sawdust", "末影粘液木屑")
 
 	// 晶体
 	addItemLang("charged_amethyst", "充能紫水晶")
