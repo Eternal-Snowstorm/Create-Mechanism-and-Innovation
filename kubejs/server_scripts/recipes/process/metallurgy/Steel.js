@@ -2,8 +2,7 @@ ServerEvents.recipes((event) => {
 	let { vintageimprovements, cmi } = event.getRecipes()
 
 	// 熔融铸铁
-	vintageimprovements.pressurizing(
-		Fluid.of("cmi:molten_cast_iron", 90), [
+	vintageimprovements.pressurizing(Fluid.of("cmi:molten_cast_iron", 90), [
 		Fluid.of("tconstruct:molten_iron", 90),
 		"#forge:dusts/coal_coke"
 	]).heated()
