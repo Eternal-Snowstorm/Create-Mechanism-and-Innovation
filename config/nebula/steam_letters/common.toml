@@ -173,6 +173,10 @@
 	#Stress output multiplier applied while running on superheated steam.
 	#Range: 1.0 ~ 100.0
 	superheated_output_multiplier = 1.5
+	#Whether the running flywheel engine emits smoke particles from its exhaust port.
+	exhaust_particles = true
+	#Whether the running flywheel engine plays a sound from its exhaust port.
+	exhaust_sound = true
 
 [boiler_steam]
 	#Steam buffer capacity, as a multiplier of 1000 mB per boiler block.

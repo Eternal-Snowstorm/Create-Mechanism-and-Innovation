@@ -23,11 +23,29 @@ ServerEvents.recipes((event) => {
 		"temperature": 1370
 	})
 
+	// 氧气
+	event.custom({
+		"type": "immersiveindustry:electrolyzer",
+		"fluid": {
+			"tag": "minecraft:water",
+			"amount": 1000
+		},
+		"result_fluid": {
+			"fluid": "mekanism:oxygen",
+			"amount": 500
+		},
+		"result": {
+			"item": "mekanism:salt"
+		},
+		"large_only": true,
+		"time": 20 * 2
+	})
+
 	// 熔融钢
-	vintageimprovements.pressurizing(
-		Fluid.of("tconstruct:molten_steel", 90), [
-		"cmi:refined_iron_bloom"
-	]).processingTime(10 * 20).superheated()
+	vintageimprovements.pressurizing(Fluid.of("tconstruct:molten_steel", 90), [
+		"cmi:refined_iron_bloom",
+		CreateFluidIngredient.ofTagId("forge:oxygen", 250),
+	]).processingTime(20 * 3).superheated()
 
 	// 钢齿轮镀铬
 	cmi.electrolyzer()

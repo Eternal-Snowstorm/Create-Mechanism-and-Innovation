@@ -77,7 +77,6 @@ cf118071ac1aace8f032b14c99a83c175f5a3ea5	mods/fancymenu_forge_3.11.0_MC_1.20.1.j
 417fb6ce8f52abf40bd9d0390371790f9576f8ba	mods/ferritecore-6.0.1-forge.jar	https://edge.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar	curseforge:429235	
 6f1536b97ce65a4a0fba2887aa2b1fa46be252b7	mods/flerovium-forge-1.20.1-1.2.19-all.jar	https://edge.forgecdn.net/files/8284/677/flerovium-forge-1.20.1-1.2.19-all.jar	curseforge:1142875	
 65cea2d3da2a6d6fd274ef1dad37a516466be22c	mods/FluxNetworks-1.20.1-7.2.1.15.jar	https://edge.forgecdn.net/files/5234/697/FluxNetworks-1.20.1-7.2.1.15.jar	curseforge:248020	
-4b100de40338247a3fbf4d1fd1846257c5338189	mods/ftbbackups2-forge-1.20-1.0.23.jar	https://edge.forgecdn.net/files/4834/403/ftbbackups2-forge-1.20-1.0.23.jar	curseforge:622737	
 ee2d0cdac6d2ca31f43da30f76dff8c6bae9d687	mods/ftb-chunks-forge-2001.3.8.jar	https://edge.forgecdn.net/files/8216/874/ftb-chunks-forge-2001.3.8.jar	curseforge:314906	
 4f898578e3cc321397dbc59a0c44e2927000bd32	mods/ftb-essentials-forge-2001.2.4.jar	https://edge.forgecdn.net/files/7609/948/ftb-essentials-forge-2001.2.4.jar	curseforge:410811	
 a5427d5ff07eb044144ed0b54308370d88bce17e	mods/ftb-library-forge-2001.2.13.jar	https://edge.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar	curseforge:404465	
@@ -153,7 +152,7 @@ db5e246788cc5946a240681855e373bf6e93eebb	mods/MultiBuilderTool-1.20.1-1.0.32.jar
 b065ae0efa569626ef2b29d5a2bf7f6aa0ddba38	mods/multiblocked2-1.20.1-1.0.40.jar	https://edge.forgecdn.net/files/9788/394/multiblocked2-1.20.1-1.0.40.jar	curseforge:1104057	
 661313382f1764e14df775b0061050d946699de6	mods/MyNethersDelight-1.20.1-1.10.4-backport.1.jar	https://edge.forgecdn.net/files/8636/385/MyNethersDelight-1.20.1-1.10.4-backport.1.jar	curseforge:1003673	
 a8589de59cdd8fed9c29610e624063a2990e422b	mods/NaturesCompass-1.20.1-1.12.0-forge.jar	https://edge.forgecdn.net/files/7892/948/NaturesCompass-1.20.1-1.12.0-forge.jar	curseforge:252848	
-34be10f0cb83fcfe69a439aca8be4b94af9d9395	mods/nbt_exporter-1.0.4.jar	https://edge.forgecdn.net/files/9968/458/nbt_exporter-1.0.4.jar	curseforge:1566447	mods/nbt_exporter-1.0.3.jar
+34be10f0cb83fcfe69a439aca8be4b94af9d9395	mods/nbt_exporter-1.0.4.jar	https://edge.forgecdn.net/files/9968/458/nbt_exporter-1.0.4.jar	curseforge:1566447	
 380ee954d604576bcdfcda028bebfc7cb8dde689	mods/neoecoae-20.5.10.jar	https://edge.forgecdn.net/files/9733/702/neoecoae-20.5.10.jar	curseforge:1460639	
 b110e4590177475dcde70dd9dafd5257116ad9f8	mods/netherportalfix-forge-1.20-13.0.1.jar	https://edge.forgecdn.net/files/4939/735/netherportalfix-forge-1.20-13.0.1.jar	curseforge:241160	
 7da1cdf00c0ae5cad31e17f765f6ea021c8ac808	mods/noisium-forge-2.3.0+mc1.20-1.20.1.jar	https://cdn.modrinth.com/data/KuNKN7d2/versions/gbYUKrDP/noisium-forge-2.3.0%2Bmc1.20-1.20.1.jar	modrinth:KuNKN7d2	
@@ -180,7 +179,7 @@ bf49919adc9e9109196762ff20030f823790e2db	mods/polylib-forge-2000.0.3-build.143.j
 aff030e4fadb788201599e5cfff325f171b5028f	mods/powerfuljs-1.6.1.jar	https://edge.forgecdn.net/files/4951/461/powerfuljs-1.6.1.jar	curseforge:819845	
 bcb4bbb1052f49ed4fe6e7d5d7f91f68d45c3fe3	mods/Prism-1.20.1-forge-1.0.5.jar	https://edge.forgecdn.net/files/4650/325/Prism-1.20.1-forge-1.0.5.jar	curseforge:638111	
 5380211b1c2891f454a136545721526b184d8513	mods/probejs-6.0.1-forge.jar	https://edge.forgecdn.net/files/5227/399/probejs-6.0.1-forge.jar	curseforge:585406	
-37b82ba316ae3cb10e216008a1f9a09e00ec5695	mods/quest_enhance-1.20.1-forge-3.18.jar	https://edge.forgecdn.net/files/9965/429/quest_enhance-1.20.1-forge-3.18.jar	curseforge:1610171	mods/quest_enhance-1.20.1-forge-3.17.jar
+37b82ba316ae3cb10e216008a1f9a09e00ec5695	mods/quest_enhance-1.20.1-forge-3.18.jar	https://edge.forgecdn.net/files/9965/429/quest_enhance-1.20.1-forge-3.18.jar	curseforge:1610171	
 2c163107a0ae691c9f373c14a02243869abb7799	mods/quick-pack-forge-1.5.2-1.20.1-all-srg.jar	https://edge.forgecdn.net/files/9718/772/quick-pack-forge-1.5.2-1.20.1-all-srg.jar	curseforge:1380888	
 597d40920dcc935f963842c817dcc4901862ab14	mods/resourcefulconfig-forge-1.20.1-2.1.3.jar	https://edge.forgecdn.net/files/6231/176/resourcefulconfig-forge-1.20.1-2.1.3.jar	curseforge:714059	
 6fc590a7c56a720fec57e290cbb0a106efbb3ffa	mods/resourcefullib-forge-1.20.1-2.1.29.jar	https://edge.forgecdn.net/files/5659/871/resourcefullib-forge-1.20.1-2.1.29.jar	curseforge:570073	
@@ -196,7 +195,7 @@ c6a8b553bc95a39b16af4d272c8afccf6df55d70	mods/smartercontraptionstorage-1.20.1-6
 b4d4caae7a79ad13f10ad1948e48b17fabae90a4	mods/SophisticatedSorter-forge-1.20.1-1.1.1.jar	https://edge.forgecdn.net/files/8879/811/SophisticatedSorter-forge-1.20.1-1.1.1.jar	curseforge:1375092	
 231fb325368c0660954f47bfb03493f5246fa4d1	mods/spark-1.10.53-forge.jar	https://edge.forgecdn.net/files/4738/952/spark-1.10.53-forge.jar	curseforge:361579	
 f7fa1fd0c633b10f98d7f0f97766b95aac1a2dc0	mods/solcarrot-1.20.1-1.15.1.jar	https://edge.forgecdn.net/files/4888/575/solcarrot-1.20.1-1.15.1.jar	curseforge:277616	
-adb484e966783b99d26ce3de6ab837cebbed9967	mods/Steam-Letters-2.1.5-1.20.1-forge.jar	https://edge.forgecdn.net/files/9886/95/Steam-Letters-2.1.5-1.20.1-forge.jar	curseforge:1650746	
+21f371f63c84bdf51bc664e7b022940fb273839d	mods/Steam-Letters-2.1.6-1.20.1-forge.jar	https://edge.forgecdn.net/files/10058/137/Steam-Letters-2.1.6-1.20.1-forge.jar	curseforge:1650746	
 f80f9eed728966adcfbcc848633e789645057281	mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar	https://edge.forgecdn.net/files/4715/408/supermartijn642configlib-1.1.8-forge-mc1.20.jar	curseforge:438332	
 eaf6aab4c1168d3ed93f182c2974b0ac08e3f789	mods/supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar	https://edge.forgecdn.net/files/9689/182/supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar	curseforge:454372	
 ec567d383778b35f8f5c85f0bc55ecf389682336	mods/tconstruct_js-1.0.6.jar	https://edge.forgecdn.net/files/8352/452/tconstruct_js-1.0.6.jar	curseforge:1210790	
