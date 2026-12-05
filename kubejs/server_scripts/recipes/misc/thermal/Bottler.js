@@ -48,4 +48,25 @@ ServerEvents.recipes((event) => {
 			Fluid.of(`createdieselgenerators:${color}_cement`, 1000)
 		])
 	})
+
+	// 含粘液的木屑
+	thermal.bottler("8x cmi:earth_slime_sawdust", [
+		"#forge:dusts/wood",
+		Fluid.of("tconstruct:earth_slime", 250)
+	])
+	
+	thermal.bottler("8x cmi:sky_slime_sawdust", [
+		"#forge:dusts/wood",
+		Fluid.of("tconstruct:sky_slime", 250)
+	])
+	
+	thermal.bottler("8x cmi:ichor_slime_sawdust", [
+		"#forge:dusts/wood",
+		Fluid.of("tconstruct:ichor", 250)
+	])
+	
+	thermal.bottler("8x cmi:ender_slime_sawdust", [
+		"#forge:dusts/wood",
+		Fluid.of("tconstruct:ender_slime", 250)
+	])
 })

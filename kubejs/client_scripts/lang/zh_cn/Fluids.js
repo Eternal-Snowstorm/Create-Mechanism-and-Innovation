@@ -108,4 +108,5 @@ ClientEvents.lang("zh_cn", (event) => {
 	addFluidLang("ink", "墨水")
 	addFluidLang("creative_solution", "创造溶液")
 	addFluidLang("liquid_crystal_dreamcore", "液晶态幻晶")
+	addFluidLang("resin_slime", "树脂粘液")
 })
