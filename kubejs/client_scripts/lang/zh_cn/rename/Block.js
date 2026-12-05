@@ -22,5 +22,6 @@ ClientEvents.lang("zh_cn", (event) => {
 	 */
 	function renameBlock(block, name) {
 		event.renameBlock(block, name)
+		event.renameItem(block.asItem(), name)
 	}
 })
