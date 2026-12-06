@@ -5,6 +5,31 @@
 		"layer": "SOLID",
 		"textures": [
 			"cmi:block/casing/air_tight/ctm"
+		],
+	"extra": {
+		"connect_to": [
+			{
+				"block": "cmi:multi_type_driller"
+			},
+			{
+				"block": "cmi:air_tight_output_bus"
+			},
+			{
+				"block": "cmi:air_tight_gas_output_bus"
+			},
+			{
+				"block": "cmi:air_tight_energy_input_bus"
+			},
+			{
+				"block": "cmi:driller_cooler_output_bus"
+			},
+			{
+				"block": "cmi:driller_cooler_input_bus"
+			},
+			{
+				"block": "cmi:airtight_casing"
+			}
 		]
+	}
 	}
 }

@@ -9,11 +9,52 @@
 		"extra": {
 			"connect_to": [
 				{
+					"block": "cmi:iron_casing"
+				},
+				{
 					"block": "cmi:steel_casing"
-				},{
+				},
+				{
+					"block": "mekanism:steel_casing"
+				},
+				{
+					"block": "cmi:mechanium_casing"
+				},
+				{
 					"block": "cmi:chemical_reactor_input_bus"
-				},{
+				},
+				{
 					"block": "cmi:chemical_reactor_output_bus"
+				},
+				{
+					"block": "cmi:steel_energy_input_bus"
+				},
+				{
+					"block": "cmi:steel_fluid_input_bus"
+				},
+				{
+					"block": "cmi:steel_fluid_output_bus"
+				},
+				{
+					"block": "cmi:steel_gas_input_bus"
+				},
+				{
+					"block": "cmi:steel_gas_output_bus"
+				},
+				{
+					"block": "cmi:steel_item_input_bus"
+				},
+				{
+					"block": "cmi:steel_item_output_bus"
+				},
+				{
+					"block": "cmi:reinforced_chemical_reactor"
+				},
+				{
+					"block": "cmi:chemical_reactor"
+				},
+				{
+					"block": "cmi:electrolyzer"
 				}
 			]
 		}

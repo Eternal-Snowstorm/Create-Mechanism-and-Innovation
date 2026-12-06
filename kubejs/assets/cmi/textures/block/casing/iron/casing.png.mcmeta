@@ -11,6 +11,15 @@
 			"connect_to": [
 				{
 					"block": "cmi:iron_casing"
+				},
+				{
+					"block": "cmi:steel_casing"
+				},
+				{
+					"block": "mekanism:steel_casing"
+				},
+				{
+					"block": "cmi:mechanium_casing"
 				}
 			]
 		}
