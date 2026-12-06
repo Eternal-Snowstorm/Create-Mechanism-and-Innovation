@@ -123,4 +123,30 @@ ServerEvents.recipes((event) => {
 	]).transitionalItem(Inc.ENGINE)
 		.loops(1)
 		.id("create:crafting/kinetics/steam_engine")
+
+	create.sequenced_assembly("fluidlogistics:oscillating_steam_engine", [
+		Casing.COPPER
+	], [
+		create.cutting(Inc.ENGINE, [
+			Inc.ENGINE
+		]),
+		create.deploying(Inc.ENGINE, [
+			Inc.ENGINE,
+			Mechanisms.STEAM.COM
+		]),
+		create.deploying(Inc.ENGINE, [
+			Inc.ENGINE,
+			"createdieselgenerators:engine_piston"
+		]),
+		create.deploying(Inc.ENGINE, [
+			Inc.ENGINE,
+			"create:precision_mechanism"
+		]),
+		create.deploying(Inc.ENGINE, [
+			Inc.ENGINE,
+			"#forge:plates/steel"
+		])
+	]).transitionalItem(Inc.ENGINE)
+		.loops(1)
+		.id("fluidlogistics:oscillating_steam_engine")
 })

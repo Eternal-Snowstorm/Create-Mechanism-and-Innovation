@@ -1,5 +1,5 @@
 ServerEvents.recipes((event) => {
-	let { kubejs } = event.getRecipes()
+	let { kubejs, thermal_extra } = event.getRecipes()
 
 	// 镶框压缩抽屉配对关系
 	const FRAMED_COMPACTING_PAIRS = [
@@ -74,4 +74,13 @@ ServerEvents.recipes((event) => {
 			"#copycats:copycat_block"
 		]).id(framedId)
 	})
+
+	// 末影抽屉
+	thermal_extra.component_assembly("functionalstorage:ender_drawer", [
+		Fluid.of("tconstruct:molten_obsidian", 1000),
+		"4x #forge:plates/enderium",
+		"#functionalstorage:drawer/wood",
+		Mechanisms.ENDER.COM,
+		"2x ae2:quantum_entangled_singularity"
+	]).id("functionalstorage:ender_drawer")
 })
