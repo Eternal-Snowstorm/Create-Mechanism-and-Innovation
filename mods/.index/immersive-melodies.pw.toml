@@ -1,18 +1,19 @@
-filename = 'immersive_melodies-0.8.5-1.20.1-forge.jar'
+filename = 'immersive_melodies-0.8.6-1.20.1-forge.jar'
 name = 'Immersive Melodies'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Forge 1.20.1] Immersive Melodies - 0.8.5'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Forge 1.20.1] Immersive Melodies - 0.8.6'
 
 [download]
-hash = 'fe62dd50b9c83880e76a7d8559bfa5c7ee7406b5'
+hash = 'ca2caeafd9c6d13e96b4902d6cd436dd1d414891'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9866539
+file-id = 10061535
 project-id = 904471

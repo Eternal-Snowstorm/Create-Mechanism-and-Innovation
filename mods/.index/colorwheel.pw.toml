@@ -1,20 +1,25 @@
-filename = 'colorwheel-forge-1.3.2-mc1.20.1.jar'
+filename = 'colorwheel-forge-1.3.3-mc1.20.1.jar'
 name = 'Colorwheel'
-side = ''
+side = 'client'
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.3.2+mc1.20.1-forge'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.3.3+mc1.20.1-forge'
 
 [download]
-hash = '266c1394b56251c4fd60b43dc2f8c3713e63deb1'
+hash = '193a56b83ae4b8edb06443018d9f8c8fabc90f39'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9427084
+file-id = 10058295
 project-id = 1254143
+
+[[x-prismlauncher-dependencies]]
+addonId = '965702'
+type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '581495'
@@ -22,10 +27,6 @@ type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = '328085'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '965702'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]

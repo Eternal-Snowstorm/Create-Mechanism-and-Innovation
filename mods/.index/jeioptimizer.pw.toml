@@ -1,20 +1,20 @@
-filename = 'jeioptimizer-1.20.1-1.2.7-15.74.jar'
+filename = 'jeioptimizer-1.20.1-1.2.8-15.75.jar'
 name = 'JEIOptimizer'
 side = 'client'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'jeioptimizer-1.20.1-1.2.7-15.74'
+x-prismlauncher-version-number = 'jeioptimizer-1.20.1-1.2.8-15.75'
 
 [download]
-hash = '85171dfdeb2fddb4d3435a1bbbdce4f4d2e508bd'
+hash = '94a21cc6b76e958805829177f7bccdbda0d81c49'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9493620
+file-id = 10038453
 project-id = 1570444
 
 [[x-prismlauncher-dependencies]]
