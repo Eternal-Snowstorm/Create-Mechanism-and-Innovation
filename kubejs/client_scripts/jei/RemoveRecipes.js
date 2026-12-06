@@ -19,6 +19,7 @@ JEIEvents.removeRecipes((event) => {
 		"cmi:blasting/steel_ingot/pot_manual_only",
 		"cmi:blasting/steel_ingot/stockpot_manual_only",
 		"cmi:blasting/steel_ingot/stockpot_lid_manual_only",
+		"minecraft:kjs/cmi_togni_leets"
 	])
 
 	const RAILWAYS_COLOR_GROUP = [
@@ -56,6 +57,10 @@ JEIEvents.removeRecipes((event) => {
 		"turquoise",
 		"vermilion"
 	]
+
+	// removeRecipeFromJEI("create:filling", [
+	// 	/^create:fill_minecraft_bucket_with_/
+	// ])
 
 	RAILWAYS_COLOR_GROUP.forEach((color) => {
 		if (color === "white") {

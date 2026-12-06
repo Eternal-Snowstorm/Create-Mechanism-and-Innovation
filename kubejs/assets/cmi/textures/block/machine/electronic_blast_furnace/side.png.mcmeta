@@ -7,6 +7,7 @@
 			"cmi:block/machine/electronic_blast_furnace/side_ctm"
 		],
 		"extra": {
+			"ignore_states": true,"connect_inside": true,
 			"connect_to": [
 				{
 					"block": "cmi:stainless_steel_input_bus"

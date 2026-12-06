@@ -312,9 +312,9 @@ StartupEvents.registry("block", (event) => {
 		.resistance(3600000)
 		.noDrops()
 
-	// 革新晶块
-	// UNCERTAIN_PLAN
+	// 复古玻璃
 	addBlock("glass")
+		.defaultTranslucent()
 		.hardness(0.3)
 		.resistance(0.3)
 		.requiresTool(true)

@@ -280,7 +280,8 @@ ServerEvents.recipes((event) => {
 		"mekanismgenerators:generator/heat",
 		"mekmm:large_electrolytic_separator",
 		"mekmm:large_heat_generator",
-		"mekmm:large_gas_burning_generator"
+		"mekmm:large_gas_burning_generator",
+		"thermal:machines/smelter/smelter_alloy_enderium",
 	])
 
 	let removedMods = [
