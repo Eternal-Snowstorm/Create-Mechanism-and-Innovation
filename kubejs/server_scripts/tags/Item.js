@@ -60,6 +60,18 @@ ServerEvents.tags("item", (event) => {
 		.add("mekanism:ultimate_chemical_tank")
 		.add("mekanism:creative_chemical_tank")
 
+	// 整合组件
+	event.get("thermal:upgrade_augments")
+		.add("thermal:upgrade_augment_1")
+		.add("thermal:upgrade_augment_2")
+		.add("thermal:upgrade_augment_3")
+		.add("thermal_extra:upgrade_augment")
+		.add("thermal_extra:abyssal_upgrade_augment")
+		.add("cmi:aluminum_upgrade_augment")
+		.add("cmi:stainless_steel_upgrade_augment")
+		.add("cmi:titanium_alloy_upgrade_augment")
+		.add("cmi:tungsten_steel_upgrade_augment")
+
 	// 锤子
 	event.get("createdieselgenerators:hammers")
 		.add("createdieselgenerators:hammer")
