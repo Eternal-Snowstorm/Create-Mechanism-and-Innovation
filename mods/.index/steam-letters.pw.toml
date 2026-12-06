@@ -1,26 +1,26 @@
-filename = 'Steam-Letters-2.1.6-1.20.1-forge.jar'
+filename = 'Steam-Letters-2.1.7-1.20.1-forge.jar'
 name = "Create: Letter's in Steam"
-side = 'server'
-x-prismlauncher-loaders = []
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
-x-prismlauncher-mc-versions = []
+x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'Steam-Letters-2.1.6-1.20.1-forge.jar'
+x-prismlauncher-version-number = 'Steam-Letters-2.1.7-1.20.1-forge.jar'
 
 [download]
-hash = '21f371f63c84bdf51bc664e7b022940fb273839d'
+hash = '5371ecabd0a167b2e54798da958bfad84eded1f4'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10058137
+file-id = 10078179
 project-id = 1650746
-
-[[x-prismlauncher-dependencies]]
-addonId = '238086'
-type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '328085'
 type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'OPTIONAL'
