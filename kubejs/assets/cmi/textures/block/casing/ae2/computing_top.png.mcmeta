@@ -8,6 +8,16 @@
 		"layer": "SOLID",
 		"textures": [
 			"cmi:block/casing/ae2/computing_top_ctm"
+		],
+	"extra": {
+		"connect_to": [
+			{
+				"block": "cmi:smart_casing"
+			},
+			{
+				"block": "cmi:computing_casing"
+			}
 		]
+	}
 	}
 }
