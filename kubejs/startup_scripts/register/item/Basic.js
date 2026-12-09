@@ -383,12 +383,12 @@ StartupEvents.registry("item", (event) => {
 		"steel"
 	]
 	cogwheelMaterials.forEach((metal) => {
-		addItem(`incomplete_${metal}_cogwheel`, "create:sequenced_assembly")
+		addItem(`incomplete_${metal}_cogwheel`)
 			.modelJson(SomeModelsJson.cogwheel(metal))
 			.tag("create:incomplete_cogwheels")
 			.tag(Cmi.loadResource("incomplete_items"))
 
-		addItem(`incomplete_${metal}_large_cogwheel`, "create:sequenced_assembly")
+		addItem(`incomplete_${metal}_large_cogwheel`)
 			.modelJson(SomeModelsJson.largeCogwheel(metal))
 			.tag("create:incomplete_large_cogwheels")
 			.tag(Cmi.loadResource("incomplete_items"))

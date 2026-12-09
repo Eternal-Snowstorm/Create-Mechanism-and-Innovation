@@ -1,5 +1,5 @@
-NebulaEvents.registerMaterial((event) => {
-	event.namespace(Cmi.MODID)
+MaterialEvents.register((event) => {
+	event.setNamespace(Cmi.MODID)
 	event.setCreativeTab("cmi:materials")
 
 	// 木头
