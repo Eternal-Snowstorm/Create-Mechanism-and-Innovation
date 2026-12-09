@@ -197,8 +197,24 @@ ServerEvents.recipes((event) => {
 		Fluid.of("tconstruct:molten_cobalt", 90),
 		"#forge:plates/cobalt",
 		Mechanisms.COBALT.AUG,
-		"#forge:dusts/apatite"
+		"#forge:dusts/gold"
 	]).engin()
+
+	// 精密
+	addMechanism(Mechanisms.PRECISION, [
+		"#forge:plates/brass",
+		"create:electron_tube",
+		"#create:cogwheel",
+		Fluid.of("tconstruct:molten_brass", 90)
+	]).mecha()
+
+	// 红石
+	addMechanism(Mechanisms.REDSTONE, [
+		"#forge:plates/lead",
+		"#forge:dusts/redstone",
+		"create_rns:redstone_small_dust",
+		"minecraft:redstone_torch"
+	]).basic()
 
 	// 智能
 	addMechanism(Mechanisms.SMART, [

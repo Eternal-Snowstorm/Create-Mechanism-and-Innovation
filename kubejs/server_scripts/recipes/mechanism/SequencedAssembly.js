@@ -369,7 +369,7 @@ ServerEvents.recipes((event) => {
 		.deploying(Mechanisms.COBALT.AUG)
 		.filling(Fluid.of("tconstruct:molten_cobalt", 90))
 		.vacuumizing()
-		.deploying("#forge:dusts/apatite")
+		.deploying("#forge:dusts/gold")
 		.deploying(Mechanisms.PART.ENGIN)
 		.build()
 
