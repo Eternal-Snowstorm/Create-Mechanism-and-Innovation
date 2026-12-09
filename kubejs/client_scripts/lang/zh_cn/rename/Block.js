@@ -17,11 +17,11 @@ ClientEvents.lang("zh_cn", (event) => {
 
 	/**
 	 * 
-	 * @param {Internal.Block_} block 
+	 * @param {Internal.Block_ | Internal.ItemStack_} block 
 	 * @param {string} name 
 	 */
 	function renameBlock(block, name) {
 		event.renameBlock(block, name)
-		event.renameItem(block.asItem(), name)
+		event.renameItem(block, name)
 	}
 })
