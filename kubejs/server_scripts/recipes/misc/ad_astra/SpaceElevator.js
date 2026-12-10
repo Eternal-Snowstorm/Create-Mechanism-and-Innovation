@@ -4,16 +4,17 @@ ServerEvents.recipes(event => {
 	cmi.space_elevator_base()
 		.ingredients([
 			"64x cmi:carbon_nanotube",
+			"32x #forge:plates/industrial_iron",
 			"32x #forge:plates/aluminum",
 			"32x #forge:plates/polyolefin",
-			`4x ${Mechanisms.ASTRO.COM.getId()}`,
+			`8x ${Mechanisms.ASTRO.COM.getId()}`,
 			`16x ${Casing.STAINLESS_STEEL}`
 		])
 		.id("cmi:space_elevator_base/default")
 
 	cmi.space_elevator_construction()
 		.ingredients([
-			"16x cmi:aeronautic_mechanism",
+			`4x ${Mechanisms.ASTRO.COM.getId()}`,
 			"16x cmi:tier_1_rocket_body",
 			"16x ad_astra:steel_engine",
 			"4x #create:seats",

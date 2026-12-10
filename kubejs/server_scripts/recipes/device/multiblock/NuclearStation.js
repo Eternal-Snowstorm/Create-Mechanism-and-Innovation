@@ -77,7 +77,7 @@ ServerEvents.recipes((event) => {
 		.inputItems([
 			Casing.STAINLESS_STEEL,
 			Mechanisms.NUKE.COM,
-			"2x #forge:plates/superconducting_mercury",
+			"2x #forge:plates/energized_superconductive",
 			"2x #forge:plates/composite_magnetic_conduction",
 			"cmi:piezoelectric_ceramic"
 		])
@@ -135,7 +135,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.PHOTO.COM,
 			Mechanisms.ELITE.COM,
 			"2x #forge:plates/titanium_alloy",
-			"2x #forge:plates/superconducting_mercury",
+			"2x #forge:plates/energized_superconductive",
 			"#forge:gems/ruby"
 		])
 		.energy(2000)
@@ -174,7 +174,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.ULTIMATE.COM,
 			Mechanisms.NUKE.COM,
 			"2x neoecoae:energized_superconductive_ingot",
-			"2x #forge:plates/superconducting_mercury",
+			"2x #forge:plates/energized_superconductive",
 			"4x cmi:titanium_alloy_coil",
 			"2x mekanism:hdpe_sheet",
 			"2x neoecoae:cryotheum_crystal"
@@ -200,7 +200,7 @@ ServerEvents.recipes((event) => {
 			Mechanisms.COIL.COM,
 			Mechanisms.ULTIMATE.COM,
 			"2x #forge:plates/titanium_alloy",
-			"2x #forge:plates/superconducting_mercury",
+			"2x #forge:plates/energized_superconductive",
 			"4x cmi:titanium_alloy_coil",
 			"2x neoecoae:cryotheum_crystal"
 		])

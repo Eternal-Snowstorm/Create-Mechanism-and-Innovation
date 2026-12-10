@@ -554,7 +554,7 @@
 					Count: 1
 					id: "itemfilters:tag"
 					tag: {
-						value: "forge:plates/superconducting_mercury"
+						value: "forge:plates/energized_superconductive"
 					}
 				}
 				title: "超导汞板"

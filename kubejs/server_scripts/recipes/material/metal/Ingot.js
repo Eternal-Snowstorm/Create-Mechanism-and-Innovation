@@ -126,12 +126,6 @@ ServerEvents.recipes((event) => {
 		["#forge:dusts/chromium", "#forge:ingots/chromium"]
 	])
 
-	// 钨
-	cmi.electronic_blast_furnace()
-		.inputItems("cmi:tungsten_mixture")
-		.outputItems("cmi:tungsten_ingot")
-		.duration(20 * 3)
-
 	// 钢
 	cmi.electronic_blast_furnace()
 		.outputItems("cmi:steel_ingot")

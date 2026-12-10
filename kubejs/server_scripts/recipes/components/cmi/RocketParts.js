@@ -73,7 +73,7 @@ ServerEvents.recipes((event) => {
 		.energy(16000)
 		.inputFluid(Fluid.of("cmi:molten_etrium", 90))
 		.inputItems([
-			"4x #forge:plates/superconducting_mercury",
+			"4x #forge:plates/energized_superconductive",
 			"#forge:gears/ostrum",
 			"cmi:tier_3_aviation_cell",
 			"mekanism:elite_control_circuit",
@@ -87,7 +87,7 @@ ServerEvents.recipes((event) => {
 		.inputFluid(Fluid.of("cmi:silicon_rubber", 100))
 		.inputItems([
 			"2x #forge:plates/ostrum",
-			"#forge:plates/superconducting_mercury",
+			"#forge:plates/energized_superconductive",
 			"#forge:plates/titanium"
 		])
 

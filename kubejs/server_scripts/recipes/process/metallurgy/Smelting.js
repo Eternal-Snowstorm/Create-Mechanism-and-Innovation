@@ -16,7 +16,13 @@ ServerEvents.recipes((event) => {
 		thermalFurnace: 2524,
 		blazingBloodCarKiln: 3094
 	}
-	let directSmeltingDisabledMetals = ["aluminum", "uranium"]
+	let directSmeltingDisabledMetals = [
+		"aluminum",
+		"osmium",
+		"platinum",
+		"tungsten",
+		"uranium"
+	]
 	let directSmeltingDisabledTypes = [
 		"forge:raw_materials",
 		"forge:ores",

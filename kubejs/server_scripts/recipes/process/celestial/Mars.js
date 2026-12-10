@@ -117,12 +117,11 @@ ServerEvents.recipes((event) => {
 	)
 
 	// 锗晶体
-	mekanism.reaction(
-		"4x cmi:dragonite_dust",
-		MekType.Gas.of("mekanism:sulfuric_acid", 200),
-		Fluid.of("cmi:germanium_solution", 100),
-		"cmi:germanium_crystal"
-	).duration(60).energyRequired(12000)
+	thermal.crystallizer(
+		"cmi:germanium_crystal",
+		["4x cmi:dragonite_dust",
+			Fluid.of("cmi:germanium_solution", 100)
+		]).energy(12000)
 
 	// 压电陶瓷
 	mekanism.metallurgic_infusing(

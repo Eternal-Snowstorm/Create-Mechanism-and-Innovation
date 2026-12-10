@@ -13,12 +13,6 @@ ServerEvents.recipes((event) => {
 		"cmi:cobalt_electrolyte"
 	)
 
-	// 灌注锇
-	mekanism.infusion_conversion(
-		"cmi:infuse_osmium",
-		"cmi:infuse_osmium"
-	)
-
 	// 混沌虚空
 	mekanism.infusion_conversion(
 		"cmi:chaotic_void_dust",

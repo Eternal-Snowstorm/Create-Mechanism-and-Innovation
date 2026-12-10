@@ -1,5 +1,11 @@
 ServerEvents.recipes((event) => {
-	let { cmi } = event.getRecipes()
+	let { cmi, thermal_extra } = event.getRecipes()
+
+	// 钨反应物
+	thermal_extra.endothermic_dehydrator("cmi:tungsten_reactant", [
+		Fluid.of("cmi:activated_graphite", 100),
+		"cmi:raw_tungsten_dust"
+	])
 
 	// 钨溶液
 	cmi.chemical_reactor()
@@ -16,4 +22,10 @@ ServerEvents.recipes((event) => {
 		.outputItems("10x cmi:tungsten_mixture")
 		.inputFE(32 * (20 * 10))
 		.duration(20 * 10)
+
+	// 钨锭
+	cmi.electronic_blast_furnace()
+		.inputItems("cmi:tungsten_mixture")
+		.outputItems("cmi:tungsten_ingot")
+		.duration(20 * 3)
 })

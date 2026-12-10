@@ -65,7 +65,7 @@ ServerEvents.recipes((event) => {
 		.itemOutput("ad_astra:ostrum_engine")
 		.energy(16000)
 		.inputItems([
-			"4x #forge:plates/superconducting_mercury",
+			"4x #forge:plates/energized_superconductive",
 			"2x #forge:gears/ostrum",
 			Mechanisms.ASTRO.COM,
 			"ad_astra:engine_frame"
@@ -77,7 +77,7 @@ ServerEvents.recipes((event) => {
 		.itemOutput("ad_astra:ostrum_tank")
 		.energy(16000)
 		.inputItems([
-			"2x #forge:plates/superconducting_mercury",
+			"2x #forge:plates/energized_superconductive",
 			"2x #forge:plates/ostrum",
 			"#forge:plates/titanium",
 			"#cmi:fluid_tanks"
