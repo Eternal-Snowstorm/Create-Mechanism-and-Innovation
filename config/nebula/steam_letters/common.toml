@@ -113,6 +113,13 @@
 	#Superheated steam output multiplier of tier 4, i.e. the maximum superheated output.
 	#Range: 0.0 ~ 4.0
 	superheated_production_4 = 1.0
+	#Steam produced per tick by a lone boiler block at full efficiency (mB/tick).
+	#Range: 0.0 ~ 1000.0
+	production = 12.0
+	#Steam produced per tick for each boiler level once the boiler is assembled as a multiblock (mB/tick).
+	#A single block reads production instead.
+	#Range: 0.0 ~ 1000.0
+	large_production = 12.0
 
 [solar_boiler]
 	#Whether or not fluids inside the solar boiler will be rendered.
@@ -135,6 +142,9 @@
 	#Weather multiplier while a thunder storm is raging at the boiler (includes snow during thunder).
 	#Range: 0.0 ~ 1.0
 	thunder_efficiency = 0.25
+	#Steam produced per tick at full efficiency, before the light and weather multipliers (mB/tick).
+	#Range: 0.0 ~ 1000.0
+	production = 24.0
 
 [steam_burner]
 	#Total time required to heat up while burning fuel, as time required for the burner to reach max heat.
@@ -177,6 +187,10 @@
 	exhaust_particles = false
 	#Whether the running flywheel engine plays a sound from its exhaust port.
 	exhaust_sound = true
+	#Steam consumed per tick (mB) while the flywheel engine runs at full load.
+	#0 means the engine runs without drawing any steam.
+	#Range: 0.0 ~ 1000.0
+	consumption = 12.0
 
 [boiler_steam]
 	#Steam buffer capacity, as a multiplier of 1000 mB per boiler block.
