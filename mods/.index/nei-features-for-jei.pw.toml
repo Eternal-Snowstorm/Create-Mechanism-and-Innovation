@@ -1,20 +1,20 @@
-filename = 'neiaddon-forge-1.20.1-1.4.0.jar'
+filename = 'neiaddon-forge-1.20.1-1.4.1.jar'
 name = 'NEI Features for JEI'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'neiaddon-forge-1.20.1-1.4.0.jar'
+x-prismlauncher-version-number = 'neiaddon-forge-1.20.1-1.4.1.jar'
 
 [download]
-hash = '133b4abb081620ed0e6e51748eca9ddbe602771d'
+hash = '96786a1c564b055f691dae40985bd6b9ff2d4472'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9948126
+file-id = 10162112
 project-id = 1759425
 
 [[x-prismlauncher-dependencies]]

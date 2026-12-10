@@ -1,19 +1,20 @@
-filename = 'Steam_Rails-1.7.3+forge-mc1.20.1.jar'
+filename = 'Steam_Rails-1.7.4-forge-mc1.20.1.jar'
 name = "Create: Steam 'n' Rails"
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = "Steam 'n' Rails 1.7.3 Forge 1.20.1 C6"
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = "Steam 'n' Rails 1.7.4 Forge 1.20.1 C6"
 
 [download]
-hash = '5f904126d942cdbd272a5254ec6145851e5e1e7a'
+hash = '7852606824f98e35c4d2466aac09c8b7a13a4947'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8745475
+file-id = 10082478
 project-id = 688231
 
 [[x-prismlauncher-dependencies]]

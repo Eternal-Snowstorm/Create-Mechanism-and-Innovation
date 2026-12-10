@@ -1,19 +1,20 @@
-filename = 'fancymenu_forge_3.11.0_MC_1.20.1.jar'
+filename = 'fancymenu_forge_3.11.1_MC_1.20.1.jar'
 name = 'FancyMenu'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Forge] v3.11.0 MC 1.20.1'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Forge] v3.11.1 MC 1.20.1'
 
 [download]
-hash = 'cf118071ac1aace8f032b14c99a83c175f5a3ea5'
+hash = '844c908fe88ad88fc320c146a5d474612f72ee6f'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9764716
+file-id = 10089125
 project-id = 367706
 
 [[x-prismlauncher-dependencies]]

@@ -16,7 +16,7 @@ StartupEvents.registry("block", (event) => {
 	event.create("cmi:cast_iron_boiler", "steam_letters:boiler")
 		.largeProduction(24)
 		.material(Materials.getCastIron())
-		.production(24)
+		.production(48)
 		.capacity(16000)
 
 	event.create("cmi:cast_iron_solid_burner", "steam_letters:solid_burner")
@@ -34,7 +34,7 @@ StartupEvents.registry("block", (event) => {
 
 	event.create("cmi:steel_solar_boiler", "steam_letters:solar")
 		.material(Materials.getSteel())
-		.production(48)
+		.production(96)
 		.capacity(32000)
 
 	event.create("cmi:steel_boiler", "steam_letters:boiler")

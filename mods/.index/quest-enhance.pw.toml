@@ -1,20 +1,20 @@
-filename = 'quest_enhance-1.20.1-forge-3.19.jar'
+filename = 'quest_enhance-1.20.1-forge-3.20.jar'
 name = 'Quest Enhance'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '1.20.1-forge-Quest Enhance-3.19'
+x-prismlauncher-version-number = '1.20.1-forge-Quest Enhance-3.20'
 
 [download]
-hash = '662d18377d9f6a8186eaa59b51fe358063a7fc46'
+hash = '3057e58e0a6eafe5202d7c48b36409ff2485c37c'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10058889
+file-id = 10100199
 project-id = 1610171
 
 [[x-prismlauncher-dependencies]]

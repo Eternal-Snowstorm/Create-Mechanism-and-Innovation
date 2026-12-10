@@ -1,18 +1,19 @@
-filename = 'supermartijn642corelib-1.1.26b-forge-mc1.20.1.jar'
+filename = 'supermartijn642corelib-1.1.27-forge-mc1.20.1.jar'
 name = "SuperMartijn642's Core Lib"
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = "SuperMartijn642's Core Lib 1.1.26b for Forge 1.20.1"
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = "SuperMartijn642's Core Lib 1.1.27 for Forge 1.20.1"
 
 [download]
-hash = 'eaf6aab4c1168d3ed93f182c2974b0ac08e3f789'
+hash = 'e2218c2f3381f395149f40a72aa8598a3c6f70e6'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9689182
+file-id = 10099173
 project-id = 454372
