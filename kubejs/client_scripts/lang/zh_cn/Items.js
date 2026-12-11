@@ -55,7 +55,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	 * @param {string} name 
 	 */
 	function addMoleLang(key, name) {
-		event.add(`mold.createdieselgenerators.${key}`, `${name}铸模`)
+		event.add(`mold.cmi.${key}`, `${name}铸模`)
 	}
 
 	// 锭
