@@ -1,4 +1,4 @@
-StartupEvents.postInit((event) => {
+StartupEvents.postInit(() => {
 	let $MysteriousItemConversionCategory =
 		Java.loadClass("com.simibubi.create.compat.jei.category.MysteriousItemConversionCategory")
 	let $ConversionRecipe =
@@ -25,31 +25,26 @@ StartupEvents.postInit((event) => {
 	addConversionRecipe("cmi:bucket", "minecraft:bucket")
 
 	// ???
-	addConversionRecipe("torcherino:torcherino", "minecraft:torch")
-	addConversionRecipe("torcherino:lantern", "minecraft:lantern")
-	addConversionRecipe("torcherino:lanterino", "minecraft:jack_o_lantern")
-	addConversionRecipe("torcherino:compressed_torcherino", "torcherino:torcherino")
-	addConversionRecipe("torcherino:compressed_lantern", "torcherino:lantern")
-	addConversionRecipe("torcherino:compressed_lanterino", "torcherino:lanterino")
-	addConversionRecipe("torcherino:double_compressed_torcherino", "torcherino:compressed_torcherino")
-	addConversionRecipe("torcherino:double_compressed_lantern", "torcherino:compressed_lantern")
-	addConversionRecipe("torcherino:double_compressed_lanterino", "torcherino:compressed_lanterino")
-
-	let machines = [
-		"smelting",
-		"enriching",
-		"crushing",
-		"compressing",
-		"combining",
-		"purifying",
-		"injecting",
-		"infusing",
-		"sawing"
+	const TORCHERINO_BASE = [
+		["torcherino", "minecraft:torch"],
+		["lantern", "minecraft:lantern"],
+		["lanterino", "minecraft:jack_o_lantern"]
 	]
-	machines.forEach((id) => {
-		addConversionRecipe(`mekanism:basic_${id}_factory`, "mekanism:basic_tier_installer")
-		addConversionRecipe(`mekanism:advanced_${id}_factory`, "mekanism:advanced_tier_installer")
-		addConversionRecipe(`mekanism:elite_${id}_factory`, "mekanism:elite_tier_installer")
-		addConversionRecipe(`mekanism:ultimate_${id}_factory`, "mekanism:ultimate_tier_installer")
+	
+	const TORCHERINO_TIERS = [
+		"", 
+		"compressed_", 
+		"double_compressed_"
+	]
+	
+	TORCHERINO_BASE.forEach(([name, vanilla]) => {
+		addConversionRecipe(`torcherino:${name}`, vanilla)
+
+		for (let i = 1; i < TORCHERINO_TIERS.length; i++) {
+			addConversionRecipe(
+				`torcherino:${TORCHERINO_TIERS[i]}${name}`, 
+				`torcherino:${TORCHERINO_TIERS[i-1]}${name}`
+			)
+		}
 	})
 })
