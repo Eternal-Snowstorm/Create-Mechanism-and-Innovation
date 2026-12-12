@@ -98,8 +98,8 @@
 				type: "item"
 			}]
 			title: "熔炉"
-			x: -2.5d
-			y: 13.5d
+			x: -3.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["4EAFBA3A19526127"]
@@ -277,8 +277,8 @@
 				type: "item"
 			}]
 			title: "砖泥"
-			x: -3.5d
-			y: 16.5d
+			x: -4.5d
+			y: 15.5d
 		}
 		{
 			dependencies: ["3A4EA6A20A0727AA"]
@@ -297,8 +297,8 @@
 				title: "石头"
 				type: "item"
 			}]
-			x: -4.5d
-			y: 13.5d
+			x: -5.5d
+			y: 12.5d
 		}
 		{
 			dependencies: ["3A4EA6A20A0727AA"]
@@ -317,8 +317,8 @@
 				type: "item"
 			}]
 			title: "粗铜"
-			x: -5.5d
-			y: 12.5d
+			x: -4.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["17AEC8F5B7867AFE"]
@@ -337,8 +337,8 @@
 				item: "tconstruct:seared_brick"
 				type: "item"
 			}]
-			x: -1.5d
-			y: 16.5d
+			x: -2.5d
+			y: 15.5d
 		}
 		{
 			dependencies: [
@@ -355,7 +355,7 @@
 				item: "cmi:stone_mechanism"
 				type: "item"
 			}]
-			x: 1.5d
+			x: -0.5d
 			y: 15.5d
 		}
 		{
@@ -424,8 +424,8 @@
 				}
 			]
 			title: "原料采集"
-			x: -4.5d
-			y: 15.5d
+			x: -5.5d
+			y: 16.5d
 		}
 		{
 			dependencies: [
@@ -477,8 +477,8 @@
 				title: "铜部件"
 				type: "item"
 			}]
-			x: -1.5d
-			y: 12.5d
+			x: -0.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["3A4EA6A20A0727AA"]
@@ -575,7 +575,7 @@
 			]
 			shape: "gear"
 			size: 2.0d
-			subtitle: "解锁下一章！"
+			subtitle: "第一章完成！"
 			tasks: [
 				{
 					id: "5E298608B9B56D28"
@@ -605,7 +605,7 @@
 				}
 			]
 			title: "初级冶炼"
-			x: 4.0d
+			x: 2.0d
 			y: 15.5d
 		}
 		{
@@ -629,8 +629,8 @@
 				type: "item"
 			}]
 			title: "铜锭"
-			x: -3.5d
-			y: 12.5d
+			x: -2.5d
+			y: 13.5d
 		}
 		{
 			dependencies: ["4EAFBA3A19526127"]
@@ -676,8 +676,8 @@
 				title: "锤子"
 				type: "item"
 			}]
-			x: -2.5d
-			y: 15.5d
+			x: -3.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["23E3A74C5D9EEEBF"]
@@ -695,8 +695,8 @@
 				title: "石板"
 				type: "item"
 			}]
-			x: -0.5d
-			y: 15.5d
+			x: -1.5d
+			y: 16.5d
 		}
 		{
 			dependencies: ["26DFF62383774404"]
@@ -715,7 +715,7 @@
 				type: "item"
 			}]
 			title: "流体燃料选择"
-			x: 4.0d
+			x: 2.0d
 			y: 14.0d
 		}
 		{
@@ -877,24 +877,6 @@
 			y: 15.5d
 		}
 		{
-			dependencies: ["26DFF62383774404"]
-			description: ["村庄的工匠小屋中有大量的&6冶炼炉元件&r, 或许可以帮助你快速发展"]
-			id: "35D993D8B21B6A08"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			size: 1.5d
-			tasks: [{
-				icon: "tconstruct:smeltery_controller"
-				id: "540EA61DF6E6697E"
-				structure: "#minecraft:village"
-				title: "到达村庄"
-				type: "structure"
-			}]
-			title: "到达村庄"
-			x: 6.0d
-			y: 15.5d
-		}
-		{
 			dependencies: ["4EAFBA3A19526127"]
 			id: "1EBE557E214AC530"
 			quest_enhance_disable_scroll_paging: false
@@ -926,342 +908,6 @@
 			title: "树皮"
 			x: -8.5d
 			y: 15.5d
-		}
-		{
-			dependencies: ["35D993D8B21B6A08"]
-			description: ["工匠砧可以制作更多工具, 以及一些具有&4特殊功能&r的工具"]
-			id: "6AF60377F2DAB309"
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "你应该能找到"
-			tasks: [{
-				id: "5EBBB8F5701B2A1C"
-				item: "tconstruct:tinkers_anvil"
-				type: "item"
-			}]
-			x: 8.0d
-			y: 15.5d
-		}
-		{
-			dependencies: ["26DFF62383774404"]
-			description: ["                  这是你应得的"]
-			hide_dependency_lines: true
-			icon: {
-				Count: 1
-				id: "tconstruct:sledge_hammer"
-				tag: {
-					Damage: 0
-					tic_broken: 0b
-					tic_materials: [
-						"tconstruct:iron"
-						"tconstruct:wood"
-						"tconstruct:iron"
-						"tconstruct:iron"
-					]
-					tic_modifiers: [
-						{
-							level: 3
-							name: "tconstruct:magnetic"
-						}
-						{
-							level: 1
-							name: "tconstruct:cultivated"
-						}
-						{
-							level: 2
-							name: "tconstruct:smite"
-						}
-					]
-					tic_multipliers: {
-						"tconstruct:attack_damage": 1.35f
-						"tconstruct:durability": 4.0f
-						"tconstruct:mining_speed": 0.4f
-					}
-					tic_persistent: { }
-					tic_stats: {
-						"tconstruct:attack_damage": 6.75f
-						"tconstruct:attack_speed": 0.75f
-						"tconstruct:durability": 1000.0f
-						"tconstruct:harvest_tier": "minecraft:iron"
-						"tconstruct:mining_speed": 2.4f
-					}
-					tic_volatile_data: {
-						abilities: 1
-						"tconstruct:magnet": 3
-						upgrades: 2
-					}
-				}
-			}
-			id: "13E71E8494A3B774"
-			invisible: true
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 16
-				id: "37A2E609A9AEEAD9"
-				item: "create:andesite_alloy"
-				type: "item"
-			}]
-			subtitle: "你很清楚什么工具适应什么需求"
-			tags: ["achievement_toast_glow"]
-			tasks: [{
-				id: "62D37CCF4C0F737A"
-				item: {
-					Count: 1
-					id: "tconstruct:sledge_hammer"
-					tag: {
-						Damage: 0
-						tic_broken: 0b
-					}
-				}
-				title: "任意 大锤"
-				type: "item"
-			}]
-			title: "任意 大锤"
-			x: 9.0d
-			y: 14.5d
-		}
-		{
-			dependencies: ["26DFF62383774404"]
-			description: ["                  这是你应得的"]
-			hide_dependency_lines: true
-			icon: {
-				Count: 1
-				id: "tconstruct:broad_axe"
-				tag: {
-					Damage: 0
-					tic_broken: 0b
-					tic_materials: [
-						"tconstruct:iron"
-						"tconstruct:wood"
-						"tconstruct:iron"
-						"tconstruct:iron"
-					]
-					tic_modifiers: [
-						{
-							level: 3
-							name: "tconstruct:magnetic"
-						}
-						{
-							level: 1
-							name: "tconstruct:cultivated"
-						}
-						{
-							level: 1
-							name: "tconstruct:stripping"
-						}
-					]
-					tic_multipliers: {
-						"tconstruct:attack_damage": 1.65f
-						"tconstruct:durability": 4.25f
-						"tconstruct:mining_speed": 0.3f
-					}
-					tic_persistent: { }
-					tic_stats: {
-						"tconstruct:attack_damage": 11.55f
-						"tconstruct:attack_speed": 0.6f
-						"tconstruct:durability": 1062.5f
-						"tconstruct:harvest_tier": "minecraft:iron"
-						"tconstruct:mining_speed": 1.8000001f
-					}
-					tic_volatile_data: {
-						abilities: 1
-						"tconstruct:magnet": 3
-						upgrades: 2
-					}
-				}
-			}
-			id: "7987BD41A7A33F99"
-			invisible: true
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 16
-				id: "2A30983D5CE84389"
-				item: "create:andesite_alloy"
-				type: "item"
-			}]
-			subtitle: "你很清楚什么工具适应什么需求"
-			tags: ["achievement_toast_glow"]
-			tasks: [{
-				id: "2F6E4D7C0EE34401"
-				item: {
-					Count: 1
-					id: "tconstruct:broad_axe"
-					tag: {
-						Damage: 0
-						tic_broken: 0b
-					}
-				}
-				type: "item"
-			}]
-			title: "板斧"
-			x: 10.5d
-			y: 15.0d
-		}
-		{
-			dependencies: ["26DFF62383774404"]
-			description: [
-				"                  这是你应得的"
-				""
-				"现在矿脉锤连锁时会寻找周边16个相同的方块连锁挖掘, 值得注意的是, 不计算斜角连接"
-			]
-			hide_dependency_lines: true
-			icon: {
-				Count: 1
-				id: "tconstruct:vein_hammer"
-				tag: {
-					Damage: 0
-					tic_broken: 0b
-					tic_materials: [
-						"tconstruct:iron"
-						"tconstruct:wood"
-						"tconstruct:wood"
-						"tconstruct:iron"
-					]
-					tic_modifiers: [
-						{
-							level: 2
-							name: "tconstruct:magnetic"
-						}
-						{
-							level: 2
-							name: "tconstruct:cultivated"
-						}
-						{
-							level: 2
-							name: "tconstruct:pierce"
-						}
-					]
-					tic_multipliers: {
-						"tconstruct:attack_damage": 1.25f
-						"tconstruct:durability": 5.0f
-						"tconstruct:mining_speed": 0.3f
-					}
-					tic_persistent: { }
-					tic_stats: {
-						"tconstruct:attack_damage": 7.5f
-						"tconstruct:attack_speed": 0.85f
-						"tconstruct:durability": 1250.0f
-						"tconstruct:harvest_tier": "minecraft:iron"
-						"tconstruct:mining_speed": 1.8000001f
-					}
-					tic_volatile_data: {
-						abilities: 1
-						"tconstruct:magnet": 2
-						upgrades: 2
-					}
-				}
-			}
-			id: "0C1214BEA3AA5904"
-			invisible: true
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 16
-				id: "641824364F9F50C8"
-				item: "create:andesite_alloy"
-				type: "item"
-			}]
-			subtitle: "你很清楚什么工具适应什么需求"
-			tags: ["achievement_toast_glow"]
-			tasks: [{
-				id: "61E4A85D1C24141D"
-				item: {
-					Count: 1
-					id: "tconstruct:vein_hammer"
-					tag: {
-						Damage: 0
-						tic_broken: 0b
-					}
-				}
-				type: "item"
-			}]
-			title: "矿脉锤"
-			x: 10.5d
-			y: 16.0d
-		}
-		{
-			dependencies: ["26DFF62383774404"]
-			description: ["                  这是你应得的"]
-			hide_dependency_lines: true
-			icon: {
-				Count: 1
-				id: "tconstruct:excavator"
-				tag: {
-					Damage: 0
-					tic_broken: 0b
-					tic_materials: [
-						"tconstruct:iron"
-						"tconstruct:wood"
-						"tconstruct:iron"
-						"tconstruct:iron"
-					]
-					tic_modifiers: [
-						{
-							level: 3
-							name: "tconstruct:magnetic"
-						}
-						{
-							level: 1
-							name: "tconstruct:cultivated"
-						}
-						{
-							level: 2
-							name: "tconstruct:knockback"
-						}
-						{
-							level: 1
-							name: "tconstruct:pathing"
-						}
-					]
-					tic_multipliers: {
-						"tconstruct:attack_damage": 1.2f
-						"tconstruct:durability": 3.75f
-						"tconstruct:mining_speed": 0.3f
-					}
-					tic_persistent: { }
-					tic_stats: {
-						"tconstruct:attack_damage": 4.2000003f
-						"tconstruct:durability": 984.375f
-						"tconstruct:harvest_tier": "minecraft:iron"
-						"tconstruct:mining_speed": 1.8000001f
-					}
-					tic_volatile_data: {
-						abilities: 1
-						"tconstruct:magnet": 3
-						upgrades: 2
-					}
-				}
-			}
-			id: "27027EE58989C749"
-			invisible: true
-			optional: true
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 16
-				id: "543B1298BC2531BC"
-				item: "create:andesite_alloy"
-				type: "item"
-			}]
-			subtitle: "你很清楚什么工具适应什么需求"
-			tags: ["achievement_toast_glow"]
-			tasks: [{
-				id: "53DB55F37FEC8275"
-				item: {
-					Count: 1
-					id: "tconstruct:excavator"
-					tag: {
-						Damage: 0
-						tic_broken: 0b
-					}
-				}
-				title: "开掘铲"
-				type: "item"
-			}]
-			title: "任意 开掘铲"
-			x: 9.0d
-			y: 16.5d
 		}
 		{
 			dependencies: ["73153E1AFAD14636"]
@@ -1327,5 +973,6 @@
 			y: 14.5d
 		}
 	]
+	subtitle: ["这座荒原正在等待一个宏大的梦想"]
 	title: "炽焰匠心(已封包 修改请确认闪电羿已同意)"
 }

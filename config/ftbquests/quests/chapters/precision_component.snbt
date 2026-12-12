@@ -3,24 +3,1463 @@
 	default_quest_shape: ""
 	filename: "precision_component"
 	group: "050255AE19A93344"
-	icon: "create:electron_tube"
+	icon: "thermal:rf_coil"
 	id: "50ABC60C1E3D3498"
 	order_index: 3
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [
 		{
-			dependency: "q:1ef0004b28066af0"
+			dependency: "q:db34593ce512d65"
 			reveal_on_hover: 0b
-			source: "q:6cda351d1f52c170"
+			source: "q:3b7facdf7156afe8"
 		}
 		{
-			dependency: "q:1ef0004b28066af0"
+			dependency: "q:14470bd1a85de01d"
 			reveal_on_hover: 0b
-			source: "q:1b38a75357f7ef12"
+			source: "q:1a5e08fd7a606c72"
+		}
+		{
+			dependency: "q:68a82e2e7552ef90"
+			reveal_on_hover: 0b
+			source: "q:cd54f7b95129990"
 		}
 	]
 	quest_links: [ ]
 	quests: [
+		{
+			dependencies: ["3B2F46F5F77D366F"]
+			id: "7AADB534F537AA83"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			subtitle: "大跃进!"
+			tasks: [{
+				id: "648D76926B4351AD"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/steel"
+					}
+				}
+				title: "钢锭"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"79461202D5061059"
+				"7AADB534F537AA83"
+			]
+			description: [
+				"以&6抽油机驴头&r所在端为前臂, 以&6抽油机曲柄B&r所在端为后臂. "
+				""
+				"当抽油机前后臂长度比例配置为&e16:4&r, 曲柄尺寸为&6大型&r时, 设备将达到最高运行效率, 单次行程可抽取&b8000 mB&r流体"
+			]
+			icon: "createdieselgenerators:pumpjack_crank"
+			icon_scale: 2.0d
+			id: "3640CEE4D21C8BB5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "磕头机(笑)"
+			tasks: [
+				{
+					id: "63611EF2A8ACC14D"
+					item: "createdieselgenerators:pumpjack_hole"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "68134852F0396DE8"
+					item: "createdieselgenerators:pumpjack_bearing"
+					type: "item"
+				}
+				{
+					id: "7D475B98886721FF"
+					item: "createdieselgenerators:pumpjack_crank"
+					type: "item"
+				}
+				{
+					id: "3FD141182ACE8854"
+					item: "createdieselgenerators:pumpjack_head"
+					type: "item"
+				}
+			]
+			title: "抽油机"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["042CA25C2CE9F78C"]
+			icon: "cmi:light_engineering_mechanism"
+			id: "79461202D5061059"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "48989F809937C710"
+				item: "cmi:light_engineering_mechanism"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"50E37879D90AE04C"
+				"736C1820F5E9638A"
+			]
+			id: "26EB95FE069FA8EC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5DD64DE94E4C5AF3"
+				table_id: 5672741385272052341L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.0d
+			subtitle: "四灵王(bushi)"
+			tasks: [
+				{
+					id: "19441D18B97D08E7"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "293F3AB5289B6765"
+					item: "thermal:basalz_powder"
+					type: "item"
+				}
+				{
+					id: "372FA4B93A2A7390"
+					item: "thermal:blizz_powder"
+					type: "item"
+				}
+				{
+					id: "492CEE7F02ED67AF"
+					item: "thermal:blitz_powder"
+					type: "item"
+				}
+			]
+			title: "元素粉末"
+			x: 7.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["26EB95FE069FA8EC"]
+			description: [
+				"刚提取出的元素粉末还不稳定, 容易转化或融入到其他物质中"
+				"使用&6波纹铸模&r可以把这些处于不稳态的粉末压缩塑形为稳定状态, 从而可以熔融为对应的流体. "
+			]
+			id: "1D7E0752F426B98B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "压块塑形"
+			tasks: [{
+				id: "32227A6172D3C006"
+				item: {
+					Count: 1
+					id: "createdieselgenerators:mold"
+					tag: {
+						Mold: "createdieselgenerators:lines"
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["1D7E0752F426B98B"]
+			description: [
+				"稳定化的元素物质熔融后状似血液, 是粘稠的乳浊液"
+				"虽然不知道这种奇怪的力量是怎么可以将地球生物的血液转化"
+				"但是我们不用考虑这些问题"
+				"&bL-01&r 建议将这种&6熔融态&r的元素流体尽快灌入热力单元, 以最大化利用其元素能量."
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "cmi:textures/gui/widgets/rco/filled_bar.png"
+				}
+			}
+			id: "0D03DA629F61863E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			subtitle: "混有元素力量的血液"
+			tasks: [{
+				id: "2358325AC6C7BF3C"
+				title: "融化?!"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0D03DA629F61863E"]
+			id: "7ADBF0B411F187F0"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			subtitle: "最后一步"
+			tasks: [{
+				id: "741DA6980F5DA5EC"
+				item: "thermal:machine_bottler"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1F50E3758C88EC09"]
+			description: [
+				"经开荒引导系统 &bL-01&r 采样分析, &d虚空粉&r是一种仅能通过&6冲击桩&r改造&8基岩&r, 并依托&d虚空涌泉&r析出的高密度奇异物质."
+				""
+				"其微观结构呈现出高度活跃的&5能量谐振特征&r, 能够作为催化剂与核心介质, 参与绝大多数&6精密的机器&r与&b热力元素单元&r的合成配方."
+				""
+				"请确保&d虚空涌泉&r上方的&6提取装置&r处于持续供能与畅通输出状态."
+				"{image:cmi:textures/images/cmi/void_category.png width:199 height:86 align:center fit:true}"
+			]
+			id: "50E37879D90AE04C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			subtitle: "其实就是基岩粉嘛..."
+			tasks: [{
+				id: "6FA8E9B000DABE70"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/void"
+					}
+				}
+				title: "虚空粉"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["1F50E3758C88EC09"]
+			id: "736C1820F5E9638A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			subtitle: "还得处理不是吗?"
+			tasks: [{
+				id: "5A5E5AC17C9C8745"
+				item: "thermal:machine_centrifuge"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2BC22B426D54ED84"]
+			description: [
+				"&6冲击桩&r是用于突破地层极限, 抽取深层能量的核心钻探与空间改造装置."
+				""
+				"在标准部署流程中, 需先将&6冲击桩&r放置于&8基岩&r表面, 再使用&6锤子&r对其执行右键操作. 经过冲击与结构重构后, 下方的&8基岩&r将被转化为&d虚空涌泉&r; 随后只需在&d虚空涌泉&r上方架设一台&b虚空粉末收集器&r并且通上电, 即可开始收集&d虚空粉末&r."
+				""
+				"建议在选址与施工前提前确认&8基岩&r点位周围的作业空间与后续设备排布, 完成转化并接入&6虚空粉末收集器&r后, 即可建立起稳定且高产出的深层资源提取节点."
+			]
+			id: "1F50E3758C88EC09"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				description: ""
+				id: "71FF4C7EB154DF2A"
+				title: "破基岩工具占位符"
+				type: "toast"
+			}]
+			shape: "hexagon"
+			subtitle: "凿开虚空!"
+			tasks: [
+				{
+					id: "78F6CED3988A4B24"
+					item: "cmi:impact_pile"
+					type: "item"
+				}
+				{
+					id: "786F4709416B3CA8"
+					item: "cmi:void_dust_collector"
+					type: "item"
+				}
+			]
+			title: "突破虚空!"
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"7ADBF0B411F187F0"
+				"2BC22B426D54ED84"
+			]
+			id: "54AB57D589806F36"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "13D4D4A2838AFE2A"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "元素之力"
+			tasks: [{
+				id: "02A5EE31230A9BFA"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "cmi:units"
+					}
+				}
+				title: "热力元素单元"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["54AB57D589806F36"]
+			id: "3F90527FFBAA4645"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3E4D3E887529EA86"
+				item: "thermal_extra:endothermic_dehydrator"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["54AB57D589806F36"]
+			id: "13D039AACB37789D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			subtitle: "石油工业启动!"
+			tasks: [{
+				id: "0C032AE8656FFB16"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "thermal:machine_refinery"
+							}
+							{
+								Count: 1b
+								id: "thermal_extra:advanced_refinery"
+							}
+						]
+					}
+				}
+				title: "流体精炼机"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3F90527FFBAA4645"]
+			description: [
+				"&a这颗星球&r的野外分布着多种&a粘液岛&r, 其上生长着独特的&a黏液树&r. 将&a黏液树&r产出的&a黏液&r与&a树叶&r以及&a树干&r投入专用处理产线后, 经多级加工即可制得&a橡胶&r或&6硫化橡胶&r--至于为什么异星黏液能变成正经橡胶, &bL-01&r 系统只负责计算聚合物与交联效率, 不负责解答异星生物奇观."
+				""
+				"这种支取方式成本较高, 但优点是便于&a自动化&r. 如需实现批量供应, 可采集&a粘液岛&r上的对应&2泥土&r带回基地栽种&a黏液树苗&r, 或直接放入&6园艺玻璃罩&r进行全自动培养与收割, 并将产出稳定接入下游产线."
+				"{image:cmi:textures/images/tconstruct/mucus_island.png width:200 height:200 align:center fit:true}"
+			]
+			icon: "thermal:rubber"
+			id: "62D5749316A2DC54"
+			quest_enhance_disable_scroll_paging: false
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "37D6052A8C9818BD"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tconstruct:slimy_saplings"
+						}
+					}
+					title: "任意 粘液树苗"
+					type: "item"
+				}
+				{
+					id: "1B52806098FA3CD4"
+					item: "immersiveengineering:cloche"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "203010937A968979"
+					item: "thermal:machine_insolator"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "新的橡胶获取方式？"
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["62D5749316A2DC54"]
+			id: "3D858510A8F2AB6F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "71F9CC6F8F2738F2"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tconstruct:slimy_logs"
+					}
+				}
+				title: "粘性原木"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3D858510A8F2AB6F"]
+			id: "17234F09DA42888A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "02B40CD5A4A94E72"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "cmi:slime_sawdusts"
+					}
+				}
+				title: "含粘液的木屑"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["17234F09DA42888A"]
+			description: ["副产物锯末完全够用"]
+			id: "00A427653E306D5B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "52DC99C72332B7B2"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/wood"
+					}
+				}
+				title: "木屑"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["00A427653E306D5B"]
+			id: "3BF57E0ABA01536E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3C7352E246904754"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:plant_ash"
+					}
+				}
+				title: "草木灰"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["17234F09DA42888A"]
+			dependency_requirement: "one_completed"
+			icon: "cmi:resin_slime_bucket"
+			id: "0D42B454A2E79B59"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "730A93742847B528"
+					item: "cmi:resin_slime_bucket"
+					type: "item"
+				}
+				{
+					id: "795C67C8D70E0313"
+					type: "checkmark"
+				}
+			]
+			x: -8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["62D5749316A2DC54"]
+			description: [
+				"树叶也可以压成树脂粘液"
+				"树苗先锯成树叶, 再压成树脂粘液"
+			]
+			id: "0EAF8028E4ADD2E4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "74BBA0F27FBF4902"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "itemfilters:tag"
+									tag: {
+										value: "tconstruct:slimy_leaves"
+									}
+								}
+								{
+									Count: 1b
+									id: "tconstruct:blood_slime_leaves"
+								}
+								{
+									Count: 1b
+									id: "tconstruct:ichor_slime_leaves"
+								}
+							]
+						}
+					}
+					title: "粘性树叶"
+					type: "item"
+				}
+				{
+					id: "03125FCE09E722D3"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "tconstruct:slimy_saplings"
+						}
+					}
+					title: "粘性树苗"
+					type: "item"
+				}
+			]
+			title: "别浪费"
+			x: -4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["500E595AE54BE038"]
+			description: ["&6极速冷冻机&r提供了一种新的制冰方式, 但默认状态下制作一块冰需要&b5&r秒. 安装&6整合组件&r(或对应插件)后, 制冰耗时可随升级等级大幅缩短, 让单台设备即可满足产线对冰块的持续需求"]
+			id: "44905EF8F1BD92E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4607E39BB4916FE3"
+				item: "thermal:upgrade_augment_3"
+				type: "item"
+			}]
+			subtitle: "新的制冰方式?"
+			tasks: [{
+				id: "6C50E822706093F0"
+				item: "minecraft:ice"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["54AB57D589806F36"]
+			id: "500E595AE54BE038"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5C436FA106D5499D"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "🧊🧊🧊"
+			tasks: [{
+				id: "0BB3D6A4F844CE90"
+				item: "thermal:machine_chiller"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["54AB57D589806F36"]
+			id: "3DA3C2DD34F7EFEB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "🔥🔥🔥"
+			tasks: [{
+				id: "40BD83D75B905375"
+				item: "thermal:machine_smelter"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3DA3C2DD34F7EFEB"]
+			description: ["受够了把&e沙子&r与各类原料混合, 经由加热搅拌制得&b熔融玻璃&r后再导出冷却的繁琐流程了? &6感应炉&r能够为&e沙子&r提供特殊的工作环境, 足以直接将&e沙子&r冶炼为&b玻璃&r, 无需再搭建复杂的传统玻璃产线"]
+			id: "4514919B431AB274"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3E4F245DCB46C27A"
+				item: "thermal:upgrade_augment_3"
+				type: "item"
+			}]
+			subtitle: "新的玻璃制造方式?"
+			tasks: [{
+				id: "49F40B5B6B2F7815"
+				item: "tconstruct:clear_glass"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["6C5363710197B4DB"]
+			id: "579DCE275372F1B7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "00C3F40F924A299A"
+				item: "thermal:cured_rubber"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"3BF57E0ABA01536E"
+				"0D42B454A2E79B59"
+			]
+			description: ["将草木灰和树脂粘液&6加压处理&f，会得到纯净树脂粘液"]
+			icon: "cmi:pure_resin_slime_bucket"
+			id: "31AFACCB8232139A"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "5AAF3A0106C1E785"
+					item: "cmi:pure_resin_slime_bucket"
+					type: "item"
+				}
+				{
+					id: "55D36D2CB8173B8B"
+					type: "checkmark"
+				}
+			]
+			x: -9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"3BF57E0ABA01536E"
+				"0D42B454A2E79B59"
+			]
+			description: ["而如果&6加热搅拌&f，则会得到胶乳"]
+			icon: "thermal:latex_bucket"
+			id: "7FECD36C4777C646"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "095FBADB3BBDBDA3"
+					item: "thermal:latex_bucket"
+					type: "item"
+				}
+				{
+					id: "5AE434496BB5A72B"
+					item: "thermal:rubber"
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["31AFACCB8232139A"]
+			icon: "cmi:cured_rubber_bucket"
+			id: "6C5363710197B4DB"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "56ACE7ED37C7E57B"
+					item: "cmi:cured_rubber_bucket"
+					type: "item"
+				}
+				{
+					id: "25FC8AF8DE540F6D"
+					type: "checkmark"
+				}
+			]
+			x: -9.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["04004B46385E2AF2"]
+			id: "343FF83E544BCB9D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "076D552EC1F0CCAE"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:gems/quartz"
+					}
+				}
+				title: "石英"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["04004B46385E2AF2"]
+			icon: "minecraft:sand"
+			id: "597C6E45B2C2B855"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "海滩上一大堆"
+			tasks: [{
+				id: "206625DAF8971359"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:sand"
+					}
+				}
+				title: "沙子"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["597C6E45B2C2B855"]
+			icon: "cmi:pure_sand_bucket"
+			id: "12610CFD86470A7D"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			subtitle: "沙子在分液池上走一圈"
+			tasks: [
+				{
+					id: "3FF4ADB3B848C7B8"
+					item: "cmi:pure_sand_bucket"
+					type: "item"
+				}
+				{
+					id: "4A2FED50979FFC39"
+					type: "checkmark"
+				}
+			]
+			x: -8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["343FF83E544BCB9D"]
+			id: "4D6A6FE3DAF7BBB8"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "其实就是很努力的沙子"
+			tasks: [{
+				id: "142A07EDE8031266"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/quartz"
+					}
+				}
+				title: "石英粉"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4D6A6FE3DAF7BBB8"
+				"12610CFD86470A7D"
+			]
+			id: "20227AC2A1D37ED9"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "闪闪发光"
+			tasks: [{
+				id: "5FF7D62CA37AC933"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/pure_quartz"
+					}
+				}
+				title: "纯净石英粉"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["20227AC2A1D37ED9"]
+			id: "1B38A75357F7EF12"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "396BE158FA663225"
+				item: {
+					Count: 1
+					id: "create:sand_paper"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "吃起来像玫瑰饼"
+			tasks: [{
+				id: "08AD1080513ED997"
+				item: "create:rose_quartz"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1B38A75357F7EF12"]
+			id: "3E77FFA67682D3E5"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "这个吃起来像玫瑰糖"
+			tasks: [{
+				id: "721D9CF0AEA271BB"
+				item: "create:polished_rose_quartz"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["04004B46385E2AF2"]
+			id: "73251C27B7403CF9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4152B6EE857D360F"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:plates/brass"
+					}
+				}
+				title: "黄铜板"
+				type: "item"
+			}]
+			title: "黄铜板"
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["04004B46385E2AF2"]
+			id: "2E5B74230C1BCE67"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "或许木头是最方便的"
+			tasks: [{
+				id: "3C39EE6CE4A64602"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "create:incomplete_cogwheels"
+					}
+				}
+				title: "小齿轮(半成品)"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3E77FFA67682D3E5"]
+			id: "095B15FB9AA8B9AB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "这个...算了这个麻嘴"
+			tasks: [{
+				id: "7B8D2F201A92B13C"
+				item: "create:electron_tube"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"095B15FB9AA8B9AB"
+				"2E5B74230C1BCE67"
+				"73251C27B7403CF9"
+			]
+			id: "1570B04A1D692BCC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tags: ["achievement_toast_glow"]
+			tasks: [{
+				id: "4DA8AB747C928DE4"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["1570B04A1D692BCC"]
+			id: "0A91999A1650D011"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "拥有64并行"
+			tasks: [{
+				id: "11DDDFB4E42EC854"
+				item: "cmi:mechanical_belt_grinder"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			description: [
+				"需使用&7强化高炉砖&r, &c燃烧室&r与&7坩埚底座&r搭建完整的&6炼钢坩埚&r多方块结构, 并在对应位置安装&6高炉预热器&r以提升热效率."
+				""
+				"&6&l预热器安装&r"
+				"在&6炼钢坩埚&r侧面正确接入&6高炉预热器&r, 并为其持续供应&b能量&r."
+				"接入后可显著拉高炉体&c工作温度&r, 保障炼钢冶炼流程稳定推进."
+				"{image:cmi:textures/images/ie/crucible.png width:115 height:137 align:center}"
+			]
+			icon: "immersiveindustry:crucible"
+			icon_scale: 2.0d
+			id: "1CFE963288EAA71A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "630DD3536DFF8D25"
+					item: "cmi:crucible_tuyere"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "476366A502EAAFF2"
+					item: "immersiveengineering:blastbrick_reinforced"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [
+				{
+					count: 13L
+					id: "2F19D15BFD9316C0"
+					item: "cmi:crucible_base"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "294ADE90DEB83228"
+					item: "immersiveindustry:burning_chamber"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4274680C9B3AE94B"
+					item: "immersiveengineering:blastbrick_reinforced"
+					type: "item"
+				}
+				{
+					id: "3D52F8CD9531BC55"
+					item: "immersiveengineering:blastfurnace_preheater"
+					type: "item"
+				}
+			]
+			title: "炼钢坩埚"
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"&d石灰岩&r的获取途径较为多样, 其中最为高效简便的方式是利用多台&6造石机&r搭配相应的&b升级插件&r进行自动化生产"
+				""
+				"此外, 如果你此前搭建的矿点中积攒了大量&d石灰岩&r副产物, 将其直接回收利用也是一种可行的补充方案."
+			]
+			icon: "create:limestone"
+			id: "0CCAD3D0E6741560"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "烧一下变生石灰, 遇水直接原地开煮🥚"
+			tasks: [{
+				id: "204B1E7083C1DC84"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "create:limestone"
+							}
+							{
+								Count: 1b
+								id: "minecraft:pointed_dripstone"
+							}
+						]
+					}
+				}
+				title: "石灰石"
+				type: "item"
+			}]
+			title: "石灰岩"
+			x: 4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0CCAD3D0E6741560"]
+			id: "3279F199633ED633"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "66AA5B5E01D903D7"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/lime"
+					}
+				}
+				title: "石灰粉"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"6DB900D5F5AF7298"
+				"1F14BEEC13D44DDB"
+			]
+			icon: "tconstruct:molten_steel_bucket"
+			id: "3B2F46F5F77D366F"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			subtitle: "熔融钢是不得不吃的一环"
+			tasks: [
+				{
+					id: "07C4FE5E8CB1AF68"
+					item: "tconstruct:molten_steel_bucket"
+					type: "item"
+				}
+				{
+					id: "7DD41207773FEC36"
+					type: "checkmark"
+				}
+			]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3279F199633ED633"
+				"037CEC7A15BC0B2F"
+				"1CFE963288EAA71A"
+			]
+			id: "6DB900D5F5AF7298"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "生铁?"
+			tasks: [{
+				id: "72EF44A976706491"
+				item: "cmi:refined_iron_bloom"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7D39ACD3D41B4AB6"]
+			description: ["使用工业电解机电解水获取"]
+			icon: "immersiveindustry:industrial_electrolyzer"
+			id: "1F14BEEC13D44DDB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "26B67F1C69FF4E11"
+				type: "checkmark"
+			}]
+			title: "获取氧气"
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0FA1A601134C5105"]
+			description: [
+				"将&4熔融铁&r与&8焦煤粉&r一同投入&6压缩机&r中, 在&c加热&r与&b高压&r协同作用下完成加压处理, 即可制得&7熔融铸铁&r"
+				""
+				"随后对&7熔融铸铁&r实施&b冷却&r处理, 即可固化并产出可用于后续工业加工的&7铸铁&r材料"
+			]
+			id: "037CEC7A15BC0B2F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "铁Plus"
+			tasks: [{
+				id: "4DCEE1A96D9C8974"
+				item: "cmi:cast_iron_ingot"
+				title: "铸铁"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7FDB7DDAD23BB4C1"]
+			id: "0FA1A601134C5105"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1C5ADED58164F7A9"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/coal_coke"
+					}
+				}
+				title: "焦煤粉"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["16854FB39C805578"]
+			description: [
+				"&6整合组件&r可按对应倍率提升&6热力膨胀&r设备的运行速率."
+				""
+				"所有&6整合组件&r均采用成本极低的&b序列组装&r配方制作, 且整体结构完全一致, 可直接复用&9同一条&r自动化产线进行批量生产."
+			]
+			icon: "thermal:upgrade_augment_1"
+			id: "49A04F3F89F58A31"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4F0E5B2C319DFE0A"
+				item: "cmi:stainless_steel_upgrade_augment"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "这个组件会帮到你的"
+			tasks: [{
+				id: "496F9DDB51C16CE4"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "thermal:upgrade_augments"
+					}
+				}
+				title: "整合组件"
+				type: "item"
+			}]
+			x: 0.75d
+			y: 0.75d
+		}
+		{
+			dependencies: ["16854FB39C805578"]
+			id: "68D40E9E67F5C986"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4150A0993CEA5ABD"
+				item: "thermal:machine_crystallizer"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"68D40E9E67F5C986"
+				"0DB34593CE512D65"
+			]
+			id: "6A57D13406E9D6AA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "23ACB513D4F55A08"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:prisms/pure_quartz"
+					}
+				}
+				title: "纯净石英"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7986071E20EEF73C"]
+			id: "6E87F1A6C2A966BD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "398C6C44E8EA3201"
+				item: "immersiveengineering:component_electronic"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6A57D13406E9D6AA"]
+			id: "7986071E20EEF73C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3F011FD08ED46CA5"
+				item: "thermal:laser_diode"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"4FB2832A045C402D"
+				"7986071E20EEF73C"
+			]
+			id: "042CA25C2CE9F78C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3871D745F47A972B"
+				item: "cmi:light_engineering_mechanism_augment"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["16854FB39C805578"]
+			id: "4FB2832A045C402D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "把一堆零件变成更复杂的零件"
+			tasks: [{
+				id: "1D21928CE136B538"
+				item: "thermal_extra:component_assembly"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"3B5279119699AECC"
+				"161C0524EEDE5FC5"
+				"0A91999A1650D011"
+			]
+			id: "16854FB39C805578"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "7FA741B2521233AB"
+				item: "cmi:thermal_mechanism"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4FB2832A045C402D"]
+			description: [
+				"根据工业技术规范&r与&6标准制造协议&r, 几乎所有&6热力机器&r均无法仅靠常规&7金属框架&r独立驱动. 每一台设备的&e能量传输&r, &b介质转换&r与&d核心场稳态维持&r, 都高度依赖特定频段的&b元素单元&r作为底层功能模块参与装配与耦合."
+				""
+				"从&c热力学&r与&e能量学&r角度分析, &b元素单元&r并非单纯的消耗品, 而是将高活性&d元素介质&r封装于精密容器内的核心驱动组件. 缺乏这些单元的介入, 常规机械结构将无法承受高负载下的&c热力学损耗&r与&e能量过载&r, 整个工业产线也就难以向更高能级迈进."
+				""
+				"在接下来的&a任务节点&r中, 开荒引导系统 &bL-01&r 将为你逐步解析并推演各类&b元素单元&r的&6物质构成&r, &e能量配比&r与&a合成路径&r. 通过按序搭建前置加工设备并收集对应基础试剂, 你将掌握这些核心模块的&6批量制备工艺&r, 从而正式解锁&6热力学重工产线&r的完整制造权限."
+			]
+			icon: "thermal:machine_frame"
+			id: "2BC22B426D54ED84"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2793419EC941990A"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "或许该升级机器了"
+			tasks: [{
+				count: 4L
+				id: "6A1E1AD8DB7460F3"
+				item: "cmi:thermal_unit"
+				type: "item"
+			}]
+			title: "更多机器?"
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["75571DF52FFB121E"]
+			id: "161C0524EEDE5FC5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "11968EF567514C7A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:plates/invar"
+					}
+				}
+				title: "殷钢板"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["75571DF52FFB121E"]
+			id: "4A054CCC2FFE7258"
+			quest_enhance_disable_scroll_paging: false
+			require_sequential_tasks: false
+			tasks: [{
+				id: "0AC4FD56241818FE"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:gears/constantan"
+					}
+				}
+				title: "康铜齿轮"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			id: "1CE6C98F16861ADB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6050878AEAB2DED8"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:plates/vanadium"
+					}
+				}
+				title: "钒板"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["75571DF52FFB121E"]
+			id: "3CDC0B1303B8785C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4F829018AC64858A"
+				item: "thermal:redstone_servo"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["75571DF52FFB121E"]
+			id: "490BA0C159C3FF63"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5E0BDCFB5C3A7A7B"
+				item: "thermal:rf_coil"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"3CDC0B1303B8785C"
+				"490BA0C159C3FF63"
+				"4A054CCC2FFE7258"
+				"1CE6C98F16861ADB"
+			]
+			id: "3B5279119699AECC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "63DE8C9F29075321"
+				item: "cmi:thermal_mechanism_augment"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2F00DD29F68238BA"]
+			description: [
+				"本阶段最常用的几种合金"
+				"&4强烈建议大量备货"
+			]
+			icon: "thermal:constantan_ingot"
+			id: "75571DF52FFB121E"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
+			subtitle: "目前用不到后两位"
+			tasks: [
+				{
+					id: "2FE3B3525F0E79EE"
+					item: "thermal:invar_ingot"
+					type: "item"
+				}
+				{
+					id: "4AA829EE910009BC"
+					item: "thermal:electrum_ingot"
+					type: "item"
+				}
+				{
+					id: "4E35C14BA51BEA2B"
+					item: "thermal:constantan_ingot"
+					type: "item"
+				}
+				{
+					id: "72F27A7B2A9E6775"
+					item: "thermal:signalum_ingot"
+					type: "item"
+				}
+			]
+			title: "热力六君子"
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			icon: "cmi:crystal_catalyt_bucket"
+			id: "0DB34593CE512D65"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "6DC347003757460F"
+					item: "cmi:crystal_catalyt_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5286733BB963C4E9"
+					type: "checkmark"
+				}
+			]
+			x: 5.0d
+			y: 1.0d
+		}
 		{
 			dependencies: [
 				"06012DC3A4BBF58B"
@@ -39,8 +1478,27 @@
 				item: "cmi:coil_mechanism"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 2.0d
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["75571DF52FFB121E"]
+			id: "27A9E301280210E8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01561824A41E7C8E"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:plates/electrum"
+					}
+				}
+				title: "琥珀金板"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.0d
 		}
 		{
 			dependencies: [
@@ -60,8 +1518,8 @@
 				item: "cmi:motor_rotor"
 				type: "item"
 			}]
-			x: -5.5d
-			y: 3.0d
+			x: -4.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["04004B46385E2AF2"]
@@ -86,85 +1544,226 @@
 				type: "item"
 			}]
 			title: "韧性强大的铁制品"
-			x: -7.5d
-			y: 3.0d
+			x: -2.5d
+			y: -2.5d
 		}
 		{
-			dependencies: ["52AE29C9BB2B6F00"]
-			description: [
-				"将&e金&r和&b银&r混合后, &e琥珀金&r就出现了"
-				"作为一种&6导电性能还不错&r的合金材料, 琥珀金被大量用于&9电力传输&r与&9用电器制造&r"
-				"&4多准备一点&r琥珀金, 你很快就知道为什么了"
-			]
-			id: "5F0BB5EE6AFEE840"
+			dependencies: ["04004B46385E2AF2"]
+			icon: "tconstruct:molten_lead_bucket"
+			id: "7C2DCC26298ACC51"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "低电阻合金"
-			tasks: [{
-				count: 8L
-				id: "6D13E1209F08F9B9"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/electrum"
-					}
+			quest_enhance_minimum_tasks: 1
+			subtitle: "老罗马风味"
+			tasks: [
+				{
+					id: "069C486393CA376A"
+					item: "tconstruct:molten_lead_bucket"
+					type: "item"
 				}
-				title: "琥珀金锭"
+				{
+					id: "113E6E860AB6577F"
+					type: "checkmark"
+				}
+			]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7C2DCC26298ACC51"]
+			icon: "immersiveengineering:redstone_acid_bucket"
+			id: "6CDA351D1F52C170"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			subtitle: "铁傀儡也许会喜欢这种饮料"
+			tasks: [
+				{
+					id: "62A8B729BB5A7F8B"
+					item: "immersiveengineering:redstone_acid_bucket"
+					type: "item"
+				}
+				{
+					id: "3D0F62AA2F6D61BA"
+					type: "checkmark"
+				}
+			]
+			title: "红石酸水冷剂"
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["24FBD0678ECC293A"]
+			id: "68A82E2E7552EF90"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "不会爆炸"
+			tasks: [{
+				id: "30751E73CC4AA184"
+				item: "immersiveengineering:electron_tube"
 				type: "item"
 			}]
-			title: "琥珀金"
-			x: -7.5d
-			y: 1.0d
+			x: -0.5d
+			y: -2.5d
 		}
 		{
 			dependencies: [
-				"1EF0004B28066AF0"
-				"7C2DCC26298ACC51"
+				"68A82E2E7552EF90"
+				"4FB2832A045C402D"
+				"504E60B5564BCDF9"
 			]
-			id: "6CDA351D1F52C170"
+			id: "14470BD1A85DE01D"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "铁傀儡也许会喜欢这种饮料"
 			tasks: [{
-				id: "62A8B729BB5A7F8B"
-				item: "immersiveengineering:redstone_acid_bucket"
+				id: "58DFE49B997026E5"
+				item: "cmi:engineering_mechanism_part"
 				type: "item"
 			}]
-			title: "红石酸水冷剂"
-			x: -5.5d
-			y: 4.0d
+			x: -1.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["04004B46385E2AF2"]
-			id: "7C2DCC26298ACC51"
+			dependencies: ["662A1304331857B0"]
+			description: [
+				"\"克罗姆，你害怕黑暗吗?\""
+				"\"当然害怕啊, 黑漆漆的一片, 什么都看不清.\""
+				"\"是啊...看不清前进的道路, 只能在迷茫中探寻真相.\""
+				"\"但在我们的时代, 不存在黑暗\""
+				"\"爱迪生用白炽灯泡驱散了黑夜, 征服了昼夜二十四小时.\""
+				"\"人类凭借科学, 战胜了黑夜\""
+			]
+			icon: "createaddition:alternator"
+			id: "10FE6C8E2FB59714"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "老罗马风味"
+			rewards: [{
+				id: "21C223335813DCD2"
+				item: "immersiveengineering:electric_lantern"
+				type: "item"
+			}]
+			subtitle: "战胜黑暗!"
+			tasks: [
+				{
+					id: "6288A4D1515BA425"
+					item: "createaddition:alternator"
+					type: "item"
+				}
+				{
+					id: "52FAD467EC2F5149"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [{
+								Count: 1b
+								id: "itemfilters:tag"
+								tag: {
+									value: "thermal:dynamos"
+								}
+							}]
+						}
+					}
+					optional_task: true
+					title: "热力发电机"
+					type: "item"
+				}
+			]
+			title: "是时候发电了"
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"有机器没有电怎么行？"
+				"更高级的发电机需要线圈构件——也就是需要电，所以先用着吧"
+			]
+			id: "504E60B5564BCDF9"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			subtitle: "想用哪个都行"
+			tasks: [
+				{
+					id: "2BDD438CEDFB1FB4"
+					item: "immersiveengineering:dynamo"
+					type: "item"
+				}
+				{
+					id: "69CFF06D3D3BA182"
+					item: "ad_astra:coal_generator"
+					type: "item"
+				}
+			]
+			title: "基础发电机"
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["662A1304331857B0"]
+			id: "11740320D0A190E9"
+			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "069C486393CA376A"
-				item: "tconstruct:molten_lead_bucket"
+				id: "3686C2DFBA5AE6FA"
+				item: "createaddition:tesla_coil"
 				type: "item"
 			}]
 			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["11740320D0A190E9"]
+			description: ["幻晶用光了？没事——既然是水晶，那就有催生的办法。"]
+			icon: "cmi:dreamcore_seed"
+			id: "3B7FACDF7156AFE8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "053236A473FFACB1"
+					item: "cmi:dreamcore_seed"
+					type: "item"
+				}
+				{
+					id: "756D7BE4CA8BF0E6"
+					item: "cmi:crystal_catalyt_bucket"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3994F9957791D4AC"]
+			id: "0CD54F7B95129990"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3DB5BB4FDAAC9E02"
+				item: "cmi:heavy_engineering_mechanism_augment"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0CD54F7B95129990"]
+			id: "1A5E08FD7A606C72"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "28B4662247BF30AF"
+				item: "cmi:heavy_engineering_mechanism"
+				type: "item"
+			}]
+			x: 10.0d
 			y: 4.0d
 		}
 		{
-			dependencies: ["04004B46385E2AF2"]
-			hide_dependent_lines: true
-			id: "1EF0004B28066AF0"
+			dependencies: ["7AADB534F537AA83"]
+			id: "3994F9957791D4AC"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "14D503AC6E5D88B8"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/redstone"
-					}
-				}
-				title: "红石粉"
+				id: "1EC3387865CDED85"
+				item: "immersiveengineering:component_steel"
 				type: "item"
 			}]
-			x: -15.5d
-			y: 5.0d
+			x: 9.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["7B311FB3BDA3F3DD"]
@@ -191,163 +1790,8 @@
 				type: "checkmark"
 			}]
 			title: "真空管如何自动化"
-			x: -17.25d
-			y: -4.5d
-		}
-		{
-			dependencies: ["66F1898DB743301D"]
-			id: "68A82E2E7552EF90"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "不会爆炸"
-			tasks: [{
-				id: "30751E73CC4AA184"
-				item: "immersiveengineering:electron_tube"
-				type: "item"
-			}]
-			x: -9.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["5F0BB5EE6AFEE840"]
-			id: "27A9E301280210E8"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "01561824A41E7C8E"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/electrum"
-					}
-				}
-				title: "琥珀金板"
-				type: "item"
-			}]
-			x: -5.5d
-			y: 1.0d
-		}
-		{
-			dependencies: ["211642A0702308A1"]
-			id: "66F1898DB743301D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "49ABD38B1A997B63"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/nickel"
-					}
-				}
-				title: "镍锭"
-				type: "item"
-			}]
-			x: -11.5d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"68A82E2E7552EF90"
-				"6CCEECDF932F5041"
-			]
-			id: "14470BD1A85DE01D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "58DFE49B997026E5"
-				item: "cmi:engineering_mechanism_part"
-				type: "item"
-			}]
-			x: -7.5d
-			y: 2.0d
-		}
-		{
-			dependencies: [
-				"66F1898DB743301D"
-				"52AE29C9BB2B6F00"
-			]
-			description: [
-				"将&6铜&r与&e镍&r按照&b1:1&r的比例放入&6冶炼炉&r中进行合金, 即可得到新的合金材料"
-				"这种合金在工业生产中用途广泛, 是许多&6机械部件&r与&d高级材料&r的重要原料"
-			]
-			id: "6CCEECDF932F5041"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "又是一种合金"
-			tasks: [{
-				id: "3FD660B699767BA7"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/constantan"
-					}
-				}
-				title: "康铜锭"
-				type: "item"
-			}]
-			x: -9.5d
-			y: 1.0d
-		}
-		{
-			dependencies: ["541572E2CD225DD7"]
-			description: [
-				"\"克罗姆，你害怕黑暗吗?\""
-				"\"当然害怕啊, 黑漆漆的一片, 什么都看不清.\""
-				"\"是啊...看不清前进的道路, 只能在迷茫中探寻真相.\""
-				"\"但在我们的时代, 不存在黑暗\""
-				"\"爱迪生用白炽灯泡驱散了黑夜, 征服了昼夜二十四小时.\""
-				"\"人类凭借科学, 战胜了黑夜\""
-			]
-			icon: "createaddition:alternator"
-			id: "10FE6C8E2FB59714"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "21C223335813DCD2"
-				item: "immersiveengineering:electric_lantern"
-				type: "item"
-			}]
-			subtitle: "战胜黑暗!"
-			tasks: [
-				{
-					id: "52FAD467EC2F5149"
-					item: {
-						Count: 1
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "itemfilters:tag"
-									tag: {
-										value: "thermal:dynamos"
-									}
-								}
-								{
-									Count: 1b
-									id: "ad_astra:coal_generator"
-								}
-								{
-									Count: 1b
-									id: "createaddition:alternator"
-								}
-								{
-									Count: 1b
-									id: "immersiveengineering:dynamo"
-								}
-							]
-						}
-					}
-					title: "初级发电机"
-					type: "item"
-				}
-				{
-					id: "6DA93ECCC01F997C"
-					title: "推荐使用交流发电机"
-					type: "checkmark"
-				}
-			]
-			title: "是时候发电了"
-			x: -22.5d
-			y: -4.5d
+			x: -9.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["10FE6C8E2FB59714"]
@@ -373,914 +1817,125 @@
 				type: "item"
 			}]
 			title: "得把电存起来"
-			x: -20.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["211642A0702308A1"]
-			id: "541572E2CD225DD7"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2D97AE6C82E2AAF2"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/vanadium"
-					}
-				}
-				title: "钒锭"
-				type: "item"
-			}]
-			x: -24.5d
-			y: -4.5d
-		}
-		{
-			dependencies: [
-				"1EF0004B28066AF0"
-				"20227AC2A1D37ED9"
-			]
-			id: "1B38A75357F7EF12"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "396BE158FA663225"
-				item: {
-					Count: 1
-					id: "create:sand_paper"
-					tag: {
-						Damage: 0
-					}
-				}
-				type: "item"
-			}]
-			subtitle: "吃起来像玫瑰饼"
-			tasks: [{
-				id: "08AD1080513ED997"
-				item: "create:rose_quartz"
-				type: "item"
-			}]
-			x: -9.5d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"4D6A6FE3DAF7BBB8"
-				"12610CFD86470A7D"
-			]
-			id: "20227AC2A1D37ED9"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "闪闪发光"
-			tasks: [{
-				id: "5FF7D62CA37AC933"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/pure_quartz"
-					}
-				}
-				title: "纯净石英粉"
-				type: "item"
-			}]
-			x: -11.5d
-			y: 8.0d
-		}
-		{
-			dependencies: ["343FF83E544BCB9D"]
-			id: "4D6A6FE3DAF7BBB8"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "其实就是很努力的沙子"
-			tasks: [{
-				id: "142A07EDE8031266"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/quartz"
-					}
-				}
-				title: "石英粉"
-				type: "item"
-			}]
-			x: -13.5d
-			y: 9.0d
-		}
-		{
-			dependencies: ["597C6E45B2C2B855"]
-			id: "12610CFD86470A7D"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "沙子在分液池上走一圈"
-			tasks: [{
-				id: "3FF4ADB3B848C7B8"
-				item: "cmi:pure_sand_bucket"
-				type: "item"
-			}]
-			x: -13.5d
-			y: 7.0d
-		}
-		{
-			dependencies: ["04004B46385E2AF2"]
-			id: "343FF83E544BCB9D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "076D552EC1F0CCAE"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:gems/quartz"
-					}
-				}
-				title: "石英"
-				type: "item"
-			}]
-			x: -15.5d
-			y: 9.0d
-		}
-		{
-			dependencies: ["04004B46385E2AF2"]
-			id: "597C6E45B2C2B855"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "海滩上一大堆"
-			tasks: [{
-				id: "206625DAF8971359"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:sand"
-					}
-				}
-				title: "沙子"
-				type: "item"
-			}]
-			x: -15.5d
-			y: 7.0d
-		}
-		{
-			dependencies: [
-				"6C69AEDAEE29A0B1"
-				"0FD908C89941299B"
-			]
-			id: "44F9F9937CF8A987"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tags: ["achievement_toast_glow"]
-			tasks: [{
-				id: "132695F3E0780C15"
-				item: "cmi:photosensitive_mechanism"
-				type: "item"
-			}]
-			x: -3.0d
-			y: 11.0d
-		}
-		{
-			dependencies: ["1B38A75357F7EF12"]
-			id: "3E77FFA67682D3E5"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "这个吃起来像玫瑰糖"
-			tasks: [{
-				id: "721D9CF0AEA271BB"
-				item: "create:polished_rose_quartz"
-				type: "item"
-			}]
 			x: -7.5d
-			y: 8.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["3E77FFA67682D3E5"]
-			id: "095B15FB9AA8B9AB"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "这个...算了这个麻嘴"
-			tasks: [{
-				id: "7B8D2F201A92B13C"
-				item: "create:electron_tube"
-				type: "item"
-			}]
-			x: -5.5d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"095B15FB9AA8B9AB"
-				"2E5B74230C1BCE67"
-				"73251C27B7403CF9"
-			]
-			id: "1570B04A1D692BCC"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tags: ["achievement_toast_glow"]
-			tasks: [{
-				id: "4DA8AB747C928DE4"
-				item: "create:precision_mechanism"
-				type: "item"
-			}]
-			x: -3.0d
-			y: 8.0d
-		}
-		{
-			dependencies: ["04004B46385E2AF2"]
-			id: "2E5B74230C1BCE67"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "或许木头是最方便的"
-			tasks: [{
-				id: "3C39EE6CE4A64602"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "create:incomplete_cogwheels"
-					}
-				}
-				title: "小齿轮(半成品)"
-				type: "item"
-			}]
-			x: -5.5d
-			y: 9.0d
-		}
-		{
-			dependencies: ["04004B46385E2AF2"]
-			id: "73251C27B7403CF9"
+			dependencies: ["7AADB534F537AA83"]
+			id: "2807667BDB5EEC9E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "4152B6EE857D360F"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/brass"
-					}
-				}
-				title: "黄铜板"
+				id: "65FE5C62303F35B9"
+				item: "cmi:steel_casing"
 				type: "item"
 			}]
-			title: "黄铜"
-			x: -5.5d
-			y: 7.0d
+			x: 10.0d
+			y: 0.5d
 		}
 		{
-			dependencies: ["5F0BB5EE6AFEE840"]
+			dependencies: ["79461202D5061059"]
+			id: "7A7AB591E68CD457"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "18274EC8EAA0CDF5"
+				item: "immersiveengineering:light_engineering"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1A5E08FD7A606C72"]
+			id: "7D1C5D60A1BE1178"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2D4FFD4FBBD03497"
+				item: "immersiveengineering:heavy_engineering"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4FB2832A045C402D"]
+			id: "4E8E07E604841842"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [{
+				id: "4E42E54BE0DD12FC"
+				item: "cmi:gold_mechanism"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4E8E07E604841842"]
 			description: [
-				"结构搭建好后使用右键中心的伊甸水晶就可以开启传送门, 传送门开启时会有5道落雷, 还请小心！"
-				""
-				"{image:cmi:textures/images/eden/portal.png width:138 height:114 align:center fit:true}"
+				"重要的造矿手段！"
+				"虽然大部分配方都不回本，但是可以用低级材料产高级材料，比如钻石和远古残骸"
 			]
-			icon: "cmi:eden_crystal"
-			id: "30665E701364CEE8"
+			id: "5C0C404F99BB9AC5"
 			quest_enhance_disable_scroll_paging: false
-			shape: "hexagon"
-			size: 2.0d
-			subtitle: "Keep me from the cages under the control"
-			tasks: [
-				{
-					id: "62970D4C5F334E84"
-					item: "cmi:eden_crystal"
-					type: "item"
-				}
-				{
-					id: "6D927822B3B061F8"
-					item: "cmi:astral_core"
-					type: "item"
-				}
-				{
-					count: 12L
-					id: "682B20FB7EB98377"
-					item: "create:brass_block"
-					type: "item"
-				}
-				{
-					count: 12L
-					id: "02E78C4D599922E6"
-					item: "cmi:brass_stairs"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "265C5E18F5A85D6A"
-					item: "minecraft:amethyst_block"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "26EC5635E250B87E"
-					item: "minecraft:amethyst_cluster"
-					type: "item"
-				}
-			]
-			title: "前往伊甸星环"
-			x: -3.0d
-			y: -1.0d
-		}
-		{
-			dependencies: ["10FE6C8E2FB59714"]
-			description: ["{image:cmi:textures/images/cmi/improved_rubber_extractor.png width:140 height:202 align:center}"]
-			icon: "cmi:improved_rubber_extractor"
-			id: "3AF743212C028BEE"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					count: 5
-					id: "1AE0A4A43E387FF4"
-					item: "thermal:rubberwood_leaves"
-					type: "item"
-				}
-				{
-					count: 3
-					id: "44B0CBBA97A415E6"
-					item: "thermal:rubberwood_log"
-					type: "item"
-				}
-				{
-					id: "51CAC9AA47E845CA"
-					item: "cmi:industrial_iron_energy_input_bus"
-					type: "item"
-				}
-				{
-					id: "02F81AED9BB42517"
-					item: "cmi:industrial_iron_fluid_output_bus"
-					type: "item"
-				}
-			]
-			shape: "hexagon"
-			size: 2.0d
-			subtitle: "请不要在意0726的意思"
-			tasks: [
-				{
-					id: "2A6F2C8B8F07F554"
-					item: "cmi:improved_rubber_extractor"
-					type: "item"
-				}
-				{
-					count: 3L
-					id: "0C2154218B50ABA6"
-					item: "cmi:industrial_iron_slab"
-					type: "item"
-				}
-				{
-					count: 6L
-					id: "20351D1728E461AE"
-					item: "cmi:industrial_iron_stairs"
-					type: "item"
-				}
-				{
-					count: 11L
-					id: "03A2201DB1679FA2"
-					item: "create:industrial_iron_block"
-					type: "item"
-				}
-				{
-					id: "4AEEDD5562EDC751"
-					item: "minecraft:dirt"
-					type: "item"
-				}
-			]
-			title: "橡胶提取器Plus"
-			x: -22.5d
-			y: -7.5d
-		}
-		{
-			dependencies: ["30665E701364CEE8"]
-			description: [
-				"炼钢的必要材料, 用来做炉子的"
-				"{image:cmi:textures/images/eden/kaolinite.png width:199 height:199 align:center fit:true}"
-			]
-			id: "71CAA61984378CFA"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "你需要这个"
+			shape: "diamond"
 			tasks: [{
-				id: "0BF7B14CA3094226"
-				item: "cmi:kaolinite_ball"
+				id: "520203BBA286593E"
+				item: "cmi:accelerator"
 				type: "item"
 			}]
-			x: -7.5d
-			y: -2.5d
+			x: 5.0d
+			y: -3.0d
 		}
 		{
-			dependencies: ["1EF0004B28066AF0"]
-			id: "233D2035881FF6DF"
+			dependencies: ["210BD2736EB57A8A"]
+			id: "3AF0B27815FBEB0E"
 			quest_enhance_disable_scroll_paging: false
+			subtitle: "当然你也可以用ae充能器"
 			tasks: [{
-				id: "48034BF9491E8257"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/signalum"
-					}
-				}
-				title: "信素锭"
-				type: "item"
-			}]
-			x: -13.5d
-			y: 5.0d
-		}
-		{
-			dependencies: ["5095EB55709B5982"]
-			id: "59831FBE15050279"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "450920E3042AF13B"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:dusts/coal_coke"
-						}
-					}
-					title: "焦煤粉"
-					type: "item"
-				}
-				{
-					id: "6584AA0229D326A2"
-					item: "cmi:silicon_mixture"
-					type: "item"
-				}
-				{
-					id: "5AD0128863855339"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:silicon"
-						}
-					}
-					title: "硅"
-					type: "item"
-				}
-			]
-			title: "硅处理"
-			x: -13.5d
-			y: 6.0d
-		}
-		{
-			dependencies: ["59831FBE15050279"]
-			id: "050A77C0A80CFE30"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "65534F07EFC45AEF"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/silicon"
-					}
-				}
-				title: "硅板"
-				type: "item"
-			}]
-			x: -11.5d
-			y: 6.0d
-		}
-		{
-			dependencies: [
-				"050A77C0A80CFE30"
-				"61CC18889D2F109B"
-			]
-			id: "6229FE133326F148"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0E42BAEE6224DCD1"
-				item: "cmi:inscribed_silicon"
-				type: "item"
-			}]
-			x: -9.5d
-			y: 5.0d
-		}
-		{
-			dependencies: ["507D9B36A230C6E4"]
-			id: "6095C38E6A48D0AE"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "123249560536D83A"
-				item: "cmi:smart_mechanism_augment"
-				type: "item"
-			}]
-			x: -5.5d
-			y: 5.0d
-		}
-		{
-			dependencies: ["6095C38E6A48D0AE"]
-			icon: "cmi:smart_mechanism"
-			id: "54B7DF3F4B9BD3A4"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tags: ["achievement_toast_glow"]
-			tasks: [
-				{
-					id: "6758C3D00AEEFE35"
-					item: "cmi:smart_mechanism"
-					type: "item"
-				}
-				{
-					id: "687C54C73C9BAE56"
-					item: {
-						Count: 1
-						id: "itemfilters:or"
-						tag: {
-							items: [
-								{
-									Count: 1b
-									id: "itemfilters:or"
-									tag: {
-										items: [
-											{
-												Count: 1b
-												id: "ae2:pattern_provider"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:ex_pattern_provider"
-											}
-											{
-												Count: 1b
-												id: "ae2:cable_pattern_provider"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:ex_pattern_provider_part"
-											}
-											{
-												Count: 1b
-												id: "advanced_ae:small_adv_pattern_provider"
-											}
-											{
-												Count: 1b
-												id: "advanced_ae:adv_pattern_provider"
-											}
-											{
-												Count: 1b
-												id: "advanced_ae:adv_pattern_provider_part"
-											}
-											{
-												Count: 1b
-												id: "advanced_ae:small_adv_pattern_provider_part"
-											}
-										]
-									}
-								}
-								{
-									Count: 1b
-									id: "itemfilters:or"
-									tag: {
-										items: [
-											{
-												Count: 1b
-												id: "ae2:formation_plane"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:active_formation_plane"
-											}
-										]
-									}
-								}
-								{
-									Count: 1b
-									id: "itemfilters:or"
-									tag: {
-										items: [
-											{
-												Count: 1b
-												id: "ae2:me_p2p_tunnel"
-											}
-											{
-												Count: 1b
-												id: "ae2:redstone_p2p_tunnel"
-											}
-											{
-												Count: 1b
-												id: "ae2:item_p2p_tunnel"
-											}
-											{
-												Count: 1b
-												id: "ae2:fluid_p2p_tunnel"
-											}
-											{
-												Count: 1b
-												id: "ae2:fe_p2p_tunnel"
-											}
-											{
-												Count: 1b
-												id: "ae2:light_p2p_tunnel"
-											}
-											{
-												Count: 1b
-												id: "appmek:chemical_p2p_tunnel"
-											}
-										]
-									}
-								}
-								{
-									Count: 1b
-									id: "itemfilters:or"
-									tag: {
-										items: [
-											{
-												Count: 1b
-												id: "ae2:1k_crafting_storage"
-											}
-											{
-												Count: 1b
-												id: "ae2:4k_crafting_storage"
-											}
-											{
-												Count: 1b
-												id: "ae2:16k_crafting_storage"
-											}
-											{
-												Count: 1b
-												id: "ae2:64k_crafting_storage"
-											}
-											{
-												Count: 1b
-												id: "ae2:256k_crafting_storage"
-											}
-											{
-												Count: 1b
-												id: "advanced_ae:quantum_storage_128"
-											}
-											{
-												Count: 1b
-												id: "advanced_ae:quantum_storage_256"
-											}
-										]
-									}
-								}
-								{
-									Count: 1b
-									id: "itemfilters:or"
-									tag: {
-										items: [
-											{
-												Count: 1b
-												id: "advanced_ae:stock_export_bus_part"
-											}
-											{
-												Count: 1b
-												id: "ae2:export_bus"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:ex_export_bus_part"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:tag_export_bus"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:mod_export_bus"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:precise_export_bus"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:threshold_export_bus"
-											}
-										]
-									}
-								}
-								{
-									Count: 1b
-									id: "itemfilters:or"
-									tag: {
-										items: [
-											{
-												Count: 1b
-												id: "ae2:storage_bus"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:tag_storage_bus"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:mod_storage_bus"
-											}
-											{
-												Count: 1b
-												id: "expatternprovider:precise_storage_bus"
-											}
-										]
-									}
-								}
-								{
-									Count: 1b
-									id: "itemfilters:or"
-									tag: {
-										items: [
-											{
-												Count: 1b
-												id: "ae2:energy_acceptor"
-											}
-											{
-												Count: 1b
-												id: "ae2:cable_energy_acceptor"
-											}
-										]
-									}
-								}
-								{
-									Count: 1b
-									id: "itemfilters:or"
-									tag: {
-										items: [
-											{
-												Count: 1b
-												id: "ae2:interface"
-											}
-											{
-												Count: 1b
-												id: "ae2:cable_interface"
-											}
-										]
-									}
-								}
-								{
-									Count: 1b
-									id: "ae2:controller"
-								}
-								{
-									Count: 1b
-									id: "ae2:chest"
-								}
-								{
-									Count: 1b
-									id: "ae2:cell_workbench"
-								}
-								{
-									Count: 1b
-									id: "ae2:io_port"
-								}
-								{
-									Count: 1b
-									id: "ae2:annihilation_plane"
-								}
-								{
-									Count: 1b
-									id: "ae2:terminal"
-								}
-							]
-						}
-					}
-					title: "AE基础设备"
-					type: "item"
-				}
-			]
-			x: -3.0d
-			y: 5.0d
-		}
-		{
-			dependencies: [
-				"6229FE133326F148"
-				"5F3FDBB2B5964382"
-			]
-			id: "507D9B36A230C6E4"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "65FABCA7543BC2F0"
-					item: "ae2:engineering_processor"
-					type: "item"
-				}
-				{
-					id: "51D7ECCA16486013"
-					item: "ae2:logic_processor"
-					type: "item"
-				}
-				{
-					id: "071D4D2B20E5F0AE"
-					item: "ae2:calculation_processor"
-					type: "item"
-				}
-			]
-			title: "基础处理器"
-			x: -7.5d
-			y: 5.0d
-		}
-		{
-			dependencies: ["233D2035881FF6DF"]
-			id: "61CC18889D2F109B"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1831B5AD8197D5BA"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:wires/signalum"
-					}
-				}
-				title: "信素线"
-				type: "item"
-			}]
-			x: -11.5d
-			y: 5.0d
-		}
-		{
-			dependencies: [
-				"10DBF5F48F923E8E"
-				"388229D72F8CF289"
-			]
-			id: "6C69AEDAEE29A0B1"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3F7B89D75D4BE424"
-				item: "cmi:resonant_tube"
-				type: "item"
-			}]
-			x: -5.5d
-			y: 11.0d
-		}
-		{
-			dependencies: ["04004B46385E2AF2"]
-			id: "10DBF5F48F923E8E"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "12B3DFDEC45139C4"
+				id: "106DB22F3BF60598"
 				item: "create_rns:polished_resonant_amethyst"
 				type: "item"
 			}]
-			x: -7.5d
-			y: 12.0d
+			x: -8.5d
+			y: 1.0d
 		}
 		{
-			dependencies: ["20227AC2A1D37ED9"]
-			hide_dependency_lines: true
-			id: "0FD908C89941299B"
+			dependencies: ["3AF0B27815FBEB0E"]
+			id: "3B1009C808617D9F"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 8
-				id: "11BC2A284C24CB6B"
-				item: "cmi:pure_quartz_prism"
-				type: "item"
-			}]
-			tasks: [{
-				id: "3542A8A52EB0F9A4"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:prisms/pure_quartz"
-					}
-				}
-				title: "纯净石英棱镜"
-				type: "item"
-			}]
-			x: -5.5d
-			y: 10.0d
-		}
-		{
-			dependencies: ["5095EB55709B5982"]
-			id: "5F3FDBB2B5964382"
-			quest_enhance_disable_scroll_paging: false
+			subtitle: "矿脉开采！"
 			tasks: [
 				{
-					id: "5565A7F88DFFC346"
-					item: "ae2:printed_engineering_processor"
+					id: "13C404A0B97E1868"
+					item: "create_rns:miner_bearing"
 					type: "item"
 				}
 				{
-					id: "0D9B62C59AA31308"
-					item: "ae2:printed_logic_processor"
-					type: "item"
-				}
-				{
-					id: "4880A085E96B3F1B"
-					item: "ae2:printed_calculation_processor"
+					id: "7170B7C7D5EF2098"
+					item: "create_rns:mine_head"
 					type: "item"
 				}
 			]
-			title: "基础电路板"
 			x: -9.5d
-			y: 6.0d
+			y: 1.0d
 		}
 		{
-			dependencies: ["5095EB55709B5982"]
-			id: "388229D72F8CF289"
+			dependencies: ["11740320D0A190E9"]
+			id: "210BD2736EB57A8A"
 			quest_enhance_disable_scroll_paging: false
+			subtitle: "当然你也可以用ae充能器"
 			tasks: [{
-				id: "18F9083ECC4580C3"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/amethyst_bronze"
-					}
-				}
-				title: "紫水晶青铜锭"
+				id: "5B70D6EAF3FA1237"
+				item: "cmi:charged_amethyst"
 				type: "item"
 			}]
 			x: -7.5d
-			y: 10.0d
+			y: 1.0d
 		}
 	]
-	subtitle: ["更加精密, 更加智慧"]
+	subtitle: [
+		"集成电路的一声电响"
+		"如同雷鸣般震耳欲聋"
+	]
 	title: "精智元件"
 }

@@ -5,6 +5,15 @@
 	group: "050255AE19A93344"
 	icon: "createdieselgenerators:oil_scanner"
 	id: "1D9532E61D127AFA"
+	images: [{
+		height: 8.333333333333334d
+		image: "#mbtool:mbtool:mbtool_structures/cmi/chemical_reactor.nbt width:200 height:200 align:center fit:false rotation_speed:20.0"
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 8.333333333333334d
+		x: 23.5d
+		y: 31.5d
+	}]
 	order_index: 4
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
@@ -12,585 +21,7 @@
 	quests: [
 		{
 			dependencies: ["16854FB39C805578"]
-			id: "4FB2832A045C402D"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "把一堆零件变成更复杂的零件"
-			tasks: [{
-				id: "1D21928CE136B538"
-				item: "thermal_extra:component_assembly"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 13.0d
-		}
-		{
-			dependencies: [
-				"3B5279119699AECC"
-				"161C0524EEDE5FC5"
-			]
-			id: "16854FB39C805578"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tasks: [{
-				id: "7FA741B2521233AB"
-				item: "cmi:thermal_mechanism"
-				type: "item"
-			}]
-			x: 8.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["588CB73822918D10"]
-			id: "135EED5D795BB2D5"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "因瓦合金(笑)"
-			tasks: [{
-				id: "27E89690B6DE4CAF"
-				item: "thermal:invar_ingot"
-				title: "殷钢"
-				type: "item"
-			}]
-			title: "殷钢"
-			x: 10.0d
-			y: 9.0d
-		}
-		{
-			dependencies: [
-				"3CDC0B1303B8785C"
-				"490BA0C159C3FF63"
-				"4A054CCC2FFE7258"
-				"1CE6C98F16861ADB"
-			]
-			id: "3B5279119699AECC"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "63DE8C9F29075321"
-				item: "cmi:thermal_mechanism_augment"
-				type: "item"
-			}]
-			x: 6.0d
-			y: 13.0d
-		}
-		{
-			dependencies: ["6CCEECDF932F5041"]
-			id: "4A054CCC2FFE7258"
-			quest_enhance_disable_scroll_paging: false
-			require_sequential_tasks: false
-			tasks: [{
-				id: "0AC4FD56241818FE"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:gears/constantan"
-					}
-				}
-				title: "康铜齿轮"
-				type: "item"
-			}]
-			x: 4.0d
-			y: 12.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "3CDC0B1303B8785C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4F829018AC64858A"
-				item: "thermal:redstone_servo"
-				type: "item"
-			}]
-			x: 6.0d
-			y: 11.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "490BA0C159C3FF63"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5E0BDCFB5C3A7A7B"
-				item: "thermal:rf_coil"
-				type: "item"
-			}]
-			x: 6.0d
-			y: 15.0d
-		}
-		{
-			dependencies: ["541572E2CD225DD7"]
-			id: "1CE6C98F16861ADB"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6050878AEAB2DED8"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/vanadium"
-					}
-				}
-				title: "钒板"
-				type: "item"
-			}]
-			x: 4.0d
-			y: 14.0d
-		}
-		{
-			dependencies: ["16854FB39C805578"]
-			id: "68D40E9E67F5C986"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4150A0993CEA5ABD"
-				item: "thermal:machine_crystallizer"
-				type: "item"
-			}]
-			x: 8.0d
-			y: 14.0d
-		}
-		{
-			dependencies: [
-				"68D40E9E67F5C986"
-				"19422BB1CF729FC7"
-				"0468B914C2718A62"
-			]
-			id: "6A57D13406E9D6AA"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "23ACB513D4F55A08"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:prisms/pure_quartz"
-					}
-				}
-				title: "纯净石英"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 15.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "19422BB1CF729FC7"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "26A41852C3A8A65A"
-				item: "cmi:crystal_catalyt_bucket"
-				type: "item"
-			}]
-			x: 8.0d
-			y: 16.0d
-		}
-		{
-			dependencies: ["20227AC2A1D37ED9"]
-			id: "0468B914C2718A62"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6F0ABC73BE8C8319"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/pure_quartz"
-					}
-				}
-				title: "纯净石英粉"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 17.0d
-		}
-		{
-			dependencies: ["6A57D13406E9D6AA"]
-			id: "7986071E20EEF73C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3F011FD08ED46CA5"
-				item: "thermal:laser_diode"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 14.0d
-		}
-		{
-			dependencies: ["7986071E20EEF73C"]
-			id: "6E87F1A6C2A966BD"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "398C6C44E8EA3201"
-				item: "immersiveengineering:component_electronic"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 16.0d
-		}
-		{
-			dependencies: ["042CA25C2CE9F78C"]
-			icon: "cmi:light_engineering_mechanism"
-			id: "79461202D5061059"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tasks: [{
-				id: "48989F809937C710"
-				item: "cmi:light_engineering_mechanism"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 10.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "6B467317FA711CD2"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6ED05BFDAA7DEB2C"
-				item: "immersiveengineering:component_iron"
-				type: "item"
-			}]
-			x: 14.0d
-			y: 11.0d
-		}
-		{
-			dependencies: [
-				"6B467317FA711CD2"
-				"4FB2832A045C402D"
-				"7986071E20EEF73C"
-			]
-			id: "042CA25C2CE9F78C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3871D745F47A972B"
-				item: "cmi:light_engineering_mechanism_augment"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 12.0d
-		}
-		{
-			dependencies: [
-				"79461202D5061059"
-				"7AADB534F537AA83"
-			]
-			description: ["以&6抽油机驴头&f所在端为前臂, &6抽油机曲柄&f所在端为后臂, 前后臂长度分别为&620/4&r时, 抽油机效率最高(1000mb/次)"]
-			icon: "createdieselgenerators:pumpjack_crank"
-			icon_scale: 2.0d
-			id: "3640CEE4D21C8BB5"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "19DE357F198F5D18"
-				item: "createdieselgenerators:oil_scanner"
-				type: "item"
-			}]
-			shape: "hexagon"
-			size: 1.5d
-			subtitle: "磕头机(笑)"
-			tasks: [
-				{
-					id: "63611EF2A8ACC14D"
-					item: "createdieselgenerators:pumpjack_hole"
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "68134852F0396DE8"
-					item: "createdieselgenerators:pumpjack_bearing"
-					type: "item"
-				}
-				{
-					id: "7D475B98886721FF"
-					item: "createdieselgenerators:pumpjack_crank"
-					type: "item"
-				}
-				{
-					id: "3FD141182ACE8854"
-					item: "createdieselgenerators:pumpjack_head"
-					type: "item"
-				}
-			]
-			title: "抽油机"
-			x: 14.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["3B2F46F5F77D366F"]
-			id: "7AADB534F537AA83"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			subtitle: "大跃进!"
-			tasks: [{
-				id: "648D76926B4351AD"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/steel"
-					}
-				}
-				title: "钢锭"
-				type: "item"
-			}]
-			x: 16.0d
-			y: 10.0d
-		}
-		{
-			dependencies: [
-				"6DB900D5F5AF7298"
-				"7E4CDE7C3CBA9410"
-			]
-			id: "3B2F46F5F77D366F"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "熔融钢是不得不吃的一环"
-			tasks: [{
-				id: "07C4FE5E8CB1AF68"
-				item: "tconstruct:molten_steel_bucket"
-				type: "item"
-			}]
-			x: 16.0d
-			y: 12.0d
-		}
-		{
-			dependencies: [
-				"3279F199633ED633"
-				"037CEC7A15BC0B2F"
-				"1CFE963288EAA71A"
-			]
-			id: "6DB900D5F5AF7298"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "生铁?"
-			tasks: [{
-				id: "72EF44A976706491"
-				item: "cmi:refined_iron_bloom"
-				type: "item"
-			}]
-			x: 16.0d
-			y: 14.0d
-		}
-		{
-			dependencies: ["0CCAD3D0E6741560"]
-			id: "3279F199633ED633"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "66AA5B5E01D903D7"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/lime"
-					}
-				}
-				title: "石灰粉"
-				type: "item"
-			}]
-			x: 14.0d
-			y: 15.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "0CCAD3D0E6741560"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "204B1E7083C1DC84"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "itemfilters:tag"
-								tag: {
-									value: "create:stone_types/limestone"
-								}
-							}
-							{
-								Count: 1b
-								id: "minecraft:pointed_dripstone"
-							}
-						]
-					}
-				}
-				title: "石灰石"
-				type: "item"
-			}]
-			x: 14.0d
-			y: 13.0d
-		}
-		{
-			dependencies: ["78250BAEED3506BA"]
-			id: "7E4CDE7C3CBA9410"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "09B8CE258FF56B4B"
-				item: "create:basin"
-				type: "item"
-			}]
-			tasks: [{
-				id: "03EB27EF9CB7F43D"
-				item: "vintageimprovements:vacuum_chamber"
-				type: "item"
-			}]
-			x: 18.0d
-			y: 13.0d
-		}
-		{
-			dependencies: [
-				"7E4CDE7C3CBA9410"
-				"0FA1A601134C5105"
-			]
-			description: [
-				"将&4熔融铁&r与&8焦煤粉&r一同放入&6压缩机&r中, 在&c加热&r与&b高压&r的作用下进行处理, 即可得到&7熔融铸铁&r"
-				"随后将&7熔融铸铁&r进行&b冷却&r处理, 便可以得到可用于加工的&7铸铁&r材料"
-			]
-			id: "037CEC7A15BC0B2F"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "铁Plus"
-			tasks: [{
-				id: "4DCEE1A96D9C8974"
-				item: {
-					Count: 1
-					id: "itemfilters:or"
-					tag: {
-						items: [
-							{
-								Count: 1b
-								id: "itemfilters:tag"
-								tag: {
-									value: "forge:ingots/cast_iron"
-								}
-							}
-							{
-								Count: 1b
-								id: "itemfilters:tag"
-								tag: {
-									value: "forge:dusts/cast_iron"
-								}
-							}
-						]
-					}
-				}
-				title: "铸铁"
-				type: "item"
-			}]
-			x: 18.0d
-			y: 15.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "0FA1A601134C5105"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1C5ADED58164F7A9"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/coal_coke"
-					}
-				}
-				title: "焦煤粉"
-				type: "item"
-			}]
-			x: 18.0d
-			y: 17.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			description: [
-				"&l炼钢坩埚结构说明&r"
-				"你需要使用&7高炉砖&r, &c燃烧室&r以及&7坩埚底座&r来搭建完整的多方块结构, 并在指定位置安装&6高炉预热器&r以提高温度"
-				""
-				"&l预热器安装&r"
-				"在坩埚侧面安装&6高炉预热器&r, 并为其提供&d能量&r"
-				"预热器能够显著提升坩埚的&c工作温度&r, 从而使炼钢过程顺利进行"
-				"{image:cmi:textures/images/ie/crucible.png width:115 height:137 align:center}"
-			]
-			icon: "immersiveindustry:crucible"
-			icon_scale: 2.0d
-			id: "1CFE963288EAA71A"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [
-				{
-					id: "630DD3536DFF8D25"
-					item: "cmi:crucible_tuyere"
-					type: "item"
-				}
-				{
-					count: 8
-					id: "476366A502EAAFF2"
-					item: "immersiveengineering:blastbrick_reinforced"
-					type: "item"
-				}
-			]
-			shape: "gear"
-			size: 2.0d
-			tasks: [
-				{
-					count: 13L
-					id: "2F19D15BFD9316C0"
-					item: "cmi:crucible_base"
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "294ADE90DEB83228"
-					item: "immersiveindustry:burning_chamber"
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "4274680C9B3AE94B"
-					item: "immersiveengineering:blastbrick_reinforced"
-					type: "item"
-				}
-				{
-					id: "3D52F8CD9531BC55"
-					item: "immersiveengineering:blastfurnace_preheater"
-					type: "item"
-				}
-			]
-			title: "炼钢坩埚"
-			x: 16.0d
-			y: 16.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "588CB73822918D10"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "31A2323304D3130A"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:raw_materials/nickel"
-						}
-					}
-					title: "粗镍"
-					type: "item"
-				}
-				{
-					id: "15A547FCE6969A4C"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:raw_materials/silver"
-						}
-					}
-					title: "粗银"
-					type: "item"
-				}
-			]
-			title: "镍和银"
-			x: 8.0d
-			y: 8.0d
-		}
-		{
-			dependencies: ["16854FB39C805578"]
+			description: ["注：这一阶段的*大部分*流体都有自己独特的用处，所以请务必做好缓存"]
 			hide_dependency_lines: true
 			hide_until_deps_complete: false
 			id: "00C55399CC674B4A"
@@ -600,448 +31,926 @@
 				item: "thermal:machine_refinery"
 				type: "item"
 			}]
-			x: 16.0d
-			y: 18.0d
+			x: 4.0d
+			y: 27.0d
 		}
 		{
-			dependencies: ["3640CEE4D21C8BB5"]
-			description: ["本整合包修改了原油生成机制, 现在每个区块都会生成无限量的原油, 因此无需再四处勘探或寻找特定油田"]
-			hide_dependency_lines: true
+			dependencies: [
+				"3640CEE4D21C8BB5"
+				"6D44CD11B8BFFEA4"
+				"00C55399CC674B4A"
+			]
+			description: [
+				"本整合包修改了原油生成机制, 现在每个区块都会生成无限量的原油, 因此无需再四处勘探或寻找特定油田"
+				""
+				"&m所以甚至用不到原油探测器&r"
+			]
 			icon: "createdieselgenerators:crude_oil_bucket"
 			id: "7CE3BF3F7F7FC1D9"
 			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
+			shape: "circle"
 			size: 2.0d
-			subtitle: "霉菌"
-			tasks: [
-				{
-					id: "22983485D0AAFB3A"
-					item: "createdieselgenerators:crude_oil_bucket"
-					type: "item"
-				}
-				{
-					id: "00AD85B635EDDBC0"
-					item: "createdieselgenerators:distillation_controller"
-					type: "item"
-				}
-			]
-			x: 8.0d
-			y: 19.0d
+			subtitle: "正在滋生霉菌……"
+			tasks: [{
+				id: "22983485D0AAFB3A"
+				item: "createdieselgenerators:crude_oil_bucket"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 28.0d
 		}
 		{
-			dependencies: ["7CE3BF3F7F7FC1D9"]
-			id: "7FA0A97798CCF465"
+			dependencies: [
+				"7CE3BF3F7F7FC1D9"
+				"4ADEAB83A6AB6679"
+			]
+			dependency_requirement: "one_completed"
+			icon: "thermal:heavy_oil_bucket"
+			id: "7686008595B8C539"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			tasks: [
 				{
-					id: "00351882645FD71B"
-					item: "thermal_extra:naphtha_bucket"
-					type: "item"
-				}
-				{
-					id: "03F8EAC3561F4B8B"
-					item: "cmi:kerosene_bucket"
-					type: "item"
-				}
-				{
-					id: "28BFAC296D5D0ADD"
-					item: "cmi:sulfric_diesel_bucket"
-					type: "item"
-				}
-				{
-					id: "68D29CDA999C012F"
-					item: "thermal_extra:lubricant_bucket"
-					type: "item"
-				}
-				{
-					id: "0C6E96F4E1CD26B5"
+					id: "5E49295616ECBE70"
 					item: "thermal:heavy_oil_bucket"
 					type: "item"
 				}
 				{
-					id: "679088313DB1050F"
-					item: "cmi:bitumen_bucket"
-					type: "item"
+					id: "2B034264C431ADA8"
+					type: "checkmark"
 				}
 			]
-			title: "原油分馏初步产物"
-			x: 10.0d
-			y: 19.0d
-		}
-		{
-			dependencies: ["7FA0A97798CCF465"]
-			id: "7686008595B8C539"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5E49295616ECBE70"
-				item: "thermal:heavy_oil_bucket"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 18.0d
+			x: 9.0d
+			y: 30.0d
 		}
 		{
 			dependencies: [
+				"7CE3BF3F7F7FC1D9"
 				"7686008595B8C539"
-				"00C55399CC674B4A"
 			]
+			dependency_requirement: "one_completed"
+			icon: "thermal_extra:lubricant_bucket"
 			id: "16FAD51B29F98F9A"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0829F116AE03AA4A"
-				item: "thermal_extra:lubricant_bucket"
-				type: "item"
-			}]
-			x: 14.0d
-			y: 19.0d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "1E8A8D8CBB71C919"
+					item: "thermal_extra:lubricant_bucket"
+					type: "item"
+				}
+				{
+					id: "0802A0640CA563FE"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 28.5d
 		}
 		{
 			dependencies: [
 				"7686008595B8C539"
-				"00C55399CC674B4A"
+				"57D7952A07DCD569"
 			]
+			icon: "createdieselgenerators:gasoline_bucket"
 			id: "25726C8061FF0AB3"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2CDD7DCAB958CBFC"
-				item: "createdieselgenerators:gasoline_bucket"
-				type: "item"
-			}]
-			x: 14.0d
-			y: 17.0d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "2CDD7DCAB958CBFC"
+					item: "createdieselgenerators:gasoline_bucket"
+					type: "item"
+				}
+				{
+					id: "0FCE2796B355BE4F"
+					type: "checkmark"
+				}
+			]
+			x: 11.5d
+			y: 24.5d
 		}
 		{
-			dependencies: ["7FA0A97798CCF465"]
+			dependencies: ["7CE3BF3F7F7FC1D9"]
+			dependency_requirement: "one_completed"
+			icon: "cmi:sulfric_diesel_bucket"
 			id: "11B2066810421699"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7901ED2D869D538F"
-				item: "cmi:sulfric_diesel_bucket"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 20.0d
-		}
-		{
-			dependencies: ["7FA0A97798CCF465"]
-			id: "2916D3E15559DF0C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "46CF3BAB6BD25C65"
-				item: "cmi:kerosene_bucket"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 21.0d
-		}
-		{
-			dependencies: ["11B2066810421699"]
-			id: "55A9C7A7B27A8822"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "22F3ED8D9B1F7F29"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/sulfur"
-					}
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "7901ED2D869D538F"
+					item: "cmi:sulfric_diesel_bucket"
+					type: "item"
 				}
-				title: "硫粉"
-				type: "item"
-			}]
-			x: 14.0d
-			y: 21.0d
+				{
+					id: "4400B90727710E06"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 27.0d
 		}
 		{
 			dependencies: ["11B2066810421699"]
+			icon: "createdieselgenerators:diesel_bucket"
 			id: "19F77A03547567E0"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "76CBEA89E9780792"
-				item: "createdieselgenerators:diesel_bucket"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 22.0d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "76CBEA89E9780792"
+					item: "createdieselgenerators:diesel_bucket"
+					type: "item"
+				}
+				{
+					id: "384CEEC1CA81A6DD"
+					type: "checkmark"
+				}
+			]
+			x: 11.5d
+			y: 27.0d
 		}
 		{
 			dependencies: [
 				"19F77A03547567E0"
-				"2916D3E15559DF0C"
+				"3DE3AA87F7BCAC92"
+				"3CF7DA5F10BCCCD5"
 			]
-			id: "0E3481D80180E00C"
+			dependency_requirement: "one_completed"
+			icon: "cmi:light_olefin_bucket"
+			id: "5B786D0B9FC5A444"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6432C2A563904E0E"
-				item: "thermal_extra:naphtha_bucket"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 23.0d
-		}
-		{
-			dependencies: ["0E3481D80180E00C"]
-			id: "77C1F236B853FAAE"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5B9DB50FA362B833"
-				item: "cmi:light_olefin_bucket"
-				type: "item"
-			}]
-			x: 12.0d
-			y: 24.0d
-		}
-		{
-			dependencies: ["77C1F236B853FAAE"]
-			id: "5E07A1EE010AE757"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7B1DE22539E997C1"
-				item: "cmi:light_silicone_ether_bucket"
-				type: "item"
-			}]
-			x: 14.0d
-			y: 23.0d
-		}
-		{
-			dependencies: ["2B95E0E6947D013C"]
-			id: "693C6976F07FA0F5"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5003F6F0E1694F3B"
-				item: "cmi:polysilicone_ether_bucket"
-				type: "item"
-			}]
-			x: 16.0d
-			y: 24.0d
-		}
-		{
-			dependencies: [
-				"693C6976F07FA0F5"
-				"2809F6E25BE835B0"
-				"05D42E0B78A3982E"
-			]
-			id: "5D4F15DF8FB903D5"
-			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			tasks: [
 				{
-					id: "2E90504FD93213E2"
-					item: "cmi:silicon_rubber"
+					id: "7A0344280C9F2302"
+					item: "cmi:light_olefin_bucket"
 					type: "item"
 				}
 				{
-					id: "4711E5F4438D85B2"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:plates/silicon_rubber"
-						}
-					}
-					title: "硅橡胶"
-					type: "item"
+					id: "35A0CC3D064E851E"
+					type: "checkmark"
 				}
 			]
-			x: 18.0d
-			y: 23.0d
-		}
-		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "2809F6E25BE835B0"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1B6D05A70ECD89B5"
-				item: "thermal:machine_chiller"
-				type: "item"
-			}]
-			x: 16.0d
-			y: 22.0d
+			x: 15.5d
+			y: 23.5d
 		}
 		{
 			dependencies: [
-				"762D51AFDCA86F29"
-				"5DE46B617DB0CEC6"
+				"3DE3AA87F7BCAC92"
+				"660DD436C6CEFCBD"
 			]
-			id: "05D42E0B78A3982E"
+			dependency_requirement: "one_completed"
+			icon: "cmi:benzene_bucket"
+			id: "0FF8EDFBF1C6AF7A"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4613B0604744F0A8"
-				item: "cmi:vinegar_acid_bucket"
-				type: "item"
-			}]
-			x: 18.0d
-			y: 21.0d
+			quest_enhance_minimum_tasks: 1
+			subtitle: "建议直接销毁，苯酚有更方便的配方"
+			tasks: [
+				{
+					id: "472003D510B6E410"
+					item: "cmi:benzene_bucket"
+					type: "item"
+				}
+				{
+					id: "5B3459140921D692"
+					type: "checkmark"
+				}
+			]
+			x: 11.5d
+			y: 22.5d
 		}
 		{
-			dependencies: ["664B44589F807708"]
-			id: "762D51AFDCA86F29"
+			dependencies: [
+				"19F77A03547567E0"
+				"7CE3BF3F7F7FC1D9"
+				"57D7952A07DCD569"
+				"3DE3AA87F7BCAC92"
+			]
+			dependency_requirement: "one_completed"
+			icon: "thermal_extra:naphtha_bucket"
+			id: "660DD436C6CEFCBD"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "58ECA747E29861CF"
-				item: "cmi:vinegar_bucket"
-				type: "item"
-			}]
-			x: 18.0d
-			y: 19.0d
+			quest_enhance_minimum_tasks: 1
+			subtitle: "原油和裂化汽油均可分馏出"
+			tasks: [
+				{
+					id: "4F144D9E1F5A7801"
+					item: "thermal_extra:naphtha_bucket"
+					type: "item"
+				}
+				{
+					id: "1DBBED46069A9912"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 23.5d
 		}
 		{
-			dependencies: ["1570B04A1D692BCC"]
-			id: "5DE46B617DB0CEC6"
+			dependencies: [
+				"09AAE6F693A097C6"
+				"12556A9263C036CA"
+			]
+			icon: "cmi:structural_plastic_bucket"
+			id: "037243DC297685ED"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "gear"
+			tasks: [
+				{
+					id: "571C35D3466D918B"
+					item: "cmi:structural_plastic_bucket"
+					type: "item"
+				}
+				{
+					id: "77FDCB66C38E8F0C"
+					type: "checkmark"
+				}
+			]
+			x: 21.5d
+			y: 27.0d
+		}
+		{
+			dependencies: ["4370C0920273D844"]
+			icon: "cmi:polyvinyl_alcohol_bucket"
+			id: "09AAE6F693A097C6"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "765AC11937086E00"
+					item: "cmi:polyvinyl_alcohol_bucket"
+					type: "item"
+				}
+				{
+					id: "0F11CF300622E699"
+					type: "checkmark"
+				}
+			]
+			x: 19.5d
+			y: 28.5d
+		}
+		{
+			dependencies: ["6C58276EB63264F9"]
+			icon: "cmi:light_aldehyde_bucket"
+			id: "12556A9263C036CA"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2E36F14F24108A7F"
+					item: "cmi:light_aldehyde_bucket"
+					type: "item"
+				}
+				{
+					id: "14B01ED1712F5330"
+					type: "checkmark"
+				}
+			]
+			x: 17.5d
+			y: 27.0d
+		}
+		{
+			dependencies: ["17050BBE6D7C086A"]
+			icon: "cmi:vinyl_alcohol_bucket"
+			id: "4370C0920273D844"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "0667987D25620158"
+					item: "cmi:vinyl_alcohol_bucket"
+					type: "item"
+				}
+				{
+					id: "73B76841D0503B87"
+					type: "checkmark"
+				}
+			]
+			x: 17.5d
+			y: 28.5d
+		}
+		{
+			dependencies: ["6C58276EB63264F9"]
+			icon: "cmi:acetylene_bucket"
+			id: "17050BBE6D7C086A"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "5D6822A10FD6F56C"
+					item: "cmi:acetylene_bucket"
+					type: "item"
+				}
+				{
+					id: "2FC205FF1D13753A"
+					type: "checkmark"
+				}
+			]
+			x: 15.5d
+			y: 28.5d
+		}
+		{
+			dependencies: ["19F77A03547567E0"]
+			icon: "cmi:cracked_diesel_bucket"
+			id: "6C58276EB63264F9"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "circle"
+			tasks: [
+				{
+					id: "298B2C070B418277"
+					item: "cmi:cracked_diesel_bucket"
+					type: "item"
+				}
+				{
+					id: "5B0EA0B2DD3467AF"
+					type: "checkmark"
+				}
+			]
+			x: 13.5d
+			y: 27.0d
+		}
+		{
+			dependencies: [
+				"753C33651D0AFC7D"
+				"200BC23EE91A51C5"
+			]
+			icon: "cmi:silicon_rubber_bucket"
+			id: "6B5756F9B2A5F6C8"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "square"
+			tasks: [
+				{
+					id: "4F41BC96ED924628"
+					item: "cmi:silicon_rubber_bucket"
+					type: "item"
+				}
+				{
+					id: "3461F8DEC2EFE11D"
+					type: "checkmark"
+				}
+			]
+			x: 19.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["4BAF7591431C5FA8"]
+			icon: "cmi:polysilicone_ether_bucket"
+			id: "753C33651D0AFC7D"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4024FA382511ED10"
+					item: "cmi:polysilicone_ether_bucket"
+					type: "item"
+				}
+				{
+					id: "206BE926B2969767"
+					type: "checkmark"
+				}
+			]
+			x: 19.5d
+			y: 23.5d
+		}
+		{
+			dependencies: ["2F015380F8E58971"]
+			icon: "cmi:vinegar_acid_bucket"
+			id: "200BC23EE91A51C5"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "4E85AA156E72577D"
+					item: "cmi:vinegar_acid_bucket"
+					type: "item"
+				}
+				{
+					id: "198EF06A31BC6FB0"
+					type: "checkmark"
+				}
+			]
+			x: 17.5d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"287CF6EDFD15784D"
+				"5B786D0B9FC5A444"
+			]
+			icon: "cmi:light_silicone_ether_bucket"
+			id: "4BAF7591431C5FA8"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7E469A7CC3B31A96"
+					item: "cmi:light_silicone_ether_bucket"
+					type: "item"
+				}
+				{
+					id: "10C3339EBC8BB55E"
+					type: "checkmark"
+				}
+			]
+			x: 17.5d
+			y: 23.5d
+		}
+		{
+			icon: "cmi:vinegar_bucket"
+			id: "2F015380F8E58971"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "circle"
+			tasks: [
+				{
+					id: "08AEE8DE9FF38AD8"
+					item: "cmi:vinegar_bucket"
+					type: "item"
+				}
+				{
+					id: "2FE944E30AB0E35F"
+					type: "checkmark"
+				}
+			]
+			x: 15.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["7CE3BF3F7F7FC1D9"]
+			dependency_requirement: "one_completed"
+			icon: "cmi:bitumen_bucket"
+			id: "3CE01BAFD6BE97CB"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "3B9D6EE2AF7148F8"
+					item: "cmi:bitumen_bucket"
+					type: "item"
+				}
+				{
+					id: "152ECE1E884DFB29"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 31.5d
+		}
+		{
+			dependencies: [
+				"7CE3BF3F7F7FC1D9"
+				"3748D6824D7AF378"
+			]
+			dependency_requirement: "one_completed"
+			icon: "cmi:kerosene_bucket"
+			id: "57D7952A07DCD569"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "1620A2C44F95C8AA"
+					item: "cmi:kerosene_bucket"
+					type: "item"
+				}
+				{
+					id: "1880D78BADF21244"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 25.5d
+		}
+		{
+			dependencies: [
+				"1444E9144075B1B7"
+				"039491D996606B87"
+			]
+			id: "287CF6EDFD15784D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "018FA16EF8C96B5B"
+				id: "034E3295DBCBF5A5"
+				item: "ae2:silicon"
+				type: "item"
+			}]
+			x: 17.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["3CE01BAFD6BE97CB"]
+			id: "4ADEAB83A6AB6679"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "73478D4BF49ABE4D"
+				item: "thermal:bitumen"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 31.5d
+		}
+		{
+			dependencies: ["13D039AACB37789D"]
+			description: ["注: 右侧圆形标记为分馏配方, 其余均为流体精炼机配方"]
+			id: "6D44CD11B8BFFEA4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			subtitle: "石油工业? 启动!"
+			tasks: [{
+				id: "475827287A5FD8AC"
 				item: "createdieselgenerators:distillation_controller"
 				type: "item"
 			}]
-			x: 16.0d
-			y: 20.0d
-		}
-		{
-			dependencies: ["2916D3E15559DF0C"]
-			id: "6F36365885BD89B1"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "226649FEDCCAACF6"
-				item: "createdieselgenerators:gasoline_bucket"
-				type: "item"
-			}]
-			x: 8.0d
-			y: 21.0d
-		}
-		{
-			id: "3B09C0DEB5D3ECB2"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "32C9986340F70115"
-				item: "mekanism:steam_bucket"
-				type: "item"
-			}]
 			x: 4.0d
-			y: 23.0d
+			y: 29.0d
 		}
 		{
-			dependencies: [
-				"3B09C0DEB5D3ECB2"
-				"6F36365885BD89B1"
+			dependencies: ["16FAD51B29F98F9A"]
+			icon: "cmi:cracked_lubricating_oil_bucket"
+			id: "3748D6824D7AF378"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "2560F517CC01F77B"
+					item: "cmi:cracked_lubricating_oil_bucket"
+					type: "item"
+				}
+				{
+					id: "4FFE6101BFB8F0C6"
+					type: "checkmark"
+				}
 			]
-			id: "654FBA59B16DF4C6"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "36FDD379CBB1E1F7"
-				item: "cmi:cracked_gasoline_bucket"
-				type: "item"
-			}]
-			x: 4.0d
-			y: 21.0d
+			x: 11.5d
+			y: 28.5d
 		}
 		{
-			dependencies: ["654FBA59B16DF4C6"]
-			id: "5B786D0B9FC5A444"
+			dependencies: ["3748D6824D7AF378"]
+			icon: "thermal_extra:polyolefin_bucket"
+			id: "1E8072B2F0A04916"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "19809550060C7BE7"
+					item: "thermal_extra:polyolefin_bucket"
+					type: "item"
+				}
+				{
+					id: "56125E9C733819B2"
+					type: "checkmark"
+				}
+			]
+			x: 13.5d
+			y: 28.5d
+		}
+		{
+			dependencies: ["25726C8061FF0AB3"]
+			icon: "cmi:cracked_gasoline_bucket"
+			id: "3DE3AA87F7BCAC92"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "circle"
+			tasks: [
+				{
+					id: "5D0F264B88C84F41"
+					item: "cmi:cracked_gasoline_bucket"
+					type: "item"
+				}
+				{
+					id: "167AF3E636CDB7B1"
+					type: "checkmark"
+				}
+			]
+			x: 13.5d
+			y: 23.5d
+		}
+		{
+			icon: "immersiveengineering:creosote_bucket"
+			id: "3CF7DA5F10BCCCD5"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "circle"
+			tasks: [
+				{
+					id: "2FE9BE6E729C7DB6"
+					item: "immersiveengineering:creosote_bucket"
+					type: "item"
+				}
+				{
+					id: "306A7CAE7AD9B3D5"
+					type: "checkmark"
+				}
+			]
+			x: 15.5d
+			y: 21.5d
+		}
+		{
+			dependencies: ["3CF7DA5F10BCCCD5"]
+			icon: "cmi:phenol_bucket"
+			id: "177BA5DEB1178F95"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "52620C55E93F6226"
+					item: "cmi:phenol_bucket"
+					type: "item"
+				}
+				{
+					id: "4434BDBC42116939"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["4DA4C49C77330C29"]
+			id: "75F5E6145B16DC71"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
 			tasks: [{
-				id: "7A0344280C9F2302"
-				item: "cmi:light_olefin_bucket"
+				id: "2AF1E4470999FA71"
+				item: "immersiveengineering:plate_duroplast"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["6B5756F9B2A5F6C8"]
+			id: "18F099CC73DF10D4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			tasks: [{
+				id: "449DCA3824B92F4B"
+				item: "cmi:silicon_rubber_plate"
+				type: "item"
+			}]
+			x: 21.5d
+			y: 25.5d
+		}
+		{
+			dependencies: ["660DD436C6CEFCBD"]
+			description: [""]
+			icon: "mekanism:ethene_bucket"
+			id: "1DC8E73E842ADAD5"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "21D1277E1770B05F"
+					item: "mekanism:ethene_bucket"
+					type: "item"
+				}
+				{
+					id: "192CB828702091ED"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 22.0d
+		}
+		{
+			dependencies: ["6444BAF372233C91"]
+			description: ["下下章才用到，不急"]
+			id: "73DE254315B24E51"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [{
+				id: "6EF10A062EA7245D"
+				item: "thermal_extra:polyolefin_plate"
 				type: "item"
 			}]
 			x: 6.0d
 			y: 22.0d
 		}
 		{
-			dependencies: [
-				"654FBA59B16DF4C6"
-				"660DD436C6CEFCBD"
-			]
-			id: "0FF8EDFBF1C6AF7A"
+			dependencies: ["3640CEE4D21C8BB5"]
+			icon: "immersiveengineering:refinery"
+			icon_scale: 2.0d
+			id: "2F34815B6AB1B544"
 			quest_enhance_disable_scroll_paging: false
+			shape: "pentagon"
+			size: 2.0d
+			subtitle: "五边形配方为炼油厂配方"
 			tasks: [{
-				id: "472003D510B6E410"
-				item: "cmi:benzene_bucket"
+				id: "231C85E2F70ACBB7"
+				title: "炼油厂"
+				type: "checkmark"
+			}]
+			x: 15.0d
+			y: 30.0d
+		}
+		{
+			dependencies: ["3640CEE4D21C8BB5"]
+			icon: "cmi:chemical_reactor"
+			id: "6BCA6B360E4BD3AB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "六边形配方为化学反应釜"
+			tasks: [{
+				id: "13F3E08E30B26944"
+				item: "cmi:chemical_reactor"
 				type: "item"
 			}]
-			x: 4.0d
-			y: 19.0d
+			title: "化学反应釜"
+			x: 20.0d
+			y: 30.0d
 		}
 		{
 			dependencies: [
-				"654FBA59B16DF4C6"
-				"7CE3BF3F7F7FC1D9"
+				"23B735B7A89FC7F9"
+				"64CC7FA5FA496E04"
+				"39658EDBDAAE301B"
 			]
-			id: "660DD436C6CEFCBD"
+			id: "1444E9144075B1B7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "4F144D9E1F5A7801"
-				item: "thermal_extra:naphtha_bucket"
+				id: "11A7E0B1379AA7FB"
+				item: "cmi:silicon_mixture"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 19.5d
+			y: 21.5d
+		}
+		{
+			id: "23B735B7A89FC7F9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "6F8336B50659474A"
+				item: "immersiveengineering:dust_coke"
+				type: "item"
+			}]
+			x: 19.5d
+			y: 20.0d
+		}
+		{
+			id: "39658EDBDAAE301B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "636A08A576B6B109"
+				item: "cmi:pure_quartz_dust"
+				type: "item"
+			}]
+			x: 20.5d
+			y: 20.5d
+		}
+		{
+			icon: "tconstruct:seared_stone_bucket"
+			id: "64CC7FA5FA496E04"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "3C485FC96ED87D7F"
+					item: "tconstruct:seared_stone_bucket"
+					type: "item"
+				}
+				{
+					id: "6FC5DA04861819B3"
+					type: "checkmark"
+				}
+			]
+			x: 21.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["1A5E08FD7A606C72"]
+			description: [
+				"虽然也可以普通高炉慢慢烧"
+				"但是还是要做的"
+			]
+			id: "039491D996606B87"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "19C62F80A65D3DE3"
+				item: "immersiveengineering:arc_furnace"
+				type: "item"
+			}]
+			x: 17.5d
+			y: 20.0d
+		}
+		{
+			dependencies: ["26B86633296413F5"]
+			icon: "createdieselgenerators:ethanol_bucket"
+			id: "4B1F69288F5D9F37"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			subtitle: "推荐直接用工业发酵机获取"
+			tasks: [
+				{
+					id: "5DB50BC56EFF4A08"
+					item: "immersiveengineering:ethanol_bucket"
+					type: "item"
+				}
+				{
+					id: "662FB6B62BF6C884"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 20.0d
+		}
+		{
+			dependencies: ["4B1F69288F5D9F37"]
+			icon: "immersiveengineering:acetaldehyde_bucket"
+			id: "57F9A03509BE083D"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "7A9BD70E65E4A288"
+					item: "immersiveengineering:acetaldehyde_bucket"
+					type: "item"
+				}
+				{
+					id: "4C89A6E7D95A9887"
+					type: "checkmark"
+				}
+			]
+			x: 12.5d
 			y: 20.0d
 		}
 		{
 			dependencies: [
-				"7CE3BF3F7F7FC1D9"
-				"0FF8EDFBF1C6AF7A"
+				"57F9A03509BE083D"
+				"177BA5DEB1178F95"
 			]
-			id: "27CAE5D991F9DC02"
+			icon: "immersiveengineering:phenolic_resin_bucket"
+			id: "4DA4C49C77330C29"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5A8F40914C66D275"
-				item: "cmi:phenol_bucket"
-				type: "item"
-			}]
-			x: 6.0d
-			y: 18.0d
-		}
-		{
-			dependencies: ["135EED5D795BB2D5"]
-			id: "161C0524EEDE5FC5"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "11968EF567514C7A"
-				item: "thermal:invar_plate"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 11.0d
-		}
-		{
-			dependencies: ["16854FB39C805578"]
-			description: [
-				"热力添加的整合组件可以以一定的倍率提高设备运行速率"
-				"除了热力及其附属注册的2x-6x速率整合组件以外, 我们还注册了7x-10x速率的整合组件"
-				"所有整合组件都以非常便宜的序列组装配方制作, 而且结构完全相同, 可以使用同一条生产线制作"
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "521C82EE6DF82B9B"
+					item: "immersiveengineering:phenolic_resin_bucket"
+					type: "item"
+				}
+				{
+					id: "13705E64A42B79DF"
+					type: "checkmark"
+				}
 			]
-			icon: "thermal:upgrade_augment_1"
-			id: "49A04F3F89F58A31"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "4F0E5B2C319DFE0A"
-				item: "thermal:upgrade_augment_3"
-				type: "item"
-			}]
-			subtitle: "这个组件会帮到你的"
-			tasks: [{
-				id: "53F738D2BFB1CEA6"
-				title: "如果你觉得设备运行太慢..."
-				type: "checkmark"
-			}]
-			x: 8.0d
-			y: 10.0d
+			x: 12.5d
+			y: 21.5d
 		}
 		{
-			dependencies: ["5E07A1EE010AE757"]
-			id: "2B95E0E6947D013C"
+			dependencies: ["1A5E08FD7A606C72"]
+			id: "26B86633296413F5"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "月饼+西瓜(笑"
+			size: 1.5d
 			tasks: [{
-				id: "71C840F5E444303B"
-				item: "cmi:chemical_reactor"
+				id: "51307AC91FD01D9A"
+				item: "immersiveengineering:fermenter"
 				type: "item"
 			}]
-			x: 14.0d
-			y: 25.0d
+			x: 15.5d
+			y: 20.0d
+		}
+		{
+			dependencies: ["1DC8E73E842ADAD5"]
+			description: ["后期也可以用mek乙烯代替生产"]
+			icon: "thermal_extra:polyolefin_bucket"
+			id: "6444BAF372233C91"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "4CAA9808278BF1E2"
+					item: "thermal_extra:polyolefin_bucket"
+					type: "item"
+				}
+				{
+					id: "2AFC6CBC7A5D8F6A"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 22.0d
 		}
 	]
-	subtitle: ["燃油与电力, 引领时代!"]
+	subtitle: [
+		"黑色黄金, 重见天日"
+		"不鸣则已, 一鸣惊人"
+	]
 	title: "油燃而升"
 }

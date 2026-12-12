@@ -13,7 +13,11 @@
 			"q:4770fd5523e851d4"
 		]
 	}]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [{
+		dependency: "q:3b5ada1051de6f9a"
+		reveal_on_hover: 0b
+		source: "q:60111ba1f94ffbb5"
+	}]
 	quest_links: [ ]
 	quests: [
 		{
@@ -70,7 +74,7 @@
 				type: "item"
 			}]
 			title: "安山合金"
-			x: -15.5d
+			x: -17.0d
 			y: 16.5d
 		}
 		{
@@ -80,12 +84,20 @@
 			id: "06012DC3A4BBF58B"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "IRON!"
-			tasks: [{
-				id: "1796B5748C04FF37"
-				item: "tconstruct:molten_iron_bucket"
-				type: "item"
-			}]
-			x: -9.5d
+			tasks: [
+				{
+					id: "1796B5748C04FF37"
+					item: "tconstruct:molten_iron_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "58C104C557F91BB6"
+					title: "生物柴油"
+					type: "checkmark"
+				}
+			]
+			x: -12.5d
 			y: 14.0d
 		}
 		{
@@ -105,7 +117,7 @@
 				title: "制糖原料"
 				type: "item"
 			}]
-			x: -17.5d
+			x: -18.0d
 			y: 14.0d
 		}
 		{
@@ -124,7 +136,7 @@
 				title: "安山岩粉"
 				type: "item"
 			}]
-			x: -17.5d
+			x: -18.0d
 			y: 17.5d
 		}
 		{
@@ -144,7 +156,7 @@
 				title: "粗锌"
 				type: "item"
 			}]
-			x: -17.5d
+			x: -18.0d
 			y: 15.5d
 		}
 		{
@@ -159,7 +171,7 @@
 				item: "cmi:andesite_mechanism"
 				type: "item"
 			}]
-			x: -11.5d
+			x: -14.5d
 			y: 16.5d
 		}
 		{
@@ -241,7 +253,7 @@
 				}
 			]
 			title: "基础传动元件"
-			x: -13.5d
+			x: -16.0d
 			y: 15.5d
 		}
 		{
@@ -291,7 +303,7 @@
 				}
 			]
 			title: "基础工作元件"
-			x: -9.5d
+			x: -13.0d
 			y: 16.5d
 		}
 		{
@@ -315,7 +327,7 @@
 				title: "铁齿轮"
 				type: "item"
 			}]
-			x: -8.5d
+			x: -12.0d
 			y: 16.5d
 		}
 		{
@@ -334,7 +346,7 @@
 				item: "create:crushing_wheel"
 				type: "item"
 			}]
-			x: -7.5d
+			x: -11.0d
 			y: 16.5d
 		}
 		{
@@ -345,12 +357,20 @@
 			icon: "createdieselgenerators:biodiesel_bucket"
 			id: "23C01A41EBA593FC"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6A6219BAB2EE023D"
-				item: "createdieselgenerators:biodiesel_bucket"
-				type: "item"
-			}]
-			x: -11.5d
+			tasks: [
+				{
+					id: "6A6219BAB2EE023D"
+					item: "createdieselgenerators:biodiesel_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6E03A2DF1EC3C4EA"
+					title: "生物柴油"
+					type: "checkmark"
+				}
+			]
+			x: -13.5d
 			y: 13.0d
 		}
 		{
@@ -362,19 +382,28 @@
 				item: "minecraft:sugar"
 				type: "item"
 			}]
-			x: -13.5d
+			x: -14.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["0498E2991294B14D"]
+			icon: "thermal:syrup_bucket"
 			id: "649CAA93BB644BF3"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "64EBCF622DC2C48B"
-				item: "thermal:syrup_bucket"
-				type: "item"
-			}]
-			x: -15.5d
+			tasks: [
+				{
+					id: "64EBCF622DC2C48B"
+					item: "thermal:syrup_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1AF074B3D0D9F7CF"
+					title: "糖浆"
+					type: "checkmark"
+				}
+			]
+			x: -16.0d
 			y: 14.0d
 		}
 		{
@@ -400,7 +429,7 @@
 				item: "tconstruct:seared_bricks"
 				type: "item"
 			}]
-			x: -17.5d
+			x: -18.0d
 			y: 12.0d
 		}
 		{
@@ -418,6 +447,7 @@
 			size: 2.0d
 			subtitle: "杂酚油的来源"
 			tasks: [{
+				icon: "immersiveengineering:coke_oven"
 				id: "6EFA2FDE5732A407"
 				observe_type: 0
 				timer: 0L
@@ -426,7 +456,7 @@
 				type: "observation"
 			}]
 			title: "焦炉"
-			x: -15.5d
+			x: -16.0d
 			y: 12.0d
 		}
 		{
@@ -439,7 +469,7 @@
 				item: "immersiveengineering:creosote_bucket"
 				type: "item"
 			}]
-			x: -13.5d
+			x: -14.5d
 			y: 12.0d
 		}
 		{
@@ -454,26 +484,28 @@
 				item: "cmi:iron_mechanism"
 				type: "item"
 			}]
-			x: -6.5d
+			x: -10.5d
 			y: 14.0d
 		}
 		{
 			dependencies: ["6FE26470A8A3B7B1"]
+			description: ["嗯，你要先请一只烈焰人住进来"]
 			id: "6B1F2EFF4DAC1814"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "下界砖为烈焰人提供了熟悉的环境"
+			subtitle: "烈焰人永远的家"
 			tasks: [{
 				id: "05FC3E680C04077C"
 				item: "create:empty_blaze_burner"
 				type: "item"
 			}]
-			x: -3.5d
+			x: -9.0d
 			y: 14.0d
 		}
 		{
 			dependencies: ["26DFF62383774404"]
 			id: "00A42257F183E046"
 			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
 			tasks: [{
 				id: "1E67C231F9433E3D"
 				item: {
@@ -500,8 +532,8 @@
 				item: "thermal:rubberwood_planks"
 				type: "item"
 			}]
-			x: -17.5d
-			y: 21.5d
+			x: -18.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["71AB4DF031ED3CB4"]
@@ -512,8 +544,8 @@
 				item: "createdieselgenerators:basin_lid"
 				type: "item"
 			}]
-			x: -15.5d
-			y: 22.5d
+			x: -16.0d
+			y: 19.5d
 		}
 		{
 			dependencies: [
@@ -524,14 +556,22 @@
 			id: "664B44589F807708"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "好酸!"
-			tasks: [{
-				id: "1B6486A8693C7EF7"
-				item: "cmi:vinegar_bucket"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "1B6486A8693C7EF7"
+					item: "cmi:vinegar_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6182BC60851B3A10"
+					title: "醋"
+					type: "checkmark"
+				}
+			]
 			title: "醋"
-			x: -13.5d
-			y: 21.5d
+			x: -14.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["3D4750217EE8ECD1"]
@@ -545,8 +585,8 @@
 				item: "thermal:cured_rubber"
 				type: "item"
 			}]
-			x: -9.5d
-			y: 19.5d
+			x: -11.5d
+			y: 20.5d
 		}
 		{
 			dependencies: ["46858C4B5052EC0C"]
@@ -567,8 +607,8 @@
 				title: "硫粉"
 				type: "item"
 			}]
-			x: -11.5d
-			y: 18.5d
+			x: -15.0d
+			y: 20.5d
 		}
 		{
 			dependencies: ["2DDCBAC1D7AF08AE"]
@@ -589,8 +629,8 @@
 				title: "稻米"
 				type: "item"
 			}]
-			x: -15.5d
-			y: 20.5d
+			x: -15.0d
+			y: 18.5d
 		}
 		{
 			dependencies: ["5D40D5E4A4DC395D"]
@@ -608,8 +648,8 @@
 				title: "橡胶板"
 				type: "item"
 			}]
-			x: -13.5d
-			y: 19.5d
+			x: -14.0d
+			y: 21.5d
 		}
 		{
 			dependencies: ["29ACEBA79B437ADD"]
@@ -620,14 +660,13 @@
 				item: "thermal:rubber"
 				type: "item"
 			}]
-			x: -15.5d
-			y: 18.5d
+			x: -16.0d
+			y: 21.5d
 		}
 		{
 			dependencies: [
 				"43FFB9DB898EA83A"
 				"45EFA2C8267E8293"
-				"551A2E50E2232A77"
 			]
 			id: "24384207DB9668D9"
 			quest_enhance_disable_scroll_paging: false
@@ -639,8 +678,8 @@
 				item: "cmi:copper_mechanism"
 				type: "item"
 			}]
-			x: -5.5d
-			y: 19.5d
+			x: -9.5d
+			y: 20.5d
 		}
 		{
 			dependencies: ["24384207DB9668D9"]
@@ -652,7 +691,7 @@
 				item: "create:hose_pulley"
 				type: "item"
 			}]
-			x: -5.5d
+			x: -8.0d
 			y: 21.5d
 		}
 		{
@@ -664,7 +703,7 @@
 				item: "create:item_drain"
 				type: "item"
 			}]
-			x: -3.5d
+			x: -7.5d
 			y: 20.5d
 		}
 		{
@@ -676,8 +715,8 @@
 				item: "create:spout"
 				type: "item"
 			}]
-			x: -3.5d
-			y: 18.5d
+			x: -8.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["24FD90B8F1474193"]
@@ -711,7 +750,7 @@
 				title: "防腐木板"
 				type: "item"
 			}]
-			x: -11.5d
+			x: -13.5d
 			y: 11.0d
 		}
 		{
@@ -732,7 +771,7 @@
 				title: "铁粉"
 				type: "item"
 			}]
-			x: -6.5d
+			x: -10.0d
 			y: 16.5d
 		}
 		{
@@ -759,7 +798,7 @@
 				title: "工业铁锭"
 				type: "item"
 			}]
-			x: -4.5d
+			x: -8.0d
 			y: 16.5d
 		}
 		{
@@ -768,12 +807,20 @@
 			id: "4B3C8BED0FFCD6AB"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "铁粉放入搅拌机内加热"
-			tasks: [{
-				id: "3A6E3A0F98DD4389"
-				title: "熔融工业铁"
-				type: "checkmark"
-			}]
-			x: -5.5d
+			tasks: [
+				{
+					id: "675FD8F16A790D13"
+					item: "cmi:molten_industrial_iron_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "04FF19EEE2CD76D5"
+					title: "熔融工业铁"
+					type: "checkmark"
+				}
+			]
+			x: -9.0d
 			y: 16.5d
 		}
 		{
@@ -809,7 +856,7 @@
 					type: "item"
 				}
 			]
-			x: -9.5d
+			x: -12.5d
 			y: 12.0d
 		}
 		{
@@ -828,7 +875,7 @@
 				item: "cmi:mechanism_mold"
 				type: "item"
 			}]
-			x: -7.5d
+			x: -10.5d
 			y: 12.0d
 		}
 		{
@@ -860,22 +907,22 @@
 				}
 			]
 			title: "选择你的初级应力源"
-			x: -13.5d
+			x: -16.0d
 			y: 17.5d
 		}
 		{
 			dependencies: ["3B5ADA1051DE6F9A"]
 			id: "46163FE283604AC6"
-			invisible: true
 			optional: true
 			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
 			subtitle: "是的还有个Pro Max"
 			tasks: [{
 				id: "76CF67FE710507C3"
 				item: "steam_letters:advanced_spout"
 				type: "item"
 			}]
-			x: -1.5d
+			x: -6.0d
 			y: 19.5d
 		}
 		{
@@ -922,7 +969,7 @@
 				}
 			]
 			title: "更高效的石板获取!"
-			x: -1.5d
+			x: -6.0d
 			y: 17.5d
 		}
 		{
@@ -941,7 +988,7 @@
 				title: "工业铁板"
 				type: "item"
 			}]
-			x: -3.5d
+			x: -7.0d
 			y: 16.5d
 		}
 		{
@@ -989,7 +1036,7 @@
 				}
 			]
 			title: "超级大的容量!"
-			x: 0.0d
+			x: -4.5d
 			y: 15.75d
 		}
 		{
@@ -1012,8 +1059,8 @@
 				title: "防腐木建筑方块"
 				type: "checkmark"
 			}]
-			x: -9.5d
-			y: 10.0d
+			x: -11.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["28DFB902C00FCB4D"]
@@ -1040,12 +1087,14 @@
 				type: "item"
 			}]
 			title: "大型发酵储罐"
-			x: 0.0d
+			x: -4.5d
 			y: 17.25d
 		}
 		{
 			dependencies: ["6865ED5A1D93E5EA"]
+			hide_until_deps_complete: true
 			id: "7B308F2171EB91AD"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "容量更大"
 			tasks: [{
@@ -1053,26 +1102,28 @@
 				item: "steam_letters:bronze_basin"
 				type: "item"
 			}]
-			x: -8.5d
+			x: -13.0d
 			y: 15.5d
 		}
 		{
 			dependencies: ["3CB9E200952C9D9F"]
 			id: "7B40AD53E7A35CC9"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "58A26F99815597EE"
 				item: "create_enchantment_industry:mechanical_grindstone"
 				type: "item"
 			}]
+			shape: "hexagon"
 			subtitle: "小型粉碎轮说是"
 			tasks: [{
 				id: "7E896675208DA6E9"
 				item: "create_enchantment_industry:mechanical_grindstone"
 				type: "item"
 			}]
-			x: -1.5d
-			y: 21.5d
+			x: -5.5d
+			y: 20.5d
 		}
 		{
 			dependencies: ["46858C4B5052EC0C"]
@@ -1083,6 +1134,7 @@
 			]
 			icon: "minecraft:andesite"
 			id: "0427BA147EFE77D7"
+			optional: true
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
 				id: "02309DAFE27D30D0"
@@ -1093,13 +1145,6 @@
 			subtitle: "那不妨试试这个"
 			tasks: [
 				{
-					biome: "cmi:andesite_cave"
-					icon: "minecraft:andesite"
-					id: "290D91E4A1407A21"
-					title: "&b访问生物群系: 安山岩洞窟"
-					type: "biome"
-				}
-				{
 					id: "7FC6F764905ACDA1"
 					item: {
 						Count: 1
@@ -1108,10 +1153,17 @@
 					}
 					type: "item"
 				}
+				{
+					biome: "cmi:andesite_cave"
+					icon: "minecraft:andesite"
+					id: "290D91E4A1407A21"
+					title: "&b访问生物群系: 安山岩洞窟"
+					type: "biome"
+				}
 			]
 			title: "缺少安山岩?"
 			x: -19.5d
-			y: 18.5d
+			y: 15.0d
 		}
 		{
 			dependencies: ["28DFB902C00FCB4D"]
@@ -1134,7 +1186,7 @@
 				item: "ad_astra:coal_generator"
 				type: "item"
 			}]
-			x: -1.5d
+			x: -6.0d
 			y: 15.5d
 		}
 		{
@@ -1159,8 +1211,8 @@
 				item: "treetap:tap"
 				type: "item"
 			}]
-			x: -17.5d
-			y: 19.5d
+			x: -18.0d
+			y: 21.5d
 		}
 		{
 			dependencies: ["29C10567663F027F"]
@@ -1171,20 +1223,30 @@
 				item: "cmi:copper_mechanism_basement"
 				type: "item"
 			}]
-			x: -7.5d
-			y: 18.5d
+			x: -11.0d
+			y: 19.5d
 		}
 		{
-			dependencies: ["29C10567663F027F"]
+			dependencies: [
+				"29C10567663F027F"
+				"6865ED5A1D93E5EA"
+			]
 			id: "551A2E50E2232A77"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "5A3353909E273191"
+				item: "create:fluid_pipe"
+				type: "item"
+			}]
 			tasks: [{
+				count: 16L
 				id: "1932EE031FE934E8"
 				item: "create:fluid_pipe"
 				type: "item"
 			}]
-			x: -7.5d
-			y: 20.5d
+			x: -13.0d
+			y: 17.5d
 		}
 		{
 			dependencies: [
@@ -1195,34 +1257,112 @@
 			icon: "cmi:cured_rubber_bucket"
 			id: "3D4750217EE8ECD1"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "499D201D43F35028"
-				item: "cmi:cured_rubber_bucket"
-				type: "item"
-			}]
-			x: -11.5d
+			tasks: [
+				{
+					id: "499D201D43F35028"
+					item: "cmi:cured_rubber_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2FB9702E87BC3BCA"
+					title: "熔融硫化橡胶"
+					type: "checkmark"
+				}
+			]
+			x: -13.0d
 			y: 20.5d
 		}
 		{
 			dependencies: ["29ACEBA79B437ADD"]
 			description: [
-				"把桶/碗放在&6树液漏斗&r下面之后会发现只能收集&b植物胶乳&r但是取不出来, 因为这个玩意就是收集用的, 需要用其他方式把胶乳导出来. 这个时候就可以&6用浇筑口&r把液体输出出来, 等后面就可以用&b流体管道&r输出了."
+				"将桶或碗置于&6树液漏斗&r下方时, 只能收集&a植物胶乳&r而无法直接取出, 因为该部件仅承担收集功能, 流体导出必须依赖外部输出方式."
+				""
+				"在当前阶段可使用&6浇筑口&r将&a植物胶乳&r引出; 当科技推进至中后期后, 则可改用&b流体管道&r实现自动化导出与持续输送."
 				"{image:cmi:textures/images/example/shuyedaochu.png width:199 height:204 align:center fit:true}"
 			]
 			hide_dependency_lines: false
-			hide_until_deps_complete: true
+			hide_until_deps_complete: false
 			icon: "tconstruct:seared_faucet"
 			id: "4770FD5523E851D4"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "4DB87FE294FA4F66"
+				item: "tconstruct:seared_faucet"
+				type: "item"
+			}]
 			subtitle: "导出来"
 			tasks: [{
 				id: "77D93481AF36197F"
 				type: "checkmark"
 			}]
 			title: "一点冷知识"
-			x: -17.5d
-			y: 18.5d
+			x: -17.0d
+			y: 20.5d
+		}
+		{
+			dependencies: ["590FBD1F501100AE"]
+			description: [
+				"&4造成财产损失后果自负！！"
+				"{\"underlined\":true,\"color\":\"aqua\",\"clickEvent\":{\"action\":\"change_page\",\"value\":\"64E519AA358DD04C/1\"},\"text\":\"查看具体描述\"}"
+			]
+			id: "6854629CE7749BF7"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			tasks: [{
+				id: "24C1DB9EC76A682A"
+				item: "industrial_platform:fluid_pool"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["6FB78C12B3941053"]
+			description: ["可以电解水生产氧气，用于后面的&m大跃进&r大炼钢（"]
+			icon: "immersiveindustry:industrial_electrolyzer"
+			id: "7D39ACD3D41B4AB6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			subtitle: "大制氧机（吸吸吸）"
+			tasks: [{
+				id: "60E1C3B1EA8C857D"
+				title: "工业电解机"
+				type: "checkmark"
+			}]
+			title: "工业电解槽"
+			x: -2.5d
+			y: 16.5d
+		}
+		{
+			description: [
+				"将&6流体池&f方块放置在你希望放置的位置, 然后用任意石头右键, 即可展开流体池."
+				"注意: "
+				"1.流体池会自动吸附区块, 无需刻意放置在区块边角；"
+				"2.在填充液体前, 请确认该流体能在超过&610000格&f时被软管滑轮判定为&6无限&f；"
+				"2.流体池展开时, 会&6以其所在高度为顶层&f生成流体池；"
+				"3.流体池展开时会清空其所在高度及以下空间&616*16*63(深度)&f的方块(&4不产生掉落物&f), 请确认展开时该范围内没有重要设备；"
+				"4.流体池实际空间大于&610000格&f, 如果发现使用软管滑轮填充液体时不会产生新的流体源, 说明其已经符合无限条件, 无需继续填充(如果你有美学要求, 可以&6手动&f填充剩余的部分)"
+			]
+			hide_dependency_lines: true
+			id: "64E519AA358DD04C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "一键生成万格流体池(当然需要你自己填充)"
+			tasks: [{
+				id: "3F948671C7F78B31"
+				item: "industrial_platform:fluid_pool"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 21.5d
 		}
 	]
-	title: "巧械奇工"
+	subtitle: [
+		"流水潺涓, 其状千变"
+		"金石铿锵, 工造万般"
+	]
+	title: "巧械奇工(已封包 修改请确认闪电羿已同意)"
 }
