@@ -42,15 +42,19 @@ ServerEvents.tags("item", (event) => {
 		.add("cmi:glacian_sprout")
 
 	// DYE_COLOR_GROUP 遍历
-	CmiGlobal.DYE_COLOR_GROUP.forEach((colors) => {
+	CmiGlobal.DYE_COLOR_GROUP.forEach((color) => {
 		// 多彩构件
-		event.get(`forge:dyes/${colors}`)
+		event.get(`forge:dyes/${color}`)
 			.add("cmi:colorful_mechanism")
 
 		// 潜影盒
 		event.get("minecraft:shulker_boxes")
 			.add("minecraft:shulker_box")
-			.add(`minecraft:${colors}_shulker_box`)
+			.add(`minecraft:${color}_shulker_box`)
+
+		// 混凝土
+		event.get("createdieselgenerators:cement_buckets")
+			.add(`createdieselgenerators:${color}_cement_bucket`)
 	})
 
 	// mek 化学品储罐
