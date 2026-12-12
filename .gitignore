@@ -161,6 +161,7 @@ graphflow-out/*
 !config/fluidlogistics-server.toml
 !config/mbtool-common.toml
 !config/curios-common.toml
+!config/MekanismMoreMachine/general.toml
 
 # Developer tools (private, not shipped with pack)
 updater/dev/

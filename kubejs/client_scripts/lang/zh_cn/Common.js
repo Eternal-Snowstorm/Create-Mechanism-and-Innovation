@@ -80,6 +80,15 @@ ClientEvents.lang("zh_cn", (event) => {
 		event.add(`itemGroup.${Cmi.MODID}.${key}`, name)
 	}
 
+	/**
+	 * 
+	 * @param {string} key 
+	 * @param {string} name 
+	 */
+	function addEntityLang(key, name) {
+		event.add(`entity.${Cmi.MODID}.${key}`, name)
+	}
+
 	addCreativeTabLang("all", "机械动力: 构件与革新")
 	addCreativeTabLang("io_block", "构件与革新: 配置面方块(调试用)")
 	addCreativeTabLang("mechanisms", "构件与革新: 构件")
@@ -167,4 +176,6 @@ ClientEvents.lang("zh_cn", (event) => {
 	addDepositLang("vanadium", "钒")
 	addDepositLang("osmium", "锇")
 	addDepositLang("uranium", "铀")
+
+	addEntityLang("plant_bundle", "植物捆")
 })
