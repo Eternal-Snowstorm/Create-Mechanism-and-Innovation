@@ -90,3 +90,6 @@ net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen {
 net.minecraft.client.gui.screens.PauseScreen {
 }
 
+com.mrcrayfish.catalogue.client.screen.CatalogueModListScreen {
+}
+
