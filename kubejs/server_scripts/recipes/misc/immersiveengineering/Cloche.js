@@ -1,4 +1,6 @@
 ServerEvents.recipes((event) => {
+	let { thermal } = event.getRecipes()
+	MekType.Gas.of("")
 	/**
 	 * IE 园艺玻璃罩配方构造器
 	 *
@@ -81,7 +83,7 @@ ServerEvents.recipes((event) => {
 
 	/**
 	 *
-	 * @param {Internal.ItemStack_} id
+	 * @param {Internal.ItemStack_ | Special.Ingredient} id
 	 * @param {number} [count=1]
 	 * @returns 
 	 */
@@ -90,6 +92,93 @@ ServerEvents.recipes((event) => {
 			count = 1
 		}
 		return Item.of(id, count).toJson()
+	}
+
+	/**
+	 * 
+	 * @param {Special.Ingredient} output 
+	 * @param {number} [outputCount]
+	 * @returns 
+	 */
+	function PlantingRecipeBuilder(output, outputCount) {
+		this.recipe = {
+			type: "mekmm:planting",
+			itemInput: { ingredient: {} },
+			gasInput: MekType.Gas.of("mekmm:nutrient_solution"),
+			mainOutput: {
+				count: outputCount || 1,
+				item: output
+			}
+		}
+		return this
+	}
+
+	/**
+	 * 
+	 * @param {Special.Ingredient} id
+	 * @returns
+	 */
+	PlantingRecipeBuilder.prototype.item = function (id) {
+		this.recipe.itemInput.ingredient.item = id
+		return this
+	}
+
+	/**
+	 * 
+	 * @param {string} id 
+	 * @param {number} amount 
+	 * @returns 
+	 */
+	PlantingRecipeBuilder.prototype.gas = function (id, amount) {
+		this.recipe.gasInput = MekType.Gas.of(id, amount)
+		return this
+	}
+
+	/**
+	 * 
+	 * @param {number} n 
+	 * @returns 
+	 */
+	PlantingRecipeBuilder.prototype.count = function (n) {
+		this.recipe.mainOutput.count = n
+		return this
+	}
+
+	/**
+	 * 
+	 * @param {string | Special.Ingredient} id
+	 * @param {number} [chance]
+	 * @returns
+	 */
+	PlantingRecipeBuilder.prototype.secondary = function (id, chance) {
+		this.recipe.secondaryOutput = { item: id }
+		this.recipe.secondaryChance = chance || 1
+		return this
+	}
+
+	/**
+	 * 
+	 * @param {string} [id]
+	 * @returns
+	 */
+	PlantingRecipeBuilder.prototype.build = function (id) {
+		let recipe = event.custom(this.recipe)
+
+		return id? recipe.id(id): recipe
+	}
+
+	/**
+	 * IE 肥料配方
+	 *
+	 * @param {Internal.Ingredient_ | Special.Ingredient} input 肥料物品
+	 * @param {number} growthModifier 生长倍率
+	 */
+	function fertilizer(input, growthModifier) {
+		event.custom({
+			type: "immersiveengineering:fertilizer",
+			growthModifier: growthModifier,
+			input: Ingredient.of(input).toJson()
+		})
 	}
 
 	// 橡树
@@ -295,7 +384,7 @@ ServerEvents.recipes((event) => {
 		.time(20 * 20)
 		.build()
 
-	// 碧空粘液
+	// ender粘液
 	new ClocheRecipeBuilder()
 		.input("tconstruct:ender_slime_sapling")
 		.render("generic", "tconstruct:ender_slime_sapling")
@@ -369,17 +458,12 @@ ServerEvents.recipes((event) => {
 		.time(20 * 50)
 		.build()
 
-	// 草木灰肥料
-	event.custom({
-		type: "immersiveengineering:fertilizer",
-		growthModifier: 1.2,
-		input: Ingredient.of("#forge:plant_ash")
-	})
+	fertilizer("#forge:plant_ash", 1.2)
+	fertilizer("#forge:dusts/fertilizer", 2.5)
 
-	// 金坷垃
-	event.custom({
-		type: "immersiveengineering:fertilizer",
-		growthModifier: 2.5,
-		input: Ingredient.of("#forge:dusts/fertilizer")
-	})
+	new PlantingRecipeBuilder("minecraft:grass_block", 4)
+    	.item("minecraft:grass")
+    	.gas("mekanism:oxygen", 2)
+    	.secondary("minecraft:redstone", 0.95)
+    	.build("cmi:sss")
 })

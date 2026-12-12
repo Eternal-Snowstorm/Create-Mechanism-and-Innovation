@@ -14,7 +14,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	 * @param {string} name 
 	 */
 	function addPonderThermalBlockLang(key, name) {
-		event.add(`block.${Cmi.MODID}.ponder_thermal_${key}`, `§aPonder 假方块 §c[热力]§8 - §r${name}`)
+		addBlockLang(`ponder_thermal_${key}`, `§aPonder 假方块 §c[热力]§8 - §r${name}`)
 	}
 
 	/**
@@ -90,7 +90,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	 * @param {string} name 
 	 */
 	function addPonderAe2BlockLang(key, name) {
-		event.add(`block.${Cmi.MODID}.ponder_ae2_${key}`, `§aPonder 假方块 §b[AE2]§8 - §r${name}`)
+		addBlockLang(`ponder_ae2_${key}`, `§aPonder 假方块 §b[AE2]§8 - §r${name}`)
 	}
 
 	/**
