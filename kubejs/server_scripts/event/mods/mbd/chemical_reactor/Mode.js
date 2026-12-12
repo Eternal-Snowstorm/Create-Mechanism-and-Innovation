@@ -1,3 +1,4 @@
+// ignored: true
 MBDMachineEvents.onRightClick("cmi:chemical_reactor", ($) => {
 	let event = $.getEvent()
 	let { machine, item, player } = event
