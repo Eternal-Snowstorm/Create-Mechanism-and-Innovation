@@ -11,6 +11,7 @@ ClientEvents.lang("zh_cn", (event) => {
 		"brass_casing": "黄铜机器外壳",
 		"copper_casing": "铜制机器外壳",
 		"railway_casing": "列车机器外壳",
+		"shadow_steel_casing": "暗影钢机器外壳",
 		"refined_radiance_casing": "光辉石机器外壳",
 		"bronze_casing": "青铜机器外壳",
 

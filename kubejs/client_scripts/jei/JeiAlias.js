@@ -23,7 +23,7 @@ NebulaEvents.registerJeiAliases((event) => {
 		"create:brass_casing": "alias.cmi.brass_casing",
 		"create:copper_casing": "alias.cmi.copper_casing",
 		"create:railway_casing": "alias.cmi.railway_casing",
-		"create:shadow_steel_casing": "alias.cmi.railway_casing",
+		"create:shadow_steel_casing": "alias.cmi.shadow_steel_casing",
 		"create:refined_radiance_casing": "alias.cmi.refined_radiance_casing",
 		"steam_letters:bronze_casing": "alias.cmi.bronze_casing",
 
