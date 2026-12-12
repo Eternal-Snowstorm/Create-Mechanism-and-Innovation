@@ -84,9 +84,6 @@ net.minecraft.client.gui.screens.ReceivingLevelScreen {
 net.minecraft.client.gui.screens.GenericDirtMessageScreen {
 }
 
-net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen {
-}
-
-net.minecraft.client.gui.screens.PauseScreen {
+com.mrcrayfish.catalogue.client.screen.CatalogueModListScreen {
 }
 
