@@ -16,4 +16,32 @@ NebulaEvents.registerJeiAliases((event) => {
 		"alias.cmi.caustic_soda_solution.1",
 		"alias.cmi.caustic_soda_solution.2"
 	])
+
+	// 机壳 & 机器外壳
+	let castingAliases = {
+		"create:andesite_casing": "alias.cmi.andesite_casing",
+		"create:brass_casing": "alias.cmi.brass_casing",
+		"create:copper_casing": "alias.cmi.copper_casing",
+		"create:railway_casing": "alias.cmi.railway_casing",
+		"create:shadow_steel_casing": "alias.cmi.railway_casing",
+		"create:refined_radiance_casing": "alias.cmi.refined_radiance_casing",
+		"steam_letters:bronze_casing": "alias.cmi.bronze_casing",
+
+		"cmi:iron_casing": "alias.cmi.iron_casing",
+		"cmi:steel_casing": "alias.cmi.steel_casing",
+		"cmi:smart_casing": "alias.cmi.smart_casing",
+		"cmi:computing_casing": "alias.cmi.computing_casing",
+		"cmi:airtight_casing": "alias.cmi.airtight_casing",
+		"cmi:mechanium_casing": "alias.cmi.mechanium_casing",
+
+		"mekanism:steel_casing": "alias.cmi.mekanism.steel_casing"
+	}
+	Object.keys(castingAliases).forEach((item) => {
+		event.addItemAlias(item, castingAliases[item])
+	})
+
+	event.addItemAliases("thermal:machine_frame", [
+		"alias.cmi.machine_frame.1",
+		"alias.cmi.machine_frame.2"
+	])
 })
