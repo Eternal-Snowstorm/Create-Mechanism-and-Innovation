@@ -110,6 +110,12 @@
 		addIngredientToCreativeTab(event, Ingredient.of("#cmi:mechanism_parts"))
 	})
 
+	StartupEvents.modifyCreativeTab("cmi:ponder_io_block", (event) => {
+		event.addAfter("cmi:gui_block", [
+			"cmi:green_screen"
+		])
+	})
+
 	StartupEvents.modifyCreativeTab("steam_letters:basic", (event) => {
 		event.addAfter("steam_letters:bronze_whisk", [
 			"cmi:steam_steel_upgrade",
@@ -118,9 +124,8 @@
 	})
 
 	/**
-	 * 
 	 * @param {Internal.CreativeTabEvent_} event 
-	 * @param {Internal.Ingredient_[]} removeItems 
+	 * @param {Internal.Ingredient_[] | Special.Ingredient[]} removeItems 
 	 * @returns {Internal.CreativeTabEvent_}
 	 */
 	function removeItemFromCreativeTab(event, removeItems) {
@@ -133,7 +138,7 @@
 
 	/**
 	 * @param {Internal.CreativeTabEvent_} event
-	 * @param {Internal.Ingredient} ingredient
+	 * @param {Internal.Ingredient | Special.Ingredient} ingredient
 	 * @returns {Internal.CreativeTabEvent_}
 	 */
 	function addIngredientToCreativeTab(event, ingredient) {
