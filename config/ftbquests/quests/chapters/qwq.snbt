@@ -16,6 +16,354 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: [
+				"3E928FB655F26AF6"
+				"594E1703E63F6F6B"
+				"56BD14EA4B41667A"
+				"00B7469BC3E60AA8"
+			]
+			id: "655CABF98F02DFF4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1B190B34CFA03E4A"
+				item: "cmi:tier_2_rocket_nose_cone"
+				type: "item"
+			}]
+			x: -16.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"655CABF98F02DFF4"
+				"4A0F8DE9981293AF"
+				"606E74B846765B4E"
+			]
+			id: "343A5FA555F59773"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "0A309DD1F80763A9"
+				item: {
+					Count: 1
+					id: "ad_astra:tier_2_rocket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -16.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["703805312FFA828C"]
+			id: "05739591BD7B0C6A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "61AB56E1BCA4D321"
+				item: "cmi:carbon_nanotube"
+				type: "item"
+			}]
+			x: -20.0d
+			y: 7.0d
+		}
+		{
+			id: "4F043BB38EF76563"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				dimension: "cmi:dionysus"
+				icon: "cmi:radsand"
+				id: "6D29E4B56A39B574"
+				type: "dimension"
+			}]
+			title: "前往毒化洞穴"
+			x: -24.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"7D1E9640B8BA1A85"
+				"127B833166D02AC4"
+				"24AC848E2D03079C"
+				"6FCE9DCF1EA1CE80"
+			]
+			id: "21F338C67C13EEA6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "535FBBB67B92F32E"
+				item: "cmi:astronautic_mechanism"
+				type: "item"
+			}]
+			x: -22.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["05739591BD7B0C6A"]
+			id: "24AC848E2D03079C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "71650BC2A3EA11F7"
+				item: "cmi:astronautic_mechanism_basement"
+				type: "item"
+			}]
+			x: -22.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4F043BB38EF76563"]
+			id: "11DE12E0000B811A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "15FE12DDE82A396A"
+				item: "alexscaves:radrock"
+				type: "item"
+			}]
+			x: -23.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["11DE12E0000B811A"]
+			id: "6467061BB018F8DD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "302AAEFC19DEBD14"
+				item: "cmi:refined_radiation_rock"
+				type: "item"
+			}]
+			x: -23.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6467061BB018F8DD"]
+			id: "7E7DED97C0E99AA8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "58B1DD6FAFB2466F"
+				item: "cmi:acid_washed_radiation_rock"
+				type: "item"
+			}]
+			x: -23.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7E7DED97C0E99AA8"]
+			id: "57EDD6E16BE24785"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5086910141DF632C"
+				item: "cmi:dense_oxide_film"
+				type: "item"
+			}]
+			x: -23.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["57EDD6E16BE24785"]
+			id: "4D7A06823CB7B3FF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "10C985B67BD95372"
+				item: "cmi:radiation_resistant_creosote_bucket"
+				type: "item"
+			}]
+			x: -23.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"6896770FAF81E510"
+				"4D7A06823CB7B3FF"
+				"3031FDB969AE2853"
+			]
+			id: "030089078AE9DAA9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "58022B54E881C4FA"
+				item: "alexscaves:polymer_plate"
+				type: "item"
+			}]
+			x: -24.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["401AFA724F6E1941"]
+			id: "6896770FAF81E510"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2CBEDC04BAB9A996"
+				item: "cmi:radon_bucket"
+				type: "item"
+			}]
+			x: -24.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3C0C2566FA616AD0"]
+			id: "401AFA724F6E1941"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "电解出的硫酸可以返回去接着用"
+			tasks: [{
+				id: "6AF42DBA661C4839"
+				title: "氡气"
+				type: "checkmark"
+			}]
+			x: -24.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"7E7DED97C0E99AA8"
+				"11EEFFBD956F034D"
+			]
+			dependency_requirement: "one_completed"
+			id: "3C0C2566FA616AD0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "07697C2B35FBDBD6"
+				item: "alexscaves:toxic_paste"
+				type: "item"
+			}]
+			x: -24.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2D66BF8E3E968E2F"]
+			id: "3031FDB969AE2853"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "HDPE弹压扁成HDPE纸"
+			tasks: [{
+				id: "5A6690C02700CF84"
+				item: "mekanism:hdpe_sheet"
+				type: "item"
+			}]
+			x: -25.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["13F89F6E636F7C28"]
+			description: ["别看了，加压反应室早着呢"]
+			id: "2D66BF8E3E968E2F"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "脱水聚合"
+			tasks: [{
+				id: "17FDEA538B2A4C3E"
+				item: "mekanism:hdpe_pellet"
+				type: "item"
+			}]
+			x: -25.5d
+			y: 7.0d
+		}
+		{
+			id: "13F89F6E636F7C28"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "774DD0A7B0DB76EC"
+				item: "cmi:hdpe_bucket"
+				type: "item"
+			}]
+			x: -25.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"030089078AE9DAA9"
+				"567B1B2542F67326"
+				"4B2D77CDCA2E285A"
+			]
+			id: "6FCE9DCF1EA1CE80"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "43D3C93DA23CF1F6"
+				item: "cmi:nuke_cooler"
+				type: "item"
+			}]
+			x: -24.5d
+			y: 11.0d
+		}
+		{
+			id: "567B1B2542F67326"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "17FBCC9526C989FB"
+				item: "mekanism:structural_glass"
+				type: "item"
+			}]
+			title: "结构玻璃"
+			x: -26.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["4F043BB38EF76563"]
+			id: "11EEFFBD956F034D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1CC71B8C4A775A85"
+				item: "alexscaves:acid_bucket"
+				type: "item"
+			}]
+			x: -24.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0EE17C7132A44B9E"]
+			id: "703805312FFA828C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "石墨烯上结晶碳"
+			tasks: [{
+				id: "1BD33D586380973E"
+				item: "cmi:incomplete_carbon_nanotube"
+				type: "item"
+			}]
+			x: -20.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"3E2675BB50E591FC"
+				"04E08467B1A688EE"
+			]
+			id: "0EE17C7132A44B9E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3B1111129F6CC9E7"
+				item: "cmi:polymeric_carbon_solution_bucket"
+				type: "item"
+			}]
+			x: -20.0d
+			y: 4.0d
+		}
+		{
+			id: "04E08467B1A688EE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "446C7604195958A2"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:plates/carbon_polymerization_catalytic"
+					}
+				}
+				title: "碳聚合催化片"
+				type: "item"
+			}]
+			x: -19.0d
+			y: 2.5d
+		}
+		{
+			id: "3E2675BB50E591FC"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "你应该按照我说的存好了吧"
+			tasks: [{
+				id: "0DF3DB559CD5B61B"
+				item: "cmi:light_olefin_bucket"
+				type: "item"
+			}]
+			x: -21.0d
+			y: 2.5d
+		}
+		{
 			dependencies: ["23BB012D81200647"]
 			id: "04043AE54E628DB5"
 			quest_enhance_disable_scroll_paging: false
@@ -27,255 +375,357 @@
 				title: "飞向月球"
 				type: "dimension"
 			}]
-			x: 10.0d
-			y: 13.5d
+			x: -15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["04043AE54E628DB5"]
+			id: "125629D7E969C37A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "261FABAC39D78D28"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "ad_astra:moon_stones"
+					}
+				}
+				title: "Any #ad_astra:moon_stones"
+				type: "item"
+			}]
+			title: "月岩"
+			x: -15.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["125629D7E969C37A"]
+			id: "1E0681A5B94CB834"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5B88A1A3357A74D3"
+				item: "cmi:pyrolyzed_moon_rock_residue"
+				type: "item"
+			}]
+			x: -13.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1E0681A5B94CB834"]
+			id: "4810EEC7B85966FD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6F5000E8C4029BF4"
+				item: "cmi:machalite_dust"
+				type: "item"
+			}]
+			x: -13.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4810EEC7B85966FD"]
+			id: "6B86DB7C65F4D102"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1C9AFF84AF65A341"
+				item: "cmi:molten_pure_silicon_bucket"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 2.0d
+		}
+		{
+			id: "4B2D77CDCA2E285A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			subtitle: "或者你不小心打多了……"
+			tasks: [{
+				id: "46238E6973196E38"
+				item: "alexscaves:charred_remnant"
+				type: "item"
+			}]
+			x: -25.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6B86DB7C65F4D102"]
+			id: "07C965BEC0FA708F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1635D6DFD71CE7DB"
+				item: "cmi:single_crystal_silicon"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["07C965BEC0FA708F"]
+			id: "307409DB3850F61A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "绝佳材料"
+			tasks: [{
+				id: "6DC6E5451B58F4CB"
+				item: "cmi:silicon_wafer"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 4.5d
 		}
 		{
 			dependencies: [
-				"23BB012D81200647"
-				"48D05B626C971F09"
+				"307409DB3850F61A"
+				"39265079A0E3E033"
 			]
-			id: "451041F46164384F"
+			id: "6715380ADA53133D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "41F616ED374A7ABD"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:raw_materials/desh_scrap"
-					}
-				}
-				title: "粗戴斯"
+				id: "0DBBAF4C00B48B34"
+				item: "cmi:advanced_electronic_components"
 				type: "item"
 			}]
-			title: "戴斯矿"
-			x: 10.5d
-			y: 20.0d
+			x: -12.0d
+			y: 5.5d
 		}
 		{
-			dependencies: ["451041F46164384F"]
-			id: "3372957B78C3C602"
+			dependencies: ["6715380ADA53133D"]
+			id: "3E928FB655F26AF6"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "17272052C6B76A79"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:gears/desh"
-					}
-				}
-				title: "戴斯齿轮"
+				id: "526F7934A267C05A"
+				item: "mekanism:advanced_control_circuit"
 				type: "item"
 			}]
-			x: 9.5d
-			y: 19.0d
+			x: -12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6715380ADA53133D"]
+			id: "28C7E2998D416560"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "30A4D6E118036D87"
+				item: "cmi:advanced_mekanism_mechanism_basement"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"28C7E2998D416560"
+				"3E928FB655F26AF6"
+			]
+			id: "13F2E495EE3A1BB1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			tasks: [{
+				id: "1E32D6D668AAD9C9"
+				item: "cmi:advanced_mekanism_mechanism"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["685301F64408F15F"]
+			id: "00B7469BC3E60AA8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "19EA62DCA00B8187"
+				item: "ad_astra:desh_ingot"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["04043AE54E628DB5"]
+			hide_dependency_lines: true
+			id: "685301F64408F15F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "70DAB7773CEE96DD"
+				item: "ad_astra:raw_desh"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 9.0d
 		}
 		{
 			dependencies: ["05739591BD7B0C6A"]
-			id: "2BBDE106B2096B35"
+			icon: "cmi:composite_carbon_fiber_plate"
+			id: "594E1703E63F6F6B"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5661C0D9CD89AAC4"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/deposition_catalytic_alloy"
+			tasks: [
+				{
+					id: "0B3C84F20EB4D091"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:plates/incomplete_composite_carbon_fiber"
+						}
 					}
+					title: "复合碳纤板(半成品)"
+					type: "item"
 				}
-				title: "沉积催化合金"
+				{
+					id: "4A61D2A921BF5C9E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:plates/composite_carbon_fiber"
+						}
+					}
+					title: "复合碳纤板"
+					type: "item"
+				}
+			]
+			title: "复合碳纤板"
+			x: -18.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["02AB6A10686B40EF"]
+			id: "56BD14EA4B41667A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "从一级升"
+			tasks: [{
+				id: "173041A72F597315"
+				item: "cmi:tier_2_aviation_cell"
 				type: "item"
 			}]
-			x: 4.0d
-			y: 17.0d
+			x: -16.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["00B7469BC3E60AA8"]
+			description: ["其他部件同理，注意引擎是齿轮换材质"]
+			id: "4A0F8DE9981293AF"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "把一阶的钨钢板换成戴斯板"
+			tasks: [{
+				id: "3587004C15371561"
+				item: "cmi:tier_2_rocket_body"
+				type: "item"
+			}]
+			x: -14.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7C4610039C4583C2"]
+			id: "39265079A0E3E033"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "铬灌注红石"
+			tasks: [{
+				id: "0991E7906BECDEDD"
+				item: "mekanism:alloy_infused"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7E00CA2119C1CC6B"]
+			id: "606E74B846765B4E"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "氢氧燃料"
+			tasks: [{
+				id: "455D5190A37682EA"
+				item: "ad_astra:cryo_fuel_bucket"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["717EE2B8AC1B77FD"]
+			id: "351F7911A3C8FD11"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "化学灌注氢氧"
+			tasks: [{
+				id: "3B8598AF06BBFD89"
+				title: "氢氧燃料"
+				type: "checkmark"
+			}]
+			x: -11.0d
+			y: 10.5d
+		}
+		{
+			id: "717EE2B8AC1B77FD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "电解水制氢氧"
+			tasks: [{
+				id: "771B571B58F77C8C"
+				item: "minecraft:water_bucket"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["351F7911A3C8FD11"]
+			id: "7E00CA2119C1CC6B"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "气体冷凝"
+			tasks: [{
+				id: "4F08B3B1281AED3F"
+				item: "mekanism:rotary_condensentrator"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 10.5d
 		}
 		{
 			dependencies: ["05739591BD7B0C6A"]
-			id: "43CB99F70369F18A"
+			id: "6BB7BE00FA0CE93E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "1577B0138038618B"
-				item: "immersiveengineering:redstone_acid_bucket"
+				id: "4A8CE7961A432C00"
+				item: "cmi:airtight_casing"
 				type: "item"
 			}]
-			x: 4.0d
-			y: 15.0d
+			x: -20.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6BB7BE00FA0CE93E"]
+			id: "1D254EFC2CC06BD3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7D035E644244034D"
+				item: "cmi:multi_type_driller"
+				type: "item"
+			}]
+			x: -20.0d
+			y: 10.0d
 		}
 		{
 			dependencies: [
-				"43CB99F70369F18A"
-				"2BBDE106B2096B35"
+				"1E0681A5B94CB834"
+				"125629D7E969C37A"
 			]
-			id: "1AB0E1593085AEF1"
+			icon: "cmi:dirty_uranium_dust"
+			id: "72D418E96E77C816"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "496ADA2FB3A9893D"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/carbon_deposition_catalytic"
-					}
+			tasks: [
+				{
+					id: "74C85DE5BE3D31C1"
+					item: "cmi:dirty_uranium_dust"
+					type: "item"
 				}
-				title: "碳沉积催化片"
-				type: "item"
-			}]
-			x: 5.0d
-			y: 17.0d
-		}
-		{
-			dependencies: ["05739591BD7B0C6A"]
-			id: "35EC89FC469F057C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2C0577AD769743E8"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/polymerization_catalytic_alloy"
-					}
+				{
+					id: "74750E74980860D0"
+					title: "氦-3"
+					type: "checkmark"
 				}
-				title: "乙烯聚合催化合金"
-				type: "item"
-			}]
-			x: 4.0d
-			y: 13.0d
-		}
-		{
-			dependencies: [
-				"35EC89FC469F057C"
-				"43CB99F70369F18A"
 			]
-			dependency_requirement: "all_started"
-			id: "5C75D9D3F7472009"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "00FDAF45748C0CBA"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/ethylene_polymerization_catalytic"
-					}
-				}
-				title: "乙烯聚合催化片"
-				type: "item"
-			}]
-			x: 5.0d
-			y: 13.0d
-		}
-		{
-			dependencies: [
-				"1AB0E1593085AEF1"
-				"5432E940575E6290"
-			]
-			id: "6169A2A64421D9BB"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "605AD7165656C7B8"
-				item: "cmi:graphene"
-				type: "item"
-			}]
-			x: 6.5d
-			y: 15.0d
-		}
-		{
-			dependencies: ["5C75D9D3F7472009"]
-			id: "5432E940575E6290"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1260AA343D3F725D"
-				item: "cmi:hdpe_bucket"
-				type: "item"
-			}]
-			x: 5.0d
-			y: 15.0d
-		}
-		{
-			dependencies: [
-				"5432E940575E6290"
-				"6169A2A64421D9BB"
-			]
-			id: "5566BF3B860DDCBB"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3F2412B10430ED1D"
-				item: "cmi:carbon_nanotube"
-				type: "item"
-			}]
-			x: 7.5d
-			y: 13.0d
-		}
-		{
-			dependencies: [
-				"5566BF3B860DDCBB"
-				"6169A2A64421D9BB"
-			]
-			id: "6A630EADC355A1C9"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "34E85D394709E4E2"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/composite_carbon_fiber"
-					}
-				}
-				title: "复合碳纤维"
-				type: "item"
-			}]
-			x: 7.5d
-			y: 17.0d
-		}
-		{
-			dependencies: [
-				"6A630EADC355A1C9"
-				"3372957B78C3C602"
-			]
-			id: "655CABF98F02DFF4"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1B190B34CFA03E4A"
-				item: "cmi:tier_2_rocket_nose_cone"
-				type: "item"
-			}]
-			x: 8.5d
-			y: 18.0d
-		}
-		{
-			dependencies: [
-				"6A630EADC355A1C9"
-				"655CABF98F02DFF4"
-				"3372957B78C3C602"
-			]
-			id: "343A5FA555F59773"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0A309DD1F80763A9"
-				item: {
-					Count: 1
-					id: "ad_astra:tier_2_rocket"
-					tag: { }
-				}
-				type: "item"
-			}]
-			x: 9.5d
-			y: 17.0d
-		}
-		{
-			id: "05739591BD7B0C6A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "61AB56E1BCA4D321"
-				item: "cmi:carbon_nanotube"
-				type: "item"
-			}]
-			x: 2.0d
-			y: 15.0d
+			title: "副产物"
+			x: -14.25d
+			y: 4.5d
 		}
 		{
 			dependencies: ["343A5FA555F59773"]
@@ -288,203 +738,8 @@
 				type: "dimension"
 			}]
 			title: "去火星"
-			x: 10.5d
-			y: 16.0d
-		}
-		{
-			id: "2615C27EDCC30B9A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4F08F3A90856E892"
-				title: "宇航构件"
-				type: "checkmark"
-			}]
-			x: 17.5d
-			y: 4.5d
-		}
-		{
-			id: "788351F966D83B59"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6141CD0372BCB603"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/titanium"
-					}
-				}
-				title: "钛板"
-				type: "item"
-			}]
-			x: 12.5d
-			y: 12.0d
-		}
-		{
-			dependencies: ["2615C27EDCC30B9A"]
-			id: "4F043BB38EF76563"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				dimension: "cmi:dionysus"
-				icon: "cmi:radsand"
-				id: "6D29E4B56A39B574"
-				type: "dimension"
-			}]
-			title: "前往毒化洞穴"
-			x: 17.5d
-			y: 6.0d
-		}
-		{
-			dependencies: ["4F043BB38EF76563"]
-			id: "5E1BF5A5FC61B4D5"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "74F6D06434C9A77B"
-				item: "cmi:acid_washed_radiation_rock"
-				type: "item"
-			}]
-			x: 19.5d
-			y: 6.0d
-		}
-		{
-			dependencies: ["5E1BF5A5FC61B4D5"]
-			dependency_requirement: "all_started"
-			id: "2EE0465E4B68E85D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5F0FD6C7B032A871"
-				item: "cmi:dense_oxide_film"
-				type: "item"
-			}]
-			x: 18.5d
-			y: 7.0d
-		}
-		{
-			dependencies: ["2EE0465E4B68E85D"]
-			id: "087B07AA82BFCBB4"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "13C14512C160D267"
-				item: "cmi:radiation_resistant_creosote_bucket"
-				type: "item"
-			}]
-			x: 17.5d
-			y: 8.0d
-		}
-		{
-			dependencies: ["4F043BB38EF76563"]
-			id: "612F259F5245709D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "454A00E01BB5B9BC"
-				item: "cmi:radon_bucket"
-				type: "item"
-			}]
-			x: 15.5d
-			y: 6.0d
-		}
-		{
-			id: "3966044FCFB2326F"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "101FAF3D49BA4C63"
-				item: "mekanism:hdpe_sheet"
-				type: "item"
-			}]
-			x: 16.5d
-			y: 7.0d
-		}
-		{
-			dependencies: [
-				"3966044FCFB2326F"
-				"087B07AA82BFCBB4"
-				"612F259F5245709D"
-			]
-			id: "1829DA3B068BA2EF"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6CB571AF652190E6"
-				item: "alexscaves:polymer_plate"
-				type: "item"
-			}]
-			x: 15.5d
-			y: 8.0d
-		}
-		{
-			id: "2460C7F2AB59A46C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "69C84BDAF6B5547B"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/platinum"
-					}
-				}
-				title: "铂板"
-				type: "item"
-			}]
-			x: 15.5d
-			y: 10.0d
-		}
-		{
-			id: "6313F0AD3957DB40"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4624A7FD2587497A"
-				item: "mekanism:structural_glass"
-				type: "item"
-			}]
-			x: 13.5d
-			y: 8.0d
-		}
-		{
-			dependencies: [
-				"6313F0AD3957DB40"
-				"1829DA3B068BA2EF"
-				"2460C7F2AB59A46C"
-			]
-			id: "0CA49B6F58CB56A8"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "33B1B562E12B9DD2"
-				item: "cmi:nuke_cooler"
-				type: "item"
-			}]
-			x: 14.5d
-			y: 9.0d
-		}
-		{
-			dependencies: [
-				"788351F966D83B59"
-				"0CA49B6F58CB56A8"
-				"7D1E9640B8BA1A85"
-				"127B833166D02AC4"
-				"24AC848E2D03079C"
-			]
-			id: "21F338C67C13EEA6"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tasks: [{
-				id: "535FBBB67B92F32E"
-				item: "cmi:astronautic_mechanism"
-				type: "item"
-			}]
-			x: 12.5d
-			y: 10.5d
-		}
-		{
-			id: "24AC848E2D03079C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "71650BC2A3EA11F7"
-				item: "cmi:astronautic_mechanism_basement"
-				type: "item"
-			}]
-			x: 14.0d
-			y: 10.5d
+			x: -16.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["33533B799F568121"]
@@ -502,32 +757,15 @@
 				title: "粗紫金"
 				type: "item"
 			}]
-			x: 11.5d
-			y: 15.0d
-		}
-		{
-			dependencies: ["46F4F84BB04C71A1"]
-			id: "6B5E46339945875C"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5E6D3CD81FE8CFA5"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:gears/ostrum"
-					}
-				}
-				title: "紫金齿轮"
-				type: "item"
-			}]
-			x: 12.5d
-			y: 14.0d
+			x: -16.0d
+			y: 13.0d
 		}
 		{
 			dependencies: [
-				"6B5E46339945875C"
 				"43CB5192028841E2"
+				"1ADF5B3B47735CBB"
+				"46F4F84BB04C71A1"
+				"164C305F0ECC62B7"
 				"21F338C67C13EEA6"
 			]
 			id: "7EAB6F58617EE457"
@@ -537,15 +775,11 @@
 				item: "cmi:tier_3_rocket_nose_cone"
 				type: "item"
 			}]
-			x: 13.5d
-			y: 13.0d
+			x: -16.0d
+			y: 14.5d
 		}
 		{
-			dependencies: [
-				"68AA1D3AEE5C5D85"
-				"5405D200DB82E10F"
-				"4F7DE034F5074193"
-			]
+			dependencies: ["1596BF337F60C2B6"]
 			id: "43CB5192028841E2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -554,43 +788,14 @@
 					Count: 1
 					id: "itemfilters:tag"
 					tag: {
-						value: "forge:plates/energized_superconductive"
+						value: "forge:plates/superconducting_mercury"
 					}
 				}
 				title: "超导汞板"
 				type: "item"
 			}]
-			x: 14.5d
-			y: 14.0d
-		}
-		{
-			id: "68AA1D3AEE5C5D85"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "21C905F003A19486"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/silver"
-					}
-				}
-				title: "银锭"
-				type: "item"
-			}]
-			x: 13.5d
-			y: 15.0d
-		}
-		{
-			id: "5405D200DB82E10F"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6A40332D13D5BDF6"
-				title: "埃忒恩"
-				type: "checkmark"
-			}]
-			x: 14.5d
-			y: 15.0d
+			x: -17.5d
+			y: 13.5d
 		}
 		{
 			dependencies: [
@@ -604,11 +809,11 @@
 				title: "过热汞混合物"
 				type: "checkmark"
 			}]
-			x: 15.5d
-			y: 15.0d
+			x: -18.5d
+			y: 12.5d
 		}
 		{
-			dependencies: ["189DED1514956FD0"]
+			dependencies: ["49427120EECE4F91"]
 			id: "6436CF8A91EF82E4"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -616,20 +821,21 @@
 				title: "钛氧化物"
 				type: "checkmark"
 			}]
-			x: 16.5d
-			y: 16.0d
+			x: -19.0d
+			y: 11.5d
 		}
 		{
 			dependencies: ["1DBB35C599830495"]
 			id: "51C563B7A1830C11"
 			quest_enhance_disable_scroll_paging: false
+			subtitle: "加入蒸汽与硫酸加压反应"
 			tasks: [{
 				id: "4BDC80C891B662D0"
 				title: "汞混合物"
 				type: "checkmark"
 			}]
-			x: 14.5d
-			y: 16.0d
+			x: -18.0d
+			y: 11.5d
 		}
 		{
 			id: "1DBB35C599830495"
@@ -646,24 +852,18 @@
 				title: "朱砂粉"
 				type: "item"
 			}]
-			x: 13.5d
-			y: 17.0d
+			x: -18.0d
+			y: 10.5d
 		}
 		{
-			id: "189DED1514956FD0"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "26FAF9B5178AB0FE"
-				item: "cmi:raw_titanium_mixture"
-				type: "item"
-			}]
-			x: 17.5d
-			y: 17.0d
-		}
-		{
-			dependencies: ["7EAB6F58617EE457"]
+			dependencies: [
+				"7EAB6F58617EE457"
+				"62C9B80B8FD1ACC0"
+			]
 			id: "4A652B18C3006852"
 			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.5d
 			tasks: [{
 				id: "4C396590FF0A2AF2"
 				item: {
@@ -673,97 +873,91 @@
 				}
 				type: "item"
 			}]
-			x: 14.5d
-			y: 12.0d
+			x: -16.0d
+			y: 17.0d
 		}
 		{
-			dependencies: ["4A652B18C3006852"]
-			icon: "ad_astra:venus_sandstone"
-			id: "6382BAA7ABE5B343"
+			dependencies: ["4A60BC36F4F4D0D6"]
+			id: "62C9B80B8FD1ACC0"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				dimension: "ad_astra:venus"
-				id: "107B4DCAB6CAC7CB"
-				type: "dimension"
+				id: "6CCAE6EB7F03C0E0"
+				item: "cmi:methane_fuel_bucket"
+				type: "item"
 			}]
-			title: "前往金星"
-			x: 15.5d
-			y: 11.0d
+			x: -18.0d
+			y: 17.0d
 		}
 		{
-			dependencies: ["6382BAA7ABE5B343"]
-			id: "1D03C94CC9A9C137"
+			dependencies: ["5A656CD0C768669D"]
+			id: "4A60BC36F4F4D0D6"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "可御风雪()()()"
+			tasks: [{
+				id: "5F17E807F4309E06"
+				item: "cmi:flammable_ice"
+				type: "item"
+			}]
+			x: -19.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["0A67D1D24A699FB8"]
+			id: "5A656CD0C768669D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "18ABB10742829A44"
+				id: "16662067DB8ACFF7"
+				title: "甲烷"
+				type: "checkmark"
+			}]
+			x: -20.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["1D254EFC2CC06BD3"]
+			id: "0A67D1D24A699FB8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B456B1C84E94D35"
+				title: "天然气"
+				type: "checkmark"
+			}]
+			x: -20.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["4F7DE034F5074193"]
+			id: "1596BF337F60C2B6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "125D1CDBAC053029"
 				item: {
 					Count: 1
 					id: "itemfilters:tag"
 					tag: {
-						value: "forge:raw_materials/calorite_scrap"
+						value: "forge:ingots/superconducting_mercury"
 					}
 				}
-				title: "粗耐热金属"
+				title: "超导汞锭"
 				type: "item"
 			}]
-			x: 16.5d
-			y: 12.0d
+			x: -18.5d
+			y: 13.5d
 		}
 		{
-			dependencies: ["1D03C94CC9A9C137"]
-			id: "57325DC82B6F97D9"
+			dependencies: ["02AB6A10686B40EF"]
+			id: "1ADF5B3B47735CBB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "1C0E306C1FB14932"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:gears/calorite"
-					}
-				}
-				title: "耐热金属齿轮"
+				id: "79D2DC68A62B0D4A"
+				item: "cmi:tier_3_aviation_cell"
 				type: "item"
 			}]
-			x: 17.5d
-			y: 13.0d
+			x: -17.5d
+			y: 15.5d
 		}
 		{
-			dependencies: [
-				"5B379FCA47BBA906"
-				"57325DC82B6F97D9"
-			]
-			id: "2196A9F024125DA2"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "55E05EE32CF416C3"
-				item: "cmi:tier_4_rocket_nose_cone"
-				type: "item"
-			}]
-			x: 18.5d
-			y: 14.0d
-		}
-		{
-			dependencies: ["2196A9F024125DA2"]
-			id: "009FE818E41A1F79"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "792B2BEAD2AFE438"
-				item: {
-					Count: 1
-					id: "ad_astra:tier_4_rocket"
-					tag: { }
-				}
-				type: "item"
-			}]
-			x: 19.5d
-			y: 13.0d
-		}
-		{
-			dependencies: [
-				"43CB5192028841E2"
-				"0CF0C39C487553C8"
-			]
+			dependencies: ["10ADD5AABC1A7C15"]
 			id: "5B379FCA47BBA906"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -778,1406 +972,14 @@
 				title: "复合磁导板"
 				type: "item"
 			}]
-			x: 18.5d
-			y: 15.0d
-		}
-		{
-			dependencies: ["0A4806A898DB9678"]
-			icon: "cmi:composite_magnetic_fluid_bucket"
-			id: "0CF0C39C487553C8"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "08DFC873B10DA3FE"
-				title: "复合磁流体"
-				type: "checkmark"
-			}]
-			x: 18.5d
-			y: 19.0d
-		}
-		{
-			dependencies: [
-				"1D8C7B03829872D2"
-				"77E2B281E3510520"
-			]
-			icon: "cmi:ferrouslime_bucket"
-			id: "0A4806A898DB9678"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6F296577D49381B0"
-				title: "富铁粘液"
-				type: "checkmark"
-			}]
-			x: 18.5d
-			y: 21.0d
-		}
-		{
-			dependencies: ["1B1BA96CC03635CC"]
-			id: "77E2B281E3510520"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5F8344D1CE8271DC"
-				item: "cmi:enriched_germanium_iron_mixture"
-				type: "item"
-			}]
-			x: 16.5d
-			y: 19.0d
-		}
-		{
-			dependencies: [
-				"137F8459EE2340E9"
-				"1B1BA96CC03635CC"
-			]
-			icon: "cmi:molten_neodymium_mixture_bucket"
-			id: "1D8C7B03829872D2"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7925CF5CF17206AF"
-				title: "熔融钕混合物"
-				type: "checkmark"
-			}]
-			x: 18.5d
-			y: 24.0d
-		}
-		{
-			dependencies: [
-				"67DBF4C287A8CAC5"
-				"23F952854442E118"
-			]
-			description: ["会产出磁性沉淀，用于钕混合物的生产，可做循环"]
-			id: "1B1BA96CC03635CC"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0D43793252A82BE5"
-				item: "cmi:germanium_mixture"
-				type: "item"
-			}]
-			title: "锗混合物和锗溶液"
-			x: 13.5d
-			y: 19.0d
-		}
-		{
-			dependencies: ["33533B799F568121"]
-			id: "7DDDF5B35D61E893"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7F2D7BBFB6DC74AD"
-				item: "ad_astra:mars_sand"
-				type: "item"
-			}]
-			x: 11.5d
-			y: 17.0d
-		}
-		{
-			dependencies: ["7DDDF5B35D61E893"]
-			id: "23F952854442E118"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7F75C5FD4B33EB2E"
-				item: "cmi:ionized_red_dust"
-				type: "item"
-			}]
-			x: 12.5d
-			y: 18.0d
-		}
-		{
-			dependencies: ["47399F6720BDE1B9"]
-			id: "67DBF4C287A8CAC5"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3BF7F955813ADECD"
-				item: "cmi:magnetic_source"
-				type: "item"
-			}]
-			x: 14.5d
-			y: 20.0d
-		}
-		{
-			dependencies: ["4A652B18C3006852"]
-			hide_dependency_lines: true
-			id: "23C9895FFC3824A3"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				dimension: "cmi:hephaestus"
-				icon: "alexscaves:galena"
-				id: "6672573DEAE7AF20"
-				type: "dimension"
-			}]
-			title: "前往磁化洞穴"
-			x: 16.5d
-			y: 22.0d
-		}
-		{
-			dependencies: ["23C9895FFC3824A3"]
-			id: "137F8459EE2340E9"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [
-				{
-					id: "012320B21DF1A1F9"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:ingots/azure_neodymium"
-						}
-					}
-					title: "青钕锭"
-					type: "item"
-				}
-				{
-					id: "62B4EE2E3F2B4544"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:ingots/scarlet_neodymium"
-						}
-					}
-					title: "赤钕锭"
-					type: "item"
-				}
-			]
-			title: "青钕和赤钕"
-			x: 17.5d
-			y: 23.0d
-		}
-		{
-			dependencies: ["23C9895FFC3824A3"]
-			id: "47399F6720BDE1B9"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "136E72280F76D370"
-				item: "alexscaves:galena"
-				type: "item"
-			}]
-			x: 15.5d
-			y: 21.0d
-		}
-		{
-			dependencies: ["4F043BB38EF76563"]
-			id: "11DE12E0000B811A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "15FE12DDE82A396A"
-				item: "alexscaves:radrock"
-				type: "item"
-			}]
-			x: -15.0d
-			y: -5.5d
-		}
-		{
-			dependencies: ["11DE12E0000B811A"]
-			id: "6467061BB018F8DD"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "302AAEFC19DEBD14"
-				item: "cmi:refined_radiation_rock"
-				type: "item"
-			}]
-			x: -15.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["6467061BB018F8DD"]
-			id: "7E7DED97C0E99AA8"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "58B1DD6FAFB2466F"
-				item: "cmi:acid_washed_radiation_rock"
-				type: "item"
-			}]
-			x: -15.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["7E7DED97C0E99AA8"]
-			id: "57EDD6E16BE24785"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5086910141DF632C"
-				item: "cmi:dense_oxide_film"
-				type: "item"
-			}]
-			x: -15.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["57EDD6E16BE24785"]
-			id: "4D7A06823CB7B3FF"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "10C985B67BD95372"
-				item: "cmi:radiation_resistant_creosote_bucket"
-				type: "item"
-			}]
-			x: -15.0d
-			y: 2.5d
-		}
-		{
-			dependencies: [
-				"6896770FAF81E510"
-				"4D7A06823CB7B3FF"
-				"3031FDB969AE2853"
-			]
-			id: "030089078AE9DAA9"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "58022B54E881C4FA"
-				item: "alexscaves:polymer_plate"
-				type: "item"
-			}]
-			x: -16.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["401AFA724F6E1941"]
-			id: "6896770FAF81E510"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2CBEDC04BAB9A996"
-				item: "cmi:radon_bucket"
-				type: "item"
-			}]
-			x: -16.5d
-			y: 1.5d
-		}
-		{
-			dependencies: ["3C0C2566FA616AD0"]
-			id: "401AFA724F6E1941"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "电解出的硫酸可以返回去接着用"
-			tasks: [{
-				id: "6AF42DBA661C4839"
-				title: "氡气"
-				type: "checkmark"
-			}]
-			x: -16.5d
-			y: -0.5d
-		}
-		{
-			dependencies: ["030089078AE9DAA9"]
-			id: "45AE2247A09311D3"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "703E5ABC2947E77A"
-				item: "cmi:nuclear_mechanism_basement"
-				type: "item"
-			}]
-			x: -16.5d
-			y: 5.5d
-		}
-		{
-			dependencies: [
-				"45AE2247A09311D3"
-				"64476D37737B122E"
-				"6FCE9DCF1EA1CE80"
-				"4428A348F7867D33"
-				"0A14A7A0B46FFE35"
-			]
-			id: "537C347E82CB1796"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5BD3ED89C0ACAECD"
-				item: "cmi:nuclear_mechanism"
-				type: "item"
-			}]
-			x: -13.5d
-			y: 6.5d
-		}
-		{
-			dependencies: [
-				"7E7DED97C0E99AA8"
-				"11EEFFBD956F034D"
-			]
-			dependency_requirement: "one_completed"
-			id: "3C0C2566FA616AD0"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "07697C2B35FBDBD6"
-				item: "alexscaves:toxic_paste"
-				type: "item"
-			}]
-			x: -16.5d
-			y: -2.5d
-		}
-		{
-			dependencies: ["2D66BF8E3E968E2F"]
-			id: "3031FDB969AE2853"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "HDPE弹压扁成HDPE纸"
-			tasks: [{
-				id: "5A6690C02700CF84"
-				item: "mekanism:hdpe_sheet"
-				type: "item"
-			}]
-			x: -18.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["13F89F6E636F7C28"]
-			id: "2D66BF8E3E968E2F"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "脱水聚合"
-			tasks: [{
-				id: "17FDEA538B2A4C3E"
-				item: "mekanism:hdpe_pellet"
-				type: "item"
-			}]
-			x: -18.0d
-			y: 0.5d
-		}
-		{
-			dependencies: ["2C84B58D66AC2326"]
-			id: "13F89F6E636F7C28"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "774DD0A7B0DB76EC"
-				item: "cmi:hdpe_bucket"
-				type: "item"
-			}]
-			x: -18.0d
-			y: -1.5d
-		}
-		{
-			dependencies: [
-				"360A7CA1881350DC"
-				"175B917FEB22CA42"
-			]
-			id: "2C84B58D66AC2326"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "催化剂来"
-			tasks: [{
-				id: "04E019252FCC2A8A"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/ethylene_polymerization_catalytic"
-					}
-				}
-				title: "乙烯聚合催化板"
-				type: "item"
-			}]
-			x: -18.0d
-			y: -3.5d
-		}
-		{
-			id: "360A7CA1881350DC"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "19E39573B422E605"
-				item: "mekanism:ethene_bucket"
-				type: "item"
-			}]
-			x: -18.0d
-			y: -5.5d
-		}
-		{
-			id: "175B917FEB22CA42"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "钒铬合金"
-			tasks: [{
-				id: "41B5970951758E0E"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/polymerization_catalytic_alloy"
-					}
-				}
-				title: "聚合催化合金"
-				type: "item"
-			}]
-			x: -19.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["54638CF2354C7330"]
-			id: "64476D37737B122E"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1AC1BC327147A449"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/composite_tungsten_steel"
-					}
-				}
-				title: "复合钨钢板"
-				type: "item"
-			}]
-			x: -9.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["07EC39C138655E73"]
-			id: "54638CF2354C7330"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "66140E1ADC7DB22D"
-				item: "mekanism:combiner"
-				type: "item"
-			}]
-			x: -9.5d
-			y: 2.5d
-		}
-		{
-			dependencies: ["4851D38A91320A9D"]
-			id: "07EC39C138655E73"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "钨钢合金但是没有钨钢"
-			tasks: [{
-				id: "2CCA2E704A9C7DDB"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/incomplete_tungsten_steel"
-					}
-				}
-				title: "复合钨钢板(半成品)"
-				type: "item"
-			}]
-			x: -9.5d
-			y: 0.5d
-		}
-		{
-			dependencies: ["7ADC98F0556213C8"]
-			id: "4851D38A91320A9D"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "压板冲网"
-			tasks: [{
-				id: "6BC796F7BB0261B9"
-				item: "cmi:titanium_alloy_mesh"
-				type: "item"
-			}]
-			x: -9.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["4F136F35F4CB811D"]
-			id: "713BA5FA6060E50D"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "铬钛合金"
-			tasks: [{
-				id: "059517D4A6D2CB76"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/titanium_alloy"
-					}
-				}
-				title: "钛合金锭"
-				type: "item"
-			}]
-			x: -9.5d
-			y: -5.5d
-		}
-		{
-			dependencies: ["713BA5FA6060E50D"]
-			id: "7ADC98F0556213C8"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "1474E19BDD383700"
-				item: "cmi:unpack_mold"
-				type: "item"
-			}]
-			subtitle: "送你个模具"
-			tasks: [{
-				id: "4FFAE6D76F9AA321"
-				item: "thermal:machine_press"
-				type: "item"
-			}]
-			x: -9.5d
-			y: -3.5d
-		}
-		{
-			id: "4F136F35F4CB811D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "687671C72A43CDEC"
-				item: "thermal:machine_smelter"
-				type: "item"
-			}]
-			x: -9.5d
-			y: -7.5d
-		}
-		{
-			dependencies: [
-				"030089078AE9DAA9"
-				"2FBF31F9D2D118CA"
-				"567B1B2542F67326"
-			]
-			id: "6FCE9DCF1EA1CE80"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "43D3C93DA23CF1F6"
-				item: "cmi:nuke_cooler"
-				type: "item"
-			}]
-			x: -13.5d
-			y: 4.5d
-		}
-		{
-			id: "2FBF31F9D2D118CA"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "47858E458D2CFD4E"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:plates/platinum"
-					}
-				}
-				title: "铂板"
-				type: "item"
-			}]
-			x: -13.5d
-			y: 0.5d
-		}
-		{
-			id: "567B1B2542F67326"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "如果你有焦化残骸可以不准备这些（笑"
-			tasks: [
-				{
-					id: "375EC87DD16BCD78"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "forge:plates/stainless_steel"
-						}
-					}
-					title: "不锈钢板"
-					type: "item"
-				}
-				{
-					id: "17FBCC9526C989FB"
-					item: "mekanism:structural_glass"
-					type: "item"
-				}
-			]
-			title: "外壳材料"
-			x: -13.5d
-			y: 2.5d
-		}
-		{
-			dependencies: [
-				"50658022FC517BF2"
-				"4183289A7D393C92"
-			]
-			id: "4428A348F7867D33"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "小型核弹（"
-			tasks: [{
-				id: "113445CEF913C9A1"
-				item: "alexscaves:fissile_core"
-				type: "item"
-			}]
-			x: -12.5d
-			y: 4.5d
-		}
-		{
-			id: "50658022FC517BF2"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "做反应堆怎么可能少了这个"
-			tasks: [{
-				id: "348288B33CEFA150"
-				item: "alexscaves:cinder_brick"
-				type: "item"
-			}]
-			x: -12.5d
-			y: 2.5d
-		}
-		{
-			dependencies: ["60864B3869EABDCD"]
-			id: "4183289A7D393C92"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "能量巨大の饼"
-			tasks: [{
-				id: "18C5A9F89D4A04F3"
-				item: "mekanism:yellow_cake_uranium"
-				type: "item"
-			}]
-			x: -11.5d
-			y: 2.5d
-		}
-		{
-			dependencies: ["27F49A68F6BC6BE9"]
-			id: "0E9BA1D33B8DDED0"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7CAB128507F31208"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:ingots/uranium"
-					}
-				}
-				title: "铀锭"
-				type: "item"
-			}]
-			x: -11.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["01DCA4DFF49F84BF"]
-			id: "27F49A68F6BC6BE9"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "26310747F324201F"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/uranium"
-					}
-				}
-				title: "铀粉"
-				type: "item"
-			}]
-			x: -11.5d
-			y: -3.5d
-		}
-		{
-			id: "01DCA4DFF49F84BF"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "64B8976283350796"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:raw_materials/uranium"
-					}
-				}
-				title: "粗铀"
-				type: "item"
-			}]
-			x: -10.5d
-			y: -3.5d
-		}
-		{
-			dependencies: ["7291072497D94B27"]
-			id: "2744554494246ADF"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3DF7512E41BEB814"
-				title: "裂变铀化合物"
-				type: "checkmark"
-			}]
-			x: -12.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["5FBF91B742546954"]
-			id: "46BD3A69698EFE37"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2C2BED7D6F395675"
-				title: "六氟化铀"
-				type: "checkmark"
-			}]
-			x: -12.5d
-			y: -5.5d
-		}
-		{
-			dependencies: [
-				"0E9BA1D33B8DDED0"
-				"2744554494246ADF"
-			]
-			id: "60864B3869EABDCD"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "536D87EF9BA0556A"
-				item: "mekanism:chemical_injection_chamber"
-				type: "item"
-			}]
-			x: -11.5d
-			y: 0.5d
-		}
-		{
-			dependencies: ["46BD3A69698EFE37"]
-			id: "7291072497D94B27"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "23F0BD4DE04D18DD"
-				item: "mekanism:isotopic_centrifuge"
-				type: "item"
-			}]
-			x: -12.5d
-			y: -3.5d
-		}
-		{
-			dependencies: [
-				"4C1FA6DA1495431D"
-				"37939B26ED5168EE"
-			]
-			id: "5FBF91B742546954"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "气体(化学品)形态的化学反应炉"
-			tasks: [{
-				id: "78D4F4799B57A1D9"
-				item: "mekanism:chemical_infuser"
-				type: "item"
-			}]
-			x: -12.5d
-			y: -7.5d
-		}
-		{
-			dependencies: ["70E941EDB9D8FA89"]
-			id: "75ECF492431B4D26"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "53573E85635844A9"
-				item: "mekanism:chemical_dissolution_chamber"
-				type: "item"
-			}]
-			x: -15.0d
-			y: -7.5d
-		}
-		{
-			dependencies: ["27F49A68F6BC6BE9"]
-			id: "78FA1F92D10CEFBA"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2E182B7F0AC061F4"
-				item: "mekanism:chemical_oxidizer"
-				type: "item"
-			}]
-			x: -11.5d
-			y: -5.5d
-		}
-		{
-			dependencies: ["78FA1F92D10CEFBA"]
-			id: "4C1FA6DA1495431D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0FD530DE71528D1C"
-				title: "氧化铀"
-				type: "checkmark"
-			}]
-			x: -11.5d
-			y: -7.5d
-		}
-		{
-			id: "70E941EDB9D8FA89"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6CCB60EFF0A8D626"
-				item: "mekanism:fluorite_gem"
-				type: "item"
-			}]
-			x: -16.0d
-			y: -7.5d
-		}
-		{
-			dependencies: ["75ECF492431B4D26"]
-			id: "37939B26ED5168EE"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "HF"
-			tasks: [{
-				id: "1C19ABD7C9546807"
-				title: "氢氟酸"
-				type: "checkmark"
-			}]
-			x: -14.0d
-			y: -7.5d
-		}
-		{
-			dependencies: [
-				"7F1E02C355D68B35"
-				"206C5A33A45DCDFF"
-				"20D63EFE37365EA1"
-			]
-			id: "0A14A7A0B46FFE35"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4DFA563D2F8D5A72"
-				item: "cmi:quantum_mechanism_part"
-				type: "item"
-			}]
-			x: -3.5d
-			y: 6.5d
-		}
-		{
-			dependencies: ["6F92842CC72BBD8D"]
-			id: "7F1E02C355D68B35"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "ECO冷却"
-			tasks: [{
-				id: "532C2BB360C620FE"
-				item: "neoecoae:cryotheum_solution_bucket"
-				type: "item"
-			}]
-			x: -1.5d
-			y: 5.5d
-		}
-		{
-			dependencies: ["2990B1AABB1E9362"]
-			id: "6F92842CC72BBD8D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "45ED679092B27F83"
-				item: "cmi:glacious_cryotheum_bucket"
-				type: "item"
-			}]
-			x: 0.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["750D9E26266B36F1"]
-			id: "2990B1AABB1E9362"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5AF27D50B3D61330"
-				item: "neoecoae:cryotheum_crystal"
-				type: "item"
-			}]
-			x: 2.5d
-			y: 3.5d
-		}
-		{
-			dependencies: ["32A458586B5D65AD"]
-			id: "206C5A33A45DCDFF"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "冶金灌注机灌注奇点"
-			tasks: [{
-				id: "210AE9745C3392FC"
-				item: "extendedae_plus:oblivion_singularity"
-				type: "item"
-			}]
-			x: -7.0d
-			y: 4.5d
-		}
-		{
-			dependencies: [
-				"3F520EACA8C1EA15"
-				"6D43C2AD6A72A836"
-			]
-			id: "20D63EFE37365EA1"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5482CC4B394DDD3F"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:alloys/entro"
-					}
-				}
-				title: "恩特罗合金锭"
-				type: "item"
-			}]
-			x: -3.5d
-			y: 4.5d
-		}
-		{
-			dependencies: ["222D3BF90DB06F59"]
-			id: "32A458586B5D65AD"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "虚空粉灌注锇"
-			tasks: [{
-				id: "58263FD0AD11C743"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/chaotic_void"
-					}
-				}
-				title: "混沌虚空粉"
-				type: "item"
-			}]
-			x: -7.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["354521C8A4D9451F"]
-			id: "222D3BF90DB06F59"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "75CCC678844CC191"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "forge:dusts/void"
-					}
-				}
-				title: "虚空粉"
-				type: "item"
-			}]
-			x: -7.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["2B6FC56AA02F2B55"]
-			id: "354521C8A4D9451F"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "收集虚空！"
-			tasks: [{
-				id: "38280E74293A27BD"
-				item: "cmi:void_dust_collector"
-				type: "item"
-			}]
-			x: -7.0d
-			y: -5.5d
-		}
-		{
-			id: "2B6FC56AA02F2B55"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "凿开虚空！"
-			tasks: [{
-				id: "50418E7147A210FD"
-				item: "cmi:impact_pile"
-				type: "item"
-			}]
-			x: -7.0d
-			y: -7.5d
-		}
-		{
-			dependencies: ["7340B7F8C5B1CFEC"]
-			id: "3F520EACA8C1EA15"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2708E42E1CDC341E"
-				item: "cmi:crystal_entro_solution_bucket"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 3.5d
-		}
-		{
-			dependencies: [
-				"30A7BFFADBDE4957"
-				"0ACC35A93DCEC203"
-			]
-			id: "6D43C2AD6A72A836"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "07F7C52E02D37531"
-				item: "cmi:liquid_crystal_entro_bucket"
-				type: "item"
-			}]
-			x: 1.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["79EB04443EE086C8"]
-			id: "30A7BFFADBDE4957"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "08007943D937AEA9"
-				item: "cmi:entro_oxidizer"
-				type: "item"
-			}]
-			x: 1.0d
-			y: 0.5d
-		}
-		{
-			dependencies: [
-				"3D04233276280BDD"
-				"12C36D4A1EE6AB33"
-				"58BC4A26ECA4261E"
-			]
-			id: "0ACC35A93DCEC203"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "70FE3C11182EDB33"
-				item: "cmi:entro_compound"
-				type: "item"
-			}]
-			x: 4.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["7340B7F8C5B1CFEC"]
-			id: "79EB04443EE086C8"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5BCE8ADF6F0D03F1"
-				item: "cmi:etrium_peroxide_crystal"
-				type: "item"
-			}]
-			x: 1.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["257FAAEA32AB79E2"]
-			id: "4AE7FDE5A23211E0"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "65D51F47BEE8F21A"
-				item: "cmi:reduced_entro_dust"
-				type: "item"
-			}]
-			x: -1.0d
-			y: 0.5d
-		}
-		{
-			dependencies: [
-				"31CDF48F5CF0A13A"
-				"3D04233276280BDD"
-			]
-			id: "5875BDEF01D9E8E2"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "354878152FDC2AB3"
-				item: "cmi:liquid_crystal_etrium_bucket"
-				type: "item"
-			}]
-			x: -2.0d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"3F5698A2C5E1E49A"
-				"7009521FC27E3D66"
-			]
-			id: "257FAAEA32AB79E2"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2168C2CED9D8D084"
-				item: "cmi:reduced_entro_crystal"
-				type: "item"
-			}]
-			x: -1.0d
-			y: -0.5d
-		}
-		{
-			id: "3D04233276280BDD"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "电力高炉融化幻晶原石"
-			tasks: [{
-				id: "64EB417E265176E2"
-				item: "cmi:pure_crystal_source_bucket"
-				type: "item"
-			}]
-			x: 1.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["1F0EE5F72DACA4EB"]
-			id: "31CDF48F5CF0A13A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0872C73F70C28924"
-				item: "cmi:etrium_mixture"
-				type: "item"
-			}]
-			x: -2.0d
-			y: -0.5d
-		}
-		{
-			dependencies: ["1F0EE5F72DACA4EB"]
-			id: "12C36D4A1EE6AB33"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "60CB4A4971C773DC"
-				item: "cmi:molten_silicon_containing_compound_bucket"
-				type: "item"
-			}]
-			x: 4.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["475174D5FF2B2EB1"]
-			id: "2C17012DF5446226"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "17CE8AA7FAE794CA"
-				item: "cmi:venus_stone_dust"
-				type: "item"
-			}]
-			x: -3.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["5FDF5A2458E58E04"]
-			id: "3C4A75C56AF6443E"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "40BA521E4414DFAA"
-				item: "cmi:crystal_molten_entro"
-				type: "item"
-			}]
-			x: -2.0d
-			y: -2.5d
-		}
-		{
-			dependencies: [
-				"3C4A75C56AF6443E"
-				"2C17012DF5446226"
-			]
-			id: "1F0EE5F72DACA4EB"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4EBC20B7B0DC45D4"
-				title: "在电力高炉里进行置换反应"
-				type: "checkmark"
-			}]
-			title: "置换反应有没有懂得"
-			x: -2.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["7C899410057E698B"]
-			id: "5FDF5A2458E58E04"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "热解电离恩特罗"
-			tasks: [{
-				id: "2B5C13BB1631222A"
-				item: "cmi:molten_ionized_entro_bucket"
-				type: "item"
-			}]
-			x: -2.0d
-			y: -3.5d
-		}
-		{
-			dependencies: [
-				"0A14A7A0B46FFE35"
-				"0E47EA77E54344D0"
-				"6670A0A33DB0EB95"
-				"38D0C14D5BBD5D07"
-				"480D58F9DB72D421"
-				"0FF3CA51A5AD1B10"
-			]
-			id: "0E4615EBC308C4C7"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2B62A342BD8EF77D"
-				item: "cmi:antimatter_mechanism"
-				type: "item"
-			}]
-			x: -13.5d
-			y: 9.0d
-		}
-		{
-			id: "750D9E26266B36F1"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "只用蓝冰富集就行了"
-			tasks: [{
-				id: "26870FB6919BBFFB"
-				item: "neoecoae:cryotheum"
-				type: "item"
-			}]
-			x: 4.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["36EF826B159B496B"]
-			id: "475174D5FF2B2EB1"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6878DE55B6084F83"
-				item: "mekanism:crusher"
-				type: "item"
-			}]
 			x: -4.0d
-			y: -1.5d
-		}
-		{
-			id: "36EF826B159B496B"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5B756A70E3764EC0"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "ad_astra:venus_stones"
-					}
-				}
-				title: "金星岩石"
-				type: "item"
-			}]
-			x: -5.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["5FDF5A2458E58E04"]
-			id: "69EB1C33444139DE"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "306112C4354D7684"
-				item: "cmi:ionized_entro_solution_bucket"
-				type: "item"
-			}]
-			x: -1.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["69EB1C33444139DE"]
-			id: "3F5698A2C5E1E49A"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "79C3E2CD6EFF2F1D"
-				item: "cmi:sodium_reducing_agent"
-				type: "item"
-			}]
-			x: -1.0d
-			y: -2.5d
+			y: 13.0d
 		}
 		{
 			dependencies: [
-				"7765477D081658A1"
-				"05609675B756DF3B"
+				"21BBBBF3599ACA1F"
+				"35549811AD2C3B4C"
 			]
-			id: "7009521FC27E3D66"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "1C272BB30A930DEC"
-				item: "cmi:entro_peroxide_solution_bucket"
-				type: "item"
-			}]
-			x: 0.0d
-			y: -2.5d
-		}
-		{
-			id: "7765477D081658A1"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "628040ACF9D14DF1"
-				item: "cmi:crystal_etching_solution_bucket"
-				type: "item"
-			}]
-			x: 0.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["23044C5904E892DC"]
-			id: "05609675B756DF3B"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "3C3116FE02DE1CE0"
-				item: "cmi:entro_peroxide_dust"
-				type: "item"
-			}]
-			x: 1.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["104E28C96E8E95A5"]
-			id: "7C899410057E698B"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "35D1C52B8AAE0DD0"
-				item: "cmi:ionized_entro_crystal"
-				type: "item"
-			}]
-			x: -2.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["19E5A96AC1DCC0C8"]
-			id: "104E28C96E8E95A5"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "三相电解"
-			tasks: [{
-				id: "2F7900A37B7AAA1D"
-				item: "cmi:spiritcore_ore"
-				type: "item"
-			}]
-			x: -0.5d
-			y: -5.5d
-		}
-		{
-			dependencies: ["104E28C96E8E95A5"]
-			id: "23044C5904E892DC"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0DF9A47EEE1A5D4A"
-				item: "cmi:entro_peroxide_crystal"
-				type: "item"
-			}]
-			x: 1.0d
-			y: -4.5d
-		}
-		{
-			dependencies: [
-				"5AD841181549B319"
-				"32A458586B5D65AD"
-			]
-			id: "19E5A96AC1DCC0C8"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "灌注混沌虚空"
-			tasks: [{
-				id: "2BF1AA683E073CF4"
-				item: "cmi:entro_crystal"
-				type: "item"
-			}]
-			x: -0.5d
-			y: -6.5d
-		}
-		{
-			id: "5AD841181549B319"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "灌注埃忒恩"
-			tasks: [{
-				id: "73450F5D5D2C6DD1"
-				item: "ae2:charged_certus_quartz_crystal"
-				type: "item"
-			}]
-			x: -0.5d
-			y: -7.5d
-		}
-		{
-			id: "58BC4A26ECA4261E"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "383E8774C03635B3"
-				item: "cmi:delta_unstable_solution_bucket"
-				type: "item"
-			}]
-			x: 3.0d
-			y: 0.5d
-		}
-		{
-			dependencies: [
-				"4AE7FDE5A23211E0"
-				"5875BDEF01D9E8E2"
-			]
-			id: "7340B7F8C5B1CFEC"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "电力高炉"
-			tasks: [{
-				id: "43C98E2A99C3EB9B"
-				title: "依旧置换"
-				type: "checkmark"
-			}]
-			x: -1.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["4E4D1879CF668963"]
-			id: "0E47EA77E54344D0"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4CAF3FD92CACAC21"
-				item: "mekanism:pellet_plutonium"
-				type: "item"
-			}]
-			x: -16.5d
-			y: 11.0d
-		}
-		{
-			dependencies: ["4E4D1879CF668963"]
-			id: "6670A0A33DB0EB95"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "6695352748BCD153"
-				item: "mekanism:pellet_polonium"
-				type: "item"
-			}]
-			x: -17.5d
-			y: 10.0d
-		}
-		{
 			id: "0FF3CA51A5AD1B10"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2185,67 +987,517 @@
 				item: "cmi:ferrouslime_bucket"
 				type: "item"
 			}]
-			x: -15.5d
-			y: 12.0d
-		}
-		{
-			id: "38D0C14D5BBD5D07"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5BE4CB0D161481ED"
-				item: "cmi:titanium_alloy_coil"
-				type: "item"
-			}]
-			x: -17.5d
-			y: 9.0d
-		}
-		{
-			id: "480D58F9DB72D421"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5F5441AF2993A8FC"
-				item: "cmi:antimatter_mechanism_basement"
-				type: "item"
-			}]
-			x: -13.5d
+			x: -6.0d
 			y: 13.0d
 		}
 		{
-			dependencies: ["1632255FA887F446"]
-			id: "4E4D1879CF668963"
+			dependencies: ["13DB00F678BE0409"]
+			id: "471094DCB20C97DE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "19162EB1D3B7C6C9"
-				item: "mekanism:pressurized_reaction_chamber"
+				id: "2977997D250EE1A5"
+				item: "cmi:germanium_crystal"
 				type: "item"
 			}]
-			x: -17.5d
+			x: -6.0d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"35549811AD2C3B4C"
+				"21BBBBF3599ACA1F"
+			]
+			id: "13DB00F678BE0409"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "64FDAA7A010B2CD7"
+				item: "cmi:dragonite"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"13F894D23E08A3E7"
+				"39D145C8515675BE"
+				"7CFCD13E482ABE7A"
+			]
+			id: "21BBBBF3599ACA1F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "17BAA9191C53529B"
+				item: "cmi:molten_neodymium_mixture_bucket"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["4B28434606D88C9D"]
+			id: "35549811AD2C3B4C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "43CAC6036507005D"
+				item: "cmi:enriched_germanium_iron_mixture"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["533C1CB5FB833379"]
+			id: "4B28434606D88C9D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "45F6BB576AF0CFEA"
+				item: "cmi:germanium_mixture"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"24EA99D4E5E7C9C5"
+				"64E0B731E4F1CFCB"
+			]
+			id: "533C1CB5FB833379"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "439662079FD39D41"
+				item: "cmi:germanium_solution_bucket"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 15.0d
+		}
+		{
+			dependencies: ["1A42AE35E5194F79"]
+			id: "24EA99D4E5E7C9C5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "13B03251BC10E6AD"
+				item: "cmi:ionized_red_dust"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["33533B799F568121"]
+			id: "1A42AE35E5194F79"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "74D39563F1C689E2"
+				item: "ad_astra:mars_sand"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 15.0d
+		}
+		{
+			dependencies: [
+				"64E0B731E4F1CFCB"
+				"24EA99D4E5E7C9C5"
+			]
+			id: "13F894D23E08A3E7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0A4D75B71560D78B"
+				item: "cmi:magnetic_sediment"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["02204A4CA277D965"]
+			id: "64E0B731E4F1CFCB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2F516F1104399747"
+				item: "cmi:magnetic_source"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["14E8201988756329"]
+			id: "02204A4CA277D965"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2D51984BCD10B875"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/galena"
+					}
+				}
+				title: "方铅岩粉"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["587FF58855A1A38B"]
+			id: "14E8201988756329"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "076309FA1C8E6BA5"
+				item: "alexscaves:galena"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["343A5FA555F59773"]
+			icon: "alexscaves:galena"
+			id: "587FF58855A1A38B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				dimension: "cmi:hephaestus"
+				icon: "alexscaves:galena"
+				id: "58EA530C29C9ADB4"
+				type: "dimension"
+			}]
+			x: -14.5d
 			y: 11.0d
 		}
 		{
-			id: "1632255FA887F446"
+			dependencies: ["587FF58855A1A38B"]
+			hide_dependency_lines: true
+			id: "6D08581D3B80D09F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "7D2280C6F08F69DF"
-				item: "mekanism:dust_fluorite"
+				id: "16AE80BA0A786349"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:raw_materials/azure_neodymium"
+					}
+				}
+				title: "粗青钕"
 				type: "item"
 			}]
-			x: -18.5d
-			y: 12.0d
+			x: -7.0d
+			y: 9.5d
 		}
 		{
-			dependencies: ["4F043BB38EF76563"]
-			id: "11EEFFBD956F034D"
+			dependencies: ["6D08581D3B80D09F"]
+			id: "78AE588FED24D4DF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
-				id: "1CC71B8C4A775A85"
-				item: "alexscaves:acid_bucket"
+				id: "3B6DB033C9D0C68A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/azure_neodymium"
+					}
+				}
+				title: "青钕合金锭"
 				type: "item"
 			}]
-			x: -16.5d
-			y: -4.5d
+			x: -7.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["0FF3CA51A5AD1B10"]
+			id: "10ADD5AABC1A7C15"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "421766661A1E6521"
+				item: "cmi:composite_magnetic_fluid_bucket"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["03E2C2CA4A7E9499"]
+			id: "3C03276E73B37B46"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4A82F2E0D19C944E"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/scarlet_neodymium"
+					}
+				}
+				title: "赤女合金锭"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["587FF58855A1A38B"]
+			hide_dependency_lines: true
+			id: "03E2C2CA4A7E9499"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "31002398C7D0F13A"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:raw_materials/scarlet_neodymium"
+					}
+				}
+				title: "粗赤钕"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["78AE588FED24D4DF"]
+			id: "7CFCD13E482ABE7A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5EE7989E8D67D3D8"
+				item: "cmi:molten_azure_neodymium_bucket"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["3C03276E73B37B46"]
+			id: "39D145C8515675BE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0669625990362318"
+				item: "cmi:molten_scarlet_neodymium_bucket"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["471094DCB20C97DE"]
+			id: "31E96FA0273E1368"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "437A6DBA8162F283"
+				item: "cmi:germanium_wafer"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 18.0d
+		}
+		{
+			dependencies: [
+				"31E96FA0273E1368"
+				"57288505BFB7F7CB"
+			]
+			id: "164DA27E317BC3C9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4E8258A348387AF6"
+				item: "cmi:elite_electronic_components"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 18.0d
+		}
+		{
+			id: "57288505BFB7F7CB"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "往钛里灌注红石"
+			tasks: [{
+				id: "3D0A74DA7548DB72"
+				item: "mekanism:alloy_reinforced"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["164DA27E317BC3C9"]
+			id: "164C305F0ECC62B7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "035804DB459DCBB9"
+				item: "mekanism:elite_control_circuit"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["164DA27E317BC3C9"]
+			id: "14154375C6E64B55"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "057816392E4656BF"
+				item: "cmi:elite_mekanism_mechanism_basement"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 16.5d
+		}
+		{
+			dependencies: [
+				"164C305F0ECC62B7"
+				"14154375C6E64B55"
+			]
+			id: "057ABA151F2CEC7B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			tasks: [{
+				id: "013526B9BCE3E300"
+				item: "cmi:elite_mekanism_mechanism"
+				type: "item"
+			}]
+			x: -13.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["189DED1514956FD0"]
+			id: "49427120EECE4F91"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72CCEF8B159CB580"
+				item: "cmi:raw_titanium_mixture"
+				type: "item"
+			}]
+			x: -19.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["057ABA151F2CEC7B"]
+			id: "24BC3B58133BB86E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "79B93934D6188CB1"
+				item: "mekanism:solar_neutron_activator"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["13F2E495EE3A1BB1"]
+			id: "0E6EDF2A20107D2F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2BE0C94E6B7D425D"
+				item: "mekmm:ultimate_pressurised_reacting_factory"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["13F2E495EE3A1BB1"]
+			id: "24982E386ADC2C3D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4895C58DD33B0331"
+				item: "mekanism:ultimate_compressing_factory"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["13F2E495EE3A1BB1"]
+			id: "0BF7895A9963D9EB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "25C884241E1B31E8"
+				item: "mekanism:rotary_condensentrator"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["21F338C67C13EEA6"]
+			description: [
+				"首先，在星系的航天页面中点击任一星球并建立空间站。登陆该星球后再次从该星球发射火箭，在航天页面中&4右击&r空间站按钮，选择建立地面基站。随后来到该星球对应基站，在平台正面（三个绿色方块所在面），用扳手对准中间方块，准备好所需材料后&4长按鼠标右键&r。建造完成后平台上会出现太空电梯本体。"
+				"{@pagebreak}"
+				"注意，平台左侧为输入端，右侧为输出端，背后为能源输入。因此可用电梯进行星际物资运输。你可以用红石信号来控制电梯的发射与降落。"
+				"&atips：最好给电梯的地面与太空两端设置强加载，以防止电梯实体滚木&r"
+			]
+			icon: "cmi:space_elevator_base_console"
+			id: "0146E5D69DBE3AF8"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
+			subtitle: "？！戴森球计划！？"
+			tasks: [
+				{
+					count: 16L
+					id: "5C37E8476105FA56"
+					item: "cmi:tier_1_rocket_body"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4C5AD54C37267AFB"
+					item: "ad_astra:steel_engine"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "16D327FCCE08277D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "create:seats"
+						}
+					}
+					title: "坐垫"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "4A5A3D39F10009B1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:plates/polyolefin"
+						}
+					}
+					title: "聚烯烃板"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "40BE0D862C6611DF"
+					item: {
+						Count: 1
+						id: "ad_astra:etrionic_capacitor"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "63F4D960BD23204D"
+					item: "cmi:aeronautic_mechanism"
+					type: "item"
+				}
+			]
+			title: "太空电梯"
+			x: -25.0d
+			y: 14.5d
 		}
 	]
-	subtitle: ["在虚无的太空里飘啊飘啊飘"]
+	subtitle: [
+		"我们搜索了整片天空"
+		"没有发现天使和上帝"
+	]
 	title: "初探苍穹"
 }

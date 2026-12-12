@@ -1,0 +1,12 @@
+{
+	id: "4EB9A03C03CC4A75"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ item: "cmi:blaze_unit" }
+		{ item: "cmi:blizz_unit" }
+		{ item: "cmi:basalz_unit" }
+		{ item: "cmi:blitz_unit" }
+	]
+	title: "热力元素单元"
+}

@@ -8,20 +8,20 @@
 	images: [
 		{
 			height: 6.25d
-			image: "#mbtool:mbtool:mbtool_structures/cmi/water_well.nbt width:150 height:150 align:center fit:false rotation_speed:20.0"
+			image: "#mbtool:mbtool:mbtool_structures/cmi/water_well.nbt width:150 height:150 align:center fit:false rotation_speed:14.0"
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 6.25d
-			x: -2.5d
+			x: 0.0d
 			y: -1.5d
 		}
 		{
 			height: 6.25d
-			image: "#mbtool:mbtool:mbtool_structures/mekanism/mekanism_evaporation_tower.nbt width:150 height:150 align:center fit:false rotation_speed:20.0"
+			image: "#mbtool:mbtool:mbtool_structures/mekanism/mekanism_evaporation_tower.nbt width:150 height:150 align:center fit:false rotation_speed:14.0"
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 6.25d
-			x: 2.5d
+			x: 5.0d
 			y: -1.5d
 		}
 		{
@@ -30,19 +30,17 @@
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 6.25d
-			x: 23.0d
+			x: 19.0d
 			y: 10.0d
 		}
 	]
 	order_index: 5
-	quest_enhance_decorative_lines: [{
-		nodes: [
-			"q:5e398cfbf7c56513"
-			"q:45d31dc4b1bfc10c"
-			"q:7afe74d4ad2dad39"
-		]
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [{
+		dependency: "q:3744fa3c39e0b312"
+		reveal_on_hover: 0b
+		source: "q:44cb77e7598ab14e"
 	}]
-	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
@@ -91,20 +89,27 @@
 				}
 			]
 			title: "获取海水"
-			x: 0.0d
-			y: -1.0d
+			x: -0.25d
+			y: 1.5d
 		}
 		{
 			dependencies: ["1A69E7D50B29A30F"]
 			icon: "cmi:sea_water_bucket"
 			id: "50DEED75CE48102B"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "15FC0B818ED8509A"
-				item: "cmi:sea_water_bucket"
-				type: "item"
-			}]
-			x: 0.0d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "15FC0B818ED8509A"
+					item: "cmi:sea_water_bucket"
+					type: "item"
+				}
+				{
+					id: "529566FE41691FC0"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
 			y: 1.5d
 		}
 		{
@@ -112,13 +117,20 @@
 			icon: "cmi:concentrated_sea_water_bucket"
 			id: "04336281440359E1"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "199994AE4757451F"
-				item: "cmi:concentrated_sea_water_bucket"
-				type: "item"
-			}]
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "199994AE4757451F"
+					item: "cmi:concentrated_sea_water_bucket"
+					type: "item"
+				}
+				{
+					id: "41D148941FBA2BC2"
+					type: "checkmark"
+				}
+			]
 			title: "浓缩海水"
-			x: 5.0d
+			x: 7.0d
 			y: 1.5d
 		}
 		{
@@ -156,7 +168,7 @@
 				}
 			]
 			title: "热力蒸馏塔"
-			x: 2.5d
+			x: 5.0d
 			y: 1.5d
 		}
 		{
@@ -164,12 +176,19 @@
 			icon: "cmi:brine_bucket"
 			id: "39171AD615D6D0C7"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "690830CE499676EE"
-				item: "cmi:brine_bucket"
-				type: "item"
-			}]
-			x: 7.5d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "690830CE499676EE"
+					item: "cmi:brine_bucket"
+					type: "item"
+				}
+				{
+					id: "6585DB951A373CEA"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
 			y: 1.5d
 		}
 		{
@@ -180,17 +199,25 @@
 			icon: "mekanism:chlorine_bucket"
 			id: "45D31DC4B1BFC10C"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			subtitle: "对浓缩海水使用电解吧"
-			tasks: [{
-				id: "27C0C1D414E0C30E"
-				item: "mekanism:chlorine_bucket"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "27C0C1D414E0C30E"
+					item: "mekanism:chlorine_bucket"
+					type: "item"
+				}
+				{
+					id: "12EEC7EFA5343488"
+					type: "checkmark"
+				}
+			]
 			title: "液态氯"
-			x: 5.0d
+			x: 7.0d
 			y: 4.0d
 		}
 		{
+			dependencies: ["3A1517EB475B6A48"]
 			id: "450A540A79E06313"
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"
@@ -200,40 +227,30 @@
 				item: "cmi:electrolyzer"
 				type: "item"
 			}]
-			x: 2.5d
+			x: 5.0d
 			y: 4.0d
 		}
 		{
 			dependencies: ["39171AD615D6D0C7"]
 			description: ["卤水和生石灰搅拌或者卤水电解都可以获得(电解有副产物)"]
+			icon: "cmi:alkaline_brine_bucket"
 			id: "7AFE74D4AD2DAD39"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			subtitle: "去除钠"
-			tasks: [{
-				id: "5C4A838AA8F03816"
-				item: "cmi:alkaline_brine_bucket"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 1.5d
-		}
-		{
-			dependencies: [
-				"45D31DC4B1BFC10C"
-				"7AFE74D4AD2DAD39"
+			tasks: [
+				{
+					id: "5C4A838AA8F03816"
+					item: "cmi:alkaline_brine_bucket"
+					type: "item"
+				}
+				{
+					id: "12F702CDD9D4916B"
+					type: "checkmark"
+				}
 			]
-			description: ["液态氯和碱性卤水在流体混合机内可以制作出溴和废卤水"]
-			icon: "cmi:bromine_bucket"
-			id: "5E398CFBF7C56513"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "嗅嗅嗅嗅嗅嗅嗅嗅嗅嗅"
-			tasks: [{
-				id: "31479EF969E2B4F2"
-				item: "cmi:bromine_bucket"
-				type: "item"
-			}]
-			x: 7.5d
-			y: 4.0d
+			x: 9.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -243,6 +260,7 @@
 			icon: "cmi:caustic_soda_solution_bucket"
 			id: "159771EB3A9F2BED"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			subtitle: "⚡️⚡️⚡️"
 			tasks: [
 				{
@@ -264,39 +282,56 @@
 				}
 			]
 			title: "海水电解"
-			x: 0.0d
+			x: 2.5d
 			y: 4.0d
 		}
 		{
 			dependencies: ["45D31DC4B1BFC10C"]
+			icon: "cmi:waste_brine_bucket"
 			id: "52BA2566C9A1103C"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			subtitle: "真的是废吗?"
-			tasks: [{
-				id: "426B62536D8344D8"
-				item: "cmi:waste_brine_bucket"
-				type: "item"
-			}]
-			x: 2.5d
-			y: 6.5d
+			tasks: [
+				{
+					id: "426B62536D8344D8"
+					item: "cmi:waste_brine_bucket"
+					type: "item"
+				}
+				{
+					id: "4E693C4F05017CE3"
+					type: "checkmark"
+				}
+			]
+			x: 7.0d
+			y: 6.0d
 		}
 		{
 			dependencies: [
 				"52BA2566C9A1103C"
-				"159771EB3A9F2BED"
 				"01C165D4F7CBA964"
+				"4265D44ED826C69D"
 			]
 			description: ["海藻灰, 废卤水与烧碱溶液混合搅拌, 即可将废卤水回收为碱性卤水"]
+			icon: "cmi:alkaline_brine_bucket"
 			id: "727CA63D7F679594"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			shape: "circle"
 			subtitle: "我从地狱回来了!"
-			tasks: [{
-				id: "655464FF9E5EEA2F"
-				item: "cmi:alkaline_brine_bucket"
-				type: "item"
-			}]
-			x: 0.0d
-			y: 6.5d
+			tasks: [
+				{
+					id: "655464FF9E5EEA2F"
+					item: "cmi:alkaline_brine_bucket"
+					type: "item"
+				}
+				{
+					id: "0FAD0453158BC355"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 6.0d
 		}
 		{
 			dependencies: [
@@ -318,8 +353,8 @@
 				title: "海藻灰"
 				type: "item"
 			}]
-			x: 2.5d
-			y: 9.0d
+			x: 0.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["50DEED75CE48102B"]
@@ -343,22 +378,31 @@
 				type: "checkmark"
 			}]
 			title: "我该如何将海水运回去?"
-			x: -2.5d
-			y: 1.5d
+			x: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["52BA2566C9A1103C"]
+			icon: "cmi:lithium_containing_electrolyte_bucket"
 			id: "4A3EAFAFCC213AB1"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "385701C4950D5391"
-				item: "cmi:lithium_containing_electrolyte_bucket"
-				type: "item"
-			}]
-			x: 5.0d
-			y: 6.5d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "385701C4950D5391"
+					item: "cmi:lithium_containing_electrolyte_bucket"
+					type: "item"
+				}
+				{
+					id: "733BC040DFFB14F7"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 7.0d
 		}
 		{
+			description: ["虽然目前只能当个快速焦炉，但是后面硝酸要用"]
 			icon: "immersiveindustry:rotary_kiln"
 			icon_scale: 2.0d
 			id: "3744FA3C39E0B312"
@@ -370,8 +414,8 @@
 				title: "旋转窑"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: 9.0d
+			x: 0.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["1A69E7D50B29A30F"]
@@ -400,20 +444,21 @@
 				title: "干海带"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 9.0d
+			x: -1.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["4A3EAFAFCC213AB1"]
 			id: "3C0679F9DC415C03"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			tasks: [{
 				id: "7BC570D1FA888AE7"
 				item: "mekanism:lithium_bucket"
 				type: "item"
 			}]
-			x: 7.5d
-			y: 6.5d
+			x: 5.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["3C0679F9DC415C03"]
@@ -431,25 +476,33 @@
 				title: "锂粉"
 				type: "item"
 			}]
-			x: 7.5d
-			y: 9.0d
+			x: 4.0d
+			y: 7.0d
 		}
 		{
 			dependencies: [
-				"5E398CFBF7C56513"
 				"4FEAF40962ECB589"
 				"547A1FC7BB1AC8D0"
+				"0FA183F6D4DDF4EA"
 			]
+			icon: "cmi:delta_unstable_solution_bucket"
 			id: "4ED588B3B827910E"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			size: 1.0d
-			tasks: [{
-				id: "702879028B27DCF2"
-				item: "cmi:delta_unstable_solution_bucket"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 6.5d
+			tasks: [
+				{
+					id: "702879028B27DCF2"
+					item: "cmi:delta_unstable_solution_bucket"
+					type: "item"
+				}
+				{
+					id: "179FAD78FBA33234"
+					type: "checkmark"
+				}
+			]
+			x: 10.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["7FEE233A29F10ABC"]
@@ -460,8 +513,8 @@
 				item: "cmi:delta_blackstone_source"
 				type: "item"
 			}]
-			x: 12.5d
-			y: 4.0d
+			x: 10.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["712DB71B15472E26"]
@@ -485,8 +538,8 @@
 				}
 			]
 			title: "黑石源质"
-			x: 12.5d
-			y: 1.5d
+			x: 9.5d
+			y: 6.5d
 		}
 		{
 			dependencies: ["1A69E7D50B29A30F"]
@@ -503,64 +556,51 @@
 				item: "minecraft:blackstone"
 				type: "item"
 			}]
-			x: 15.5d
-			y: 1.5d
+			x: 8.5d
+			y: 5.5d
 		}
 		{
+			dependencies: ["6CDA351D1F52C170"]
+			icon: "immersiveengineering:redstone_acid_bucket"
 			id: "547A1FC7BB1AC8D0"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2AE89FDFCEECB6E5"
-				item: "immersiveengineering:redstone_acid_bucket"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 4.0d
-		}
-		{
-			icon: "immersiveengineering:refinery"
-			icon_scale: 2.0d
-			id: "2F34815B6AB1B544"
-			quest_enhance_disable_scroll_paging: false
-			shape: "gear"
-			size: 2.0d
-			tasks: [{
-				id: "231C85E2F70ACBB7"
-				title: "炼油厂"
-				type: "checkmark"
-			}]
-			x: 13.0d
-			y: 9.0d
-		}
-		{
-			dependencies: ["4ED588B3B827910E"]
-			icon: "cmi:raw_platinum"
-			id: "21879E8F2CCEBE93"
-			quest_enhance_disable_scroll_paging: false
-			shape: "square"
-			size: 2.0d
-			tasks: [{
-				id: "4099BF7B19B57A24"
-				title: "!?铂处?!"
-				type: "checkmark"
-			}]
-			x: 10.0d
-			y: 9.0d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "2AE89FDFCEECB6E5"
+					item: "immersiveengineering:redstone_acid_bucket"
+					type: "item"
+				}
+				{
+					id: "4323B09BEEB93765"
+					type: "checkmark"
+				}
+			]
+			x: 10.5d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"2F34815B6AB1B544"
-				"21879E8F2CCEBE93"
+				"4ED588B3B827910E"
 			]
+			icon: "cmi:platinum_solution_bucket"
 			id: "42517A5FD378F031"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "2FFBC8A0F6EC1B38"
-				item: "cmi:platinum_solution_bucket"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 11.5d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "2FFBC8A0F6EC1B38"
+					item: "cmi:platinum_solution_bucket"
+					type: "item"
+				}
+				{
+					id: "1BE87AEEB5515297"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
 		}
 		{
 			dependencies: ["42517A5FD378F031"]
@@ -578,20 +618,28 @@
 				title: "污浊铂粉"
 				type: "item"
 			}]
-			x: 7.5d
-			y: 11.5d
+			x: 12.0d
+			y: 5.5d
 		}
 		{
 			dependencies: ["185E2227E9738A78"]
+			icon: "tconstruct:molten_platinum_bucket"
 			id: "70D9DA503FBD409B"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "4EAD463DE7AE2F07"
-				item: "tconstruct:molten_platinum_bucket"
-				type: "item"
-			}]
-			x: 7.5d
-			y: 14.0d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "4EAD463DE7AE2F07"
+					item: "tconstruct:molten_platinum_bucket"
+					type: "item"
+				}
+				{
+					id: "47DAD50A662B1CDD"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 7.0d
 		}
 		{
 			dependencies: ["70D9DA503FBD409B"]
@@ -609,98 +657,95 @@
 				item: "cmi:platinum_ingot"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 14.0d
+			x: 12.0d
+			y: 9.0d
 		}
 		{
-			dependencies: ["1A69E7D50B29A30F"]
-			hide_dependency_lines: true
-			icon: "createdieselgenerators:ethanol_bucket"
-			id: "4B1F69288F5D9F37"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "29443FB036BBF07B"
-				item: "createdieselgenerators:ethanol_bucket"
-				type: "item"
-			}]
-			x: 13.0d
-			y: 14.0d
-		}
-		{
-			dependencies: [
-				"2F34815B6AB1B544"
-				"4B1F69288F5D9F37"
-			]
-			icon: "immersiveengineering:acetaldehyde_bucket"
-			id: "57F9A03509BE083D"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "7A9BD70E65E4A288"
-				item: "immersiveengineering:acetaldehyde_bucket"
-				type: "item"
-			}]
-			x: 13.0d
-			y: 11.5d
-		}
-		{
-			dependencies: ["1A69E7D50B29A30F"]
+			dependencies: ["660DD436C6CEFCBD"]
 			hide_dependency_lines: true
 			icon: "thermal_extra:naphtha_bucket"
 			id: "6781CA4DDED63E58"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "46E275D288450406"
-				item: "thermal_extra:naphtha_bucket"
-				type: "item"
-			}]
-			x: 15.5d
-			y: 14.0d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "46E275D288450406"
+					item: "thermal_extra:naphtha_bucket"
+					type: "item"
+				}
+				{
+					id: "426D6A7B04F17366"
+					type: "checkmark"
+				}
+			]
+			x: 21.5d
+			y: 6.0d
 		}
 		{
 			dependencies: [
 				"6781CA4DDED63E58"
-				"2F34815B6AB1B544"
-				"57F9A03509BE083D"
+				"0EAF2135A6BF63C6"
 			]
 			icon: "cmi:light_aromatics_bucket"
 			id: "644178A361E040FA"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "245B238EA6F46EC9"
-				item: "cmi:light_aromatics_bucket"
-				type: "item"
-			}]
-			x: 15.5d
-			y: 11.5d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "245B238EA6F46EC9"
+					item: "cmi:light_aromatics_bucket"
+					type: "item"
+				}
+				{
+					id: "5D3FC4FFA7C7ECC1"
+					type: "checkmark"
+				}
+			]
+			x: 20.0d
+			y: 6.0d
 		}
 		{
+			dependencies: ["3744FA3C39E0B312"]
 			icon: "cmi:nitric_acid_bucket"
 			id: "44CB77E7598AB14E"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "0A3E8FEC48A58FB8"
-				item: "cmi:nitric_acid_bucket"
-				type: "item"
-			}]
-			x: 13.0d
-			y: 6.5d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "0A3E8FEC48A58FB8"
+					item: "cmi:nitric_acid_bucket"
+					type: "item"
+				}
+				{
+					id: "3EA97A18B55B42A1"
+					type: "checkmark"
+				}
+			]
+			x: 19.5d
+			y: 7.0d
 		}
 		{
 			dependencies: [
 				"44CB77E7598AB14E"
 				"644178A361E040FA"
-				"2F34815B6AB1B544"
 			]
 			icon: "cmi:trinitrotoluene_solution_bucket"
 			id: "7BADDD20110033EC"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "20C0EA5A017BB63E"
-				item: "cmi:trinitrotoluene_solution_bucket"
-				type: "item"
-			}]
-			x: 15.5d
-			y: 9.0d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "20C0EA5A017BB63E"
+					item: "cmi:trinitrotoluene_solution_bucket"
+					type: "item"
+				}
+				{
+					id: "44C85250954BE4B8"
+					type: "checkmark"
+				}
+			]
+			x: 18.5d
+			y: 6.0d
 		}
 		{
 			dependencies: ["7BADDD20110033EC"]
@@ -711,27 +756,14 @@
 				item: "cmi:trinitrotoluene"
 				type: "item"
 			}]
-			x: 15.5d
-			y: 6.5d
+			x: 17.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["3EBDB27252EC60E4"]
-			icon: "mekanism:raw_osmium"
-			id: "7C336B8FE1CAD820"
-			quest_enhance_disable_scroll_paging: false
-			shape: "square"
-			size: 1.0d
-			tasks: [{
-				id: "01A5B31FB6375CE0"
-				title: "!?锇处?!"
-				type: "checkmark"
-			}]
-			title: "!?锇钨冲突?!"
-			x: 15.5d
-			y: 4.0d
-		}
-		{
-			dependencies: ["7C336B8FE1CAD820"]
+			dependencies: [
+				"3FAF92A93ACD3FEB"
+				"3EBDB27252EC60E4"
+			]
 			description: [
 				"向&6硝化起爆器&r中加入&c三硝基甲苯&r或&a硝化纤维&r, 它就会像一个&6熔炉&r一样开始运行, 燃烧炸药将目标物品\"烧\"碎."
 				"虽然由于其工作状态并不像\"爆炸\", 本机对于\"起爆\"这一命名存在质疑."
@@ -754,6 +786,7 @@
 					type: "item"
 				}
 			]
+			size: 1.5d
 			subtitle: "多看一眼就会爆炸"
 			tasks: [{
 				count: 2L
@@ -762,7 +795,7 @@
 				type: "item"
 			}]
 			title: "爆!!!"
-			x: 18.0d
+			x: 15.5d
 			y: 4.0d
 		}
 		{
@@ -782,8 +815,8 @@
 				title: "粗饿"
 				type: "item"
 			}]
-			x: 20.5d
-			y: 6.5d
+			x: 14.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["1A69E7D50B29A30F"]
@@ -802,8 +835,8 @@
 				title: "粗钨"
 				type: "item"
 			}]
-			x: 20.5d
-			y: 1.5d
+			x: 14.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -825,8 +858,8 @@
 				title: "锇碎块"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 6.5d
+			x: 15.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["087C87F62E100340"]
@@ -844,10 +877,11 @@
 				title: "污浊锇粉"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 9.0d
+			x: 15.5d
+			y: 7.0d
 		}
 		{
+			dependencies: ["79461202D5061059"]
 			icon: "immersiveindustry:car_kiln"
 			icon_scale: 2.0d
 			id: "3066A5E7E2D946C0"
@@ -859,32 +893,33 @@
 				title: "车窑"
 				type: "checkmark"
 			}]
-			x: 18.0d
-			y: 11.5d
+			x: 15.5d
+			y: 11.0d
 		}
 		{
 			dependencies: ["1A69E7D50B29A30F"]
 			description: [
 				"烈焰血的获取方式共有三种."
 				""
-				"其中最为直接高效也是开发组最推荐的方案是在&c下界要塞&r中搭建&6烈焰血井&r, 该多方块结构能够稳定产出大量&4烈焰血&r, 只需通过&b流体管道&r将其导出即可."
+				"其中最为直接高效也是开发组最推荐的方案是在&c下界要塞&r中搭建&6烈焰血井&r, 该多方块结构能够稳定产出大量&4烈焰血&r, 只需通过&b流体管道&r将其导出即可. 如果距离离传送门过远, 可以使用&9列车&r通过下界传送门运回."
 				""
 				"第二种方式是搅拌配方进行合成, 即在&e动力搅拌器&r中将&c血液&r与&6烈焰粉&r进行加热搅拌, 从而转化为&4烈焰血&r."
 				""
-				"最后一种方案则依赖于&a匠魂&r的熔炼机制: 可以使用&b集装箱&r将下界中的&6烈焰人刷怪笼&r搬运回基地, 随后建造一座&6冶炼炉&r并将刷怪笼置于炉子顶部. 当刷怪笼生成&6烈焰人&r并受冶炼炉内部高温炙烤受伤时, 便会持续产出&4烈焰血&r."
+				"最后一种方案则依赖于&a匠魂&r的熔炼机制: 可以使用&b集装箱&r将下界中的&6烈焰人刷怪笼&r搬运回基地, 随后建造一座&6冶炼炉&r并将刷怪笼置于炉子顶部. 当刷怪笼生成&6烈焰人&r并受&6冶炼炉&r内部高温炙烤受伤时, 便会持续产出&4烈焰血&r."
 				"#mbtool:mbtool:mbtool_structures/cmi/blazing_blood_well.nbt width:150 height:150 align:center fit:true rotation_speed:20.0"
 			]
 			hide_dependency_lines: true
 			id: "4F7DE9713E6533D8"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			subtitle: "一种及其高温的燃料"
 			tasks: [{
 				id: "5A8D5984AD3311A6"
 				item: "tconstruct:blazing_blood_bucket"
 				type: "item"
 			}]
-			x: 20.5d
-			y: 11.5d
+			x: 17.0d
+			y: 8.5d
 		}
 		{
 			dependencies: [
@@ -894,6 +929,8 @@
 			]
 			id: "6CD7520BE4F30FF4"
 			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 1.5d
 			tasks: [{
 				id: "4DAA6FE505B557E5"
 				item: {
@@ -906,8 +943,8 @@
 				title: "锇锭"
 				type: "item"
 			}]
-			x: 20.5d
-			y: 9.0d
+			x: 15.5d
+			y: 8.5d
 		}
 		{
 			dependencies: [
@@ -928,13 +965,13 @@
 				title: "粗钨粉"
 				type: "item"
 			}]
-			x: 18.0d
-			y: 1.5d
+			x: 15.5d
+			y: 2.5d
 		}
 		{
 			dependencies: [
 				"7D981C381DF83631"
-				"27E40671F8C0AE58"
+				"1B48B80D326336F0"
 			]
 			id: "7A6EDC16B05F42C3"
 			quest_enhance_disable_scroll_paging: false
@@ -943,23 +980,31 @@
 				item: "cmi:tungsten_reactant"
 				type: "item"
 			}]
-			x: 18.0d
-			y: -1.0d
+			x: 15.5d
+			y: 1.0d
 		}
 		{
 			dependencies: [
 				"7A6EDC16B05F42C3"
 				"77F5715BE5E563A8"
 			]
+			icon: "cmi:tungsten_solution_bucket"
 			id: "22DFC9F6D5D90BE6"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "67A40B20A06F383B"
-				item: "cmi:tungsten_solution_bucket"
-				type: "item"
-			}]
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "67A40B20A06F383B"
+					item: "cmi:tungsten_solution_bucket"
+					type: "item"
+				}
+				{
+					id: "67EE9846F8C8DE3E"
+					type: "checkmark"
+				}
+			]
 			x: 15.5d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["22DFC9F6D5D90BE6"]
@@ -972,12 +1017,14 @@
 				type: "item"
 			}]
 			x: 15.5d
-			y: -3.5d
+			y: -1.0d
 		}
 		{
 			dependencies: ["05F65B8432F8A1D9"]
 			id: "06992FD2ADA15DF5"
 			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
 			tasks: [{
 				id: "7675958BBFE828FD"
 				item: {
@@ -990,11 +1037,11 @@
 				title: "钨锭"
 				type: "item"
 			}]
-			x: 12.5d
-			y: -3.5d
+			x: 17.5d
+			y: -1.0d
 		}
 		{
-			dependencies: ["5BCDAFB5FBF37DE7"]
+			dependencies: ["3FAF92A93ACD3FEB"]
 			id: "2E7019FE5FAE5025"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "一把抓住, 顷刻炼化"
@@ -1003,8 +1050,8 @@
 				item: "thermal:machine_crucible"
 				type: "item"
 			}]
-			x: 20.5d
-			y: -1.0d
+			x: 17.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -1018,8 +1065,8 @@
 				item: "cmi:activated_graphite_chunk"
 				type: "item"
 			}]
-			x: 23.0d
-			y: -1.0d
+			x: 18.5d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1A69E7D50B29A30F"]
@@ -1031,58 +1078,73 @@
 				item: "thermal:machine_bottler"
 				type: "item"
 			}]
-			x: 23.0d
-			y: -3.5d
+			x: 20.0d
+			y: -0.5d
 		}
 		{
-			dependencies: ["1B48B80D326336F0"]
-			id: "27E40671F8C0AE58"
-			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "5242417FCFAE7643"
-				item: "thermal_extra:endothermic_dehydrator"
-				type: "item"
-			}]
-			x: 18.0d
-			y: -3.5d
-		}
-		{
-			dependencies: ["2E7019FE5FAE5025"]
+			dependencies: [
+				"5BCDAFB5FBF37DE7"
+				"2E7019FE5FAE5025"
+			]
+			icon: "cmi:activated_graphite_bucket"
 			id: "1B48B80D326336F0"
 			quest_enhance_disable_scroll_paging: false
-			tasks: [{
-				id: "366B7CAC9E140FE7"
-				item: "cmi:activated_graphite_bucket"
-				type: "item"
-			}]
-			x: 20.5d
-			y: -3.5d
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "366B7CAC9E140FE7"
+					item: "cmi:activated_graphite_bucket"
+					type: "item"
+				}
+				{
+					id: "0DB953655ECBE16D"
+					type: "checkmark"
+				}
+			]
+			x: 17.0d
+			y: 1.0d
 		}
 		{
 			dependencies: ["6B11E3F4F39E4000"]
+			icon: "cmi:hydrochloric_acid_bucket"
 			id: "77F5715BE5E563A8"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			subtitle: "是不是又咸又辣？"
-			tasks: [{
-				id: "7A1CD765E3083493"
-				item: "cmi:hydrochloric_acid_bucket"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "7A1CD765E3083493"
+					item: "cmi:hydrochloric_acid_bucket"
+					type: "item"
+				}
+				{
+					id: "38108DE93D4D24B8"
+					type: "checkmark"
+				}
+			]
 			x: 12.5d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["39171AD615D6D0C7"]
+			icon: "mekanism:hydrogen_chloride_bucket"
 			id: "6B11E3F4F39E4000"
 			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
 			subtitle: "⚡⚡卤水⚡⚡"
-			tasks: [{
-				id: "62F0715EE379D121"
-				item: "mekanism:hydrogen_chloride_bucket"
-				type: "item"
-			}]
-			x: 10.0d
-			y: -1.0d
+			tasks: [
+				{
+					id: "62F0715EE379D121"
+					item: "mekanism:hydrogen_chloride_bucket"
+					type: "item"
+				}
+				{
+					id: "2FDF16158962C927"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1A69E7D50B29A30F"]
@@ -1101,10 +1163,223 @@
 				title: "高定向热解石墨粉"
 				type: "item"
 			}]
+			x: 20.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1311CB2F207423BB"
+				"30325AE2447E2B6E"
+			]
+			id: "3FAF92A93ACD3FEB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "64A4E1DCC44C523C"
+				item: "cmi:reinforced_mechanism"
+				type: "item"
+			}]
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"1628C208DB18AE01"
+				"68120C1BF672B278"
+			]
+			id: "1311CB2F207423BB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6DCAF7BD55C11A56"
+				item: "cmi:reinforced_mechanism_augment"
+				type: "item"
+			}]
+			x: 21.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"5D62371137D6E236"
+				"67973D226A60F4DE"
+			]
+			id: "1628C208DB18AE01"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1394ACA731B6486E"
+				item: "cmi:glowstone_lumen_tube"
+				type: "item"
+			}]
 			x: 23.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["490BA0C159C3FF63"]
+			id: "30325AE2447E2B6E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6898037B19C9E5FD"
+				item: "cmi:flux_mechanism_part"
+				type: "item"
+			}]
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["75571DF52FFB121E"]
+			id: "68120C1BF672B278"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "31E7DC0E6BDF2A50"
+				item: "thermal:signalum_gear"
+				type: "item"
+			}]
+			x: 22.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["79461202D5061059"]
+			id: "5D62371137D6E236"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "03C2A7072FFD3ABC"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/lumium"
+					}
+				}
+				title: "流明锭"
+				type: "item"
+			}]
+			x: 24.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["79461202D5061059"]
+			id: "6AF99714DB316303"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "在下界哦"
+			tasks: [{
+				id: "221BD7EEB579C0B4"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:raw_materials/cobalt"
+					}
+				}
+				title: "粗钴"
+				type: "item"
+			}]
+			x: 24.0d
 			y: 1.5d
 		}
+		{
+			dependencies: ["6AF99714DB316303"]
+			id: "67973D226A60F4DE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "70B14B7B83F98BF1"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/cobalt"
+					}
+				}
+				title: "钴锭"
+				type: "item"
+			}]
+			x: 24.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"7AFE74D4AD2DAD39"
+				"45D31DC4B1BFC10C"
+			]
+			icon: "cmi:bromine_bucket"
+			id: "0FA183F6D4DDF4EA"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "6AD55F644252A214"
+					item: "cmi:bromine_bucket"
+					type: "item"
+				}
+				{
+					id: "67784017D7D17325"
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3FAF92A93ACD3FEB"]
+			id: "4702F8AD6299D019"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "很多配方都能增产"
+			tasks: [{
+				id: "1F1448F353784840"
+				item: "thermal_extra:advanced_refinery"
+				type: "item"
+			}]
+			x: 18.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["75F5E6145B16DC71"]
+			id: "3A1517EB475B6A48"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "62ED3B6A4EDA87C4"
+				item: "immersiveengineering:component_electronic_adv"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["57F9A03509BE083D"]
+			icon: "immersiveengineering:acetaldehyde_bucket"
+			id: "0EAF2135A6BF63C6"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_minimum_tasks: 1
+			tasks: [
+				{
+					id: "65E4E46E9178CA37"
+					item: "immersiveengineering:acetaldehyde_bucket"
+					type: "item"
+				}
+				{
+					id: "6B1BE45D633A6DB0"
+					type: "checkmark"
+				}
+			]
+			x: 21.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["159771EB3A9F2BED"]
+			id: "4265D44ED826C69D"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "废卤水回收计划"
+			tasks: [{
+				id: "10FA4B05722F8AB9"
+				item: "cmi:caustic_soda_solution_bucket"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
 	]
-	subtitle: ["让山峦震动, 让海洋燃烧!"]
+	subtitle: [
+		"让山峦震撼, 让海洋燃烧!"
+		"何来天堑? 统统灰飞烟灭!"
+	]
 	title: "轰山焚海"
 }

@@ -9,6 +9,505 @@
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
-	quests: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0AF001308A85560C"
+				"35ACF99876B8D228"
+				"1A3BD6FFE3939A50"
+				"57CD0A1F904901F3"
+				"653A746B4AB97F0E"
+				"3E94151772ED8AAD"
+			]
+			id: "4974E71D6DCD3588"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "5D89505A11DAC015"
+				item: "cmi:creative_mechanism"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0E91684D7DE75F87"]
+			id: "57CD0A1F904901F3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1C817DB05EA807F5"
+				item: "cmi:final_mechanism_part"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"430EF4C4DAB22EAB"
+				"7B80A151185936EB"
+			]
+			id: "0E91684D7DE75F87"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "40B8BB0189DFCBAB"
+				item: "cmi:dreamcore_innovation"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1A3BD6FFE3939A50"]
+			id: "7B80A151185936EB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4205B6D41D8276BB"
+				item: "cmi:dreamcore_seed"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["27CC42153D8E4281"]
+			id: "430EF4C4DAB22EAB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "075040F833065002"
+				item: "cmi:dreamcore_solidified_bucket"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1E0A96C7D05A7796"]
+			id: "27CC42153D8E4281"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3FB0DDDBD3B4231C"
+				item: "cmi:molten_dreamcore_bucket"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["20491E1C50823A2B"]
+			id: "1E0A96C7D05A7796"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "493AA94B283E4245"
+				item: "cmi:dreamcore_charged"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["69AA11410C39A47C"]
+			id: "20491E1C50823A2B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "58031ACC27A6BE21"
+				item: "cmi:dreamcore_pyrolysis"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["73214C60B48AF5EF"]
+			id: "69AA11410C39A47C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "248200C703D6E2F2"
+				item: "cmi:dreamcore_source"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5975117BA8AEF2FB"]
+			id: "73214C60B48AF5EF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3B05E2F773E68813"
+				item: "cmi:dreamcore_electrolized"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6E439F6AEE0C91D1"]
+			id: "5975117BA8AEF2FB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5BD85AED00C67397"
+				item: "cmi:dreamcore_enriched"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1A40CF4030B2956C"]
+			id: "6E439F6AEE0C91D1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "226F530942FC4AA1"
+				item: "cmi:dreamcore_recombine"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			id: "1A40CF4030B2956C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1D1973B406EA7DFE"
+				item: "mekanism:antiprotonic_nucleosynthesizer"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"782627F3B452694F"
+				"6F9012F8B267CD3B"
+				"23D753F39BA80D0A"
+			]
+			id: "1A3BD6FFE3939A50"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "Create: Mechanism and Innovation"
+			tasks: [{
+				id: "5AF97B646D0FE230"
+				item: "cmi:cmi_icon"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5FCBEC9D46350859"]
+			id: "782627F3B452694F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "258A7FFD70ECC76F"
+				item: "cmi:innovation_crystal_wafer"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["430EF4C4DAB22EAB"]
+			id: "6F9012F8B267CD3B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7BCAC851A8E51B40"
+				item: "cmi:dreamcore_wire"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["594152915AF8DE23"]
+			id: "23D753F39BA80D0A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2652EF8BDA291C7F"
+				item: "cmi:mechanium_ingot"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["34AB2966C45BC93D"]
+			id: "594152915AF8DE23"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7B1A6A88010950F1"
+				item: "cmi:mechanium_ore"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["21853F6BB964D648"]
+			description: [""]
+			id: "34AB2966C45BC93D"
+			qm_auto_docs: "example.md"
+			qm_auto_width: 460
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "07973D7ACFD281B6"
+				item: "cmi:antistone"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["2BEFFFC79A196F4A"]
+			id: "5FCBEC9D46350859"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3BDF573E6B6CD1BC"
+				item: "cmi:innovation_crystal_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["21853F6BB964D648"]
+			id: "2BEFFFC79A196F4A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "633FE04296C44805"
+				item: "cmi:entro_block"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"23D753F39BA80D0A"
+				"6F9012F8B267CD3B"
+			]
+			id: "653A746B4AB97F0E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "049EA132E56AF3D6"
+				item: "cmi:dreamcore_coil"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1A3BD6FFE3939A50"]
+			id: "35ACF99876B8D228"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B0B1A3B1B4C691A"
+				item: "cmi:creative_solution_bucket"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"1C59303BF87B1397"
+				"62B7A001D576B770"
+				"37FD192E39CF804E"
+			]
+			id: "0AF001308A85560C"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "各样机壳的集合"
+			tasks: [{
+				id: "79F3B29441A930D2"
+				item: "cmi:mechanium_casing"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"594655F9130F115B"
+				"653A746B4AB97F0E"
+			]
+			id: "3E94151772ED8AAD"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "!?能能?!"
+			tasks: [{
+				id: "6052C9522CB7E045"
+				item: "cmi:dtma_dreamcore_energy_core"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			id: "1C59303BF87B1397"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "你已经拥有的机壳"
+			tasks: [
+				{
+					id: "0DA5FC52D822528F"
+					item: "cmi:steel_casing"
+					type: "item"
+				}
+				{
+					id: "0E560CFFB73EA943"
+					item: "mekanism:steel_casing"
+					type: "item"
+				}
+				{
+					id: "1FB6374B40196F03"
+					item: "neoecoae:aluminum_alloy_casing"
+					type: "item"
+				}
+				{
+					id: "3DF96D3B896C8B72"
+					item: "neoecoae:black_tungsten_alloy_casing"
+					type: "item"
+				}
+			]
+			title: "更多机壳"
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["380BCC35F385FC68"]
+			description: [
+				"更省机壳的配方"
+				"毕竟黑钨机壳和铝合金机壳可不便宜"
+				"所以去做大型集成工作站吧"
+			]
+			id: "62B7A001D576B770"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "你应该也都有"
+			tasks: [
+				{
+					id: "45CD85410A3AE583"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+				{
+					id: "15ECB587F49990D9"
+					item: "create:copper_casing"
+					type: "item"
+				}
+				{
+					id: "5C79638945593E79"
+					item: "create:brass_casing"
+					type: "item"
+				}
+				{
+					id: "418E86E7D610CEBC"
+					item: "thermal:machine_frame"
+					type: "item"
+				}
+				{
+					id: "46F63753719B659A"
+					item: "cmi:smart_casing"
+					type: "item"
+				}
+				{
+					id: "4E8290420A37C8F4"
+					item: "cmi:computing_casing"
+					type: "item"
+				}
+			]
+			title: "更多更多机壳"
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3EC1592CED6C1B07"
+				"1D3BD19A05E408E9"
+			]
+			id: "594655F9130F115B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "57CC513F336DFA34"
+				item: "fluxnetworks:gargantuan_flux_storage"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"28F53D03D49DD1D1"
+				"1D3BD19A05E408E9"
+			]
+			id: "3EC1592CED6C1B07"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6FFCFDC7980C5911"
+				item: "fluxnetworks:herculean_flux_storage"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"01DAF754D4754ACD"
+				"1D3BD19A05E408E9"
+			]
+			id: "28F53D03D49DD1D1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5374DAE11CDAD955"
+				item: "fluxnetworks:basic_flux_storage"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			id: "01DAF754D4754ACD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "47933308C84C616E"
+				item: "mekanism:basic_energy_cube"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			id: "21853F6BB964D648"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5C366DBCD5F237FE"
+				item: "cmi:accelerator"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -8.0d
+		}
+		{
+			id: "1D3BD19A05E408E9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "443D67E6483657A9"
+				item: "fluxnetworks:flux_block"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			id: "37FD192E39CF804E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2D112E28ED0E36B0"
+				item: "cmi:iron_casing"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.0d
+		}
+	]
+	subtitle: ["实践是检验真理的唯一标准"]
 	title: "终焉"
 }

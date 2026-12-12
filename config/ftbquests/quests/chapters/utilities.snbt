@@ -17,25 +17,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			icon: "create:wrench"
-			id: "714D1AC6D07BEEC0"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "2655761D7F974CC2"
-				type: "xp"
-				xp: 10
-			}]
-			subtitle: "超多实用工具"
-			tasks: [{
-				id: "48D573EC7FE00A91"
-				title: "一些实用工具"
-				type: "checkmark"
-			}]
-			x: 0.0d
-			y: 1.0d
-		}
-		{
-			dependencies: ["714D1AC6D07BEEC0"]
 			description: ["建筑手杖是一种可以快速搭建方块的工具, 搭建冶炼炉或地板时可以发挥大用"]
 			hide_dependency_lines: true
 			id: "794382603730734B"
@@ -60,14 +41,11 @@
 				title: "建筑手杖"
 				type: "item"
 			}]
-			x: 4.0d
-			y: 7.0d
+			x: 0.0d
+			y: -0.5d
 		}
 		{
-			dependencies: [
-				"714D1AC6D07BEEC0"
-				"4CCF561EE0B2C3A6"
-			]
+			dependencies: ["4CCF561EE0B2C3A6"]
 			description: [
 				"输出升级可以将抽屉内的物品输出到相邻的容器方块中, 在物品栏内右键即可配置输出方向"
 				""
@@ -93,14 +71,11 @@
 				}
 			]
 			title: "传输升级"
-			x: 4.0d
+			x: 2.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"714D1AC6D07BEEC0"
-				"4CCF561EE0B2C3A6"
-			]
+			dependencies: ["4CCF561EE0B2C3A6"]
 			description: [
 				"生铁降级可以降低抽屉的存储上限, 在需要进行超短距离分流时非常实用"
 				""
@@ -121,11 +96,10 @@
 				item: "functionalstorage:iron_downgrade"
 				type: "item"
 			}]
-			x: 6.0d
+			x: 3.0d
 			y: 3.0d
 		}
 		{
-			dependencies: ["714D1AC6D07BEEC0"]
 			description: [
 				"抽屉是一种能够大量存储特定物品的设备"
 				"它既可以专注于存放单一物品以获得极高的容量, 也可以设置为存放多种物品, 但存储上限会相应降低"
@@ -157,55 +131,31 @@
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"714D1AC6D07BEEC0"
-				"4CCF561EE0B2C3A6"
-			]
+			dependencies: ["4CCF561EE0B2C3A6"]
 			description: [
 				"配置工具可以将某个抽屉上锁, 上锁后的抽屉只会接受标记过的物品或流体"
-				"合理利用配置工具可以省下不少黄铜"
-				"并且配置工具没有耐久, 只要做一个就可以用到毕业"
+				"连接工具需要和存储控制器搭配使用, 和存储控制器连接过的抽屉可以在控制器中查看并调用"
+				"合理利用这些工具可以省下不少黄铜"
+				"并且这些工具没有耐久, 只要做一个就可以用到毕业"
 			]
 			hide_dependency_lines: true
 			id: "645BA6E93229CA27"
 			quest_enhance_disable_scroll_paging: false
 			rewards: [{
+				count: 2
 				id: "7707E934906B6AEC"
 				item: "cmi:amethyst_bronze_upgrade"
 				type: "item"
 			}]
 			subtitle: "没有黄铜时的过滤神器"
-			tasks: [{
-				id: "4DCE9FB6C29C2B4A"
-				item: "functionalstorage:configuration_tool"
-				type: "item"
-			}]
-			x: 10.0d
-			y: 3.0d
-		}
-		{
-			dependencies: [
-				"714D1AC6D07BEEC0"
-				"4CCF561EE0B2C3A6"
-			]
-			description: ["连接工具需要和存储控制器搭配使用, 和存储控制器连接过的抽屉可以在控制器中查看并调用"]
-			hide_dependency_lines: true
-			icon: {
-				Count: 1
-				id: "functionalstorage:linking_tool"
-				tag: { }
-			}
-			id: "515D545E66315AF9"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "740D6D6B75B3A98A"
-				item: "cmi:amethyst_bronze_upgrade"
-				type: "item"
-			}]
-			subtitle: "一种传输方式"
 			tasks: [
 				{
-					id: "5DF7A2EB2EB12702"
+					id: "4DCE9FB6C29C2B4A"
+					item: "functionalstorage:configuration_tool"
+					type: "item"
+				}
+				{
+					id: "7A1B7A868213D859"
 					item: {
 						Count: 1
 						id: "functionalstorage:linking_tool"
@@ -214,19 +164,16 @@
 					type: "item"
 				}
 				{
-					id: "0022C564D0D9E999"
+					id: "5E08E2908A7CAD90"
 					item: "functionalstorage:storage_controller"
 					type: "item"
 				}
 			]
-			x: 12.0d
+			x: 5.0d
 			y: 3.0d
 		}
 		{
-			dependencies: [
-				"714D1AC6D07BEEC0"
-				"4CCF561EE0B2C3A6"
-			]
+			dependencies: ["4CCF561EE0B2C3A6"]
 			description: ["虚空升级可以让抽屉内的物品超过存储上限后输入进去的物品或流体自动销毁, 在处理极大产量的产线时尤为重要"]
 			hide_dependency_lines: true
 			id: "04D94D6A19BFCAD5"
@@ -243,99 +190,10 @@
 				item: "functionalstorage:void_upgrade"
 				type: "item"
 			}]
-			x: 8.0d
+			x: 4.0d
 			y: 3.0d
 		}
 		{
-			dependencies: ["714D1AC6D07BEEC0"]
-			description: [
-				"蒸汽飞轮是一种通过蒸汽驱动产生应力的设备"
-				"它不需要太大的占地, 只要你有一块稳定产出蒸汽的区域, 便能驱动飞轮持续运转"
-				"在任何时候, 它都可以作为最便捷的动力来源, 帮助你建立起基础的机械系统;"
-				"哪怕是在后期, 只要配合大型蒸汽锅炉或其他蒸汽供应方式, 也能为复杂装置提供稳定的动力支持."
-				""
-				"(我知道你在想什么, 虚空飞轮&l&c亖了喵&r&r)"
-			]
-			hide_dependency_lines: true
-			icon: "steam_letters:bronze_steam_flywheel"
-			id: "38472ADBCFC92083"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "超大应力来源"
-			tasks: [
-				{
-					id: "1C90D09FE9B703FF"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "steam_letters:steam_flywheel"
-						}
-					}
-					title: "蒸汽飞轮"
-					type: "item"
-				}
-				{
-					id: "53C8F4317D78C864"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "steam_letters:steam_engine"
-						}
-					}
-					title: "蒸汽飞轮引擎"
-					type: "item"
-				}
-			]
-			title: "蒸汽飞轮"
-			x: 4.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["714D1AC6D07BEEC0"]
-			description: [
-				"蒸汽飞轮往往需要与蒸汽产出设备搭配使用"
-				"其中, 蒸汽锅炉是一种仅需1×2空间的紧凑型设备, 相较于大型蒸汽锅炉, 它的占地更小, 搭建更加便捷"
-				""
-				"但是当内部存储的蒸汽满了之后蒸汽锅炉便会开始一边制造噪音一边爆气"
-			]
-			hide_dependency_lines: true
-			icon: "steam_letters:bronze_boiler"
-			id: "243EF0B9E933D85A"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "蒸汽产出设备"
-			tasks: [
-				{
-					id: "47D480CDA3A279AC"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "steam_letters:steam_boiler"
-						}
-					}
-					title: "锅炉"
-					type: "item"
-				}
-				{
-					id: "6A2C9E485AD75EAB"
-					item: {
-						Count: 1
-						id: "itemfilters:tag"
-						tag: {
-							value: "steam_letters:steam_burners"
-						}
-					}
-					title: "燃烧室"
-					type: "item"
-				}
-			]
-			title: "蒸汽锅炉"
-			x: 0.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["714D1AC6D07BEEC0"]
 			description: [
 				"垃圾桶可以清除垃圾, 一般用于生产线中清除废弃的流体和物品."
 				"当然我们还是更推荐您在AE2发展起来后使用物质聚合器销毁."
@@ -360,7 +218,6 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["714D1AC6D07BEEC0"]
 			description: [
 				"传说宇宙诞生之前, 时间并不存在. "
 				"第一束光划开虚无之后, 所有事物才开始拥有先后, 拥有因果, 拥有等待. "
@@ -393,10 +250,7 @@
 			y: 7.0d
 		}
 		{
-			dependencies: [
-				"4CCF561EE0B2C3A6"
-				"714D1AC6D07BEEC0"
-			]
+			dependencies: ["4CCF561EE0B2C3A6"]
 			description: ["搭配输出输入升级使用有奇效"]
 			hide_dependency_lines: true
 			id: "15080FCC44C718DD"
@@ -414,11 +268,10 @@
 				title: "流体抽屉"
 				type: "item"
 			}]
-			x: 2.0d
+			x: 1.0d
 			y: 3.0d
 		}
 		{
-			dependencies: ["714D1AC6D07BEEC0"]
 			description: ["灌注液态超经验获得无限耐久!"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -437,11 +290,10 @@
 				type: "item"
 			}]
 			title: "无限石墨电极"
-			x: 6.0d
-			y: 7.0d
+			x: 7.5d
+			y: 1.0d
 		}
 		{
-			dependencies: ["714D1AC6D07BEEC0"]
 			description: ["灌注液态超经验获得无限耐久!"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
@@ -459,11 +311,10 @@
 				}
 				type: "item"
 			}]
-			x: 8.0d
-			y: 7.0d
+			x: 8.5d
+			y: 1.0d
 		}
 		{
-			dependencies: ["714D1AC6D07BEEC0"]
 			description: [
 				"物品栏左上角有一个按钮"
 				"可以选择禁用一些声音"
@@ -484,16 +335,6 @@
 			y: 7.0d
 		}
 		{
-			dependencies: ["714D1AC6D07BEEC0"]
-			description: [
-				"将工业平台方块放置在你希望放置&3基地&r的位置, 然后用任意石头右键, 即可展开工业平台."
-				"&4注意&f"
-				"1.工业平台展开时, 会以其所在高度为顶层生成平台；"
-				"2.当用扳手右键时, 会在四种类型中来回切换；"
-				"3.以工业平台方块所在高度为顶层, 若其下5格范围内没有方块填充, 工业平台展开时会在该范围内所有空位填充石头(不会替换已有方块)；"
-				"4.工业平台展开时会&4清空&f其上(包括其所在高度)5格的&6所有&f方块展开前可用扳手&6shift+右键&f选择是否清空), 且不会产生掉落物.(&6务必注意！&f)"
-				"工业平台将会主动适配区块, 并以警戒线标明区块边界, 辅助玩家按区块规划设备."
-			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			icon: "industrial_platform:industrial_platform"
@@ -507,7 +348,7 @@
 			subtitle: "搭建基地的好帮手"
 			tasks: [{
 				id: "47E8C062AA7F9EF7"
-				title: "知道了!"
+				title: "领取启动资金"
 				type: "checkmark"
 			}]
 			title: "工业平台"
@@ -515,7 +356,6 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["714D1AC6D07BEEC0"]
 			hide_dependency_lines: true
 			id: "3DD175AC87EB32EA"
 			quest_enhance_disable_scroll_paging: false
@@ -530,51 +370,6 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["714D1AC6D07BEEC0"]
-			description: [
-				"将&6流体池&f方块放置在你希望放置的位置, 然后用任意石头右键, 即可展开流体池."
-				"注意: "
-				"1.流体池会自动吸附区块, 无需刻意放置在区块边角；"
-				"2.在填充液体前, 请确认该流体能在超过&610000格&f时被软管滑轮判定为&6无限&f；"
-				"2.流体池展开时, 会&6以其所在高度为顶层&f生成流体池；"
-				"3.流体池展开时会清空其所在高度及以下空间&616*16*63(深度)&f的方块(&4不产生掉落物&f), 请确认展开时该范围内没有重要设备；"
-				"4.流体池实际空间大于&610000格&f, 如果发现使用软管滑轮填充液体时不会产生新的流体源, 说明其已经符合无限条件, 无需继续填充(如果你有美学要求, 可以&6手动&f填充剩余的部分)"
-			]
-			hide_dependency_lines: true
-			id: "64E519AA358DD04C"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "一键生成万格流体池(当然需要你自己填充)"
-			tasks: [{
-				id: "3F948671C7F78B31"
-				item: "industrial_platform:fluid_pool"
-				type: "item"
-			}]
-			x: 8.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["714D1AC6D07BEEC0"]
-			hide_dependency_lines: true
-			id: "0E0683A73BB85ABC"
-			quest_enhance_disable_scroll_paging: false
-			subtitle: "♻️环保♻️"
-			tasks: [{
-				id: "56F470DC8CF20FF6"
-				item: {
-					Count: 1
-					id: "itemfilters:tag"
-					tag: {
-						value: "steam_letters:steam_solar_boiler"
-					}
-				}
-				title: "太阳能锅炉"
-				type: "item"
-			}]
-			x: 2.0d
-			y: 5.0d
-		}
-		{
-			dependencies: ["714D1AC6D07BEEC0"]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
 			id: "531B040688E8A067"
@@ -585,8 +380,8 @@
 				item: "minecraft:lava_bucket"
 				type: "item"
 			}]
-			x: 10.0d
-			y: 7.0d
+			x: 3.0d
+			y: -0.5d
 		}
 		{
 			dependencies: ["76DD35F7BAB2AF34"]
@@ -599,8 +394,27 @@
 				item: "cmi:handheld_crafting_table"
 				type: "item"
 			}]
-			x: 12.0d
-			y: 7.0d
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			description: [
+				"肥料掺了金坷垃, 不流失, 不蒸发, 零浪费"
+				"肥料掺了金坷垃, 吸收两米以下的氮磷钾"
+				"肥料掺了金坷垃, 小麦亩产一千八"
+			]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			id: "3210A2D63A1973C2"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "金坷垃好处都有啥, 谁说对了就给他"
+			tasks: [{
+				id: "42EA9985A6FC6339"
+				item: "cmi:fertilizer"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
 		}
 	]
 	title: "实用工具"

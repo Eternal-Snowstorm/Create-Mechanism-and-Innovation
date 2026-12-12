@@ -7,7 +7,38 @@
 	id: "677DD93464AC2B4A"
 	order_index: 2
 	quest_enhance_decorative_lines: [ ]
-	quest_enhance_hidden_dependency_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [
+		{
+			dependency: "q:2e72074b83610585"
+			reveal_on_hover: 0b
+			source: "q:62ae5792794b8426"
+		}
+		{
+			dependency: "q:2e72074b83610585"
+			reveal_on_hover: 0b
+			source: "q:1435cb21347437aa"
+		}
+		{
+			dependency: "q:2e72074b83610585"
+			reveal_on_hover: 0b
+			source: "q:911e9043e7593e1"
+		}
+		{
+			dependency: "q:2802f9503eb14965"
+			reveal_on_hover: 0b
+			source: "q:6c004f5fa5e6de6a"
+		}
+		{
+			dependency: "q:2e72074b83610585"
+			reveal_on_hover: 0b
+			source: "q:78211b7ce1761d94"
+		}
+		{
+			dependency: "q:2e72074b83610585"
+			reveal_on_hover: 0b
+			source: "q:280fb8ef55210c6c"
+		}
+	]
 	quest_links: [ ]
 	quests: [
 		{
@@ -44,8 +75,8 @@
 				}
 			]
 			title: "非常重要的合金!"
-			x: -5.0d
-			y: 0.5d
+			x: -2.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["2E72074B83610585"]
@@ -83,8 +114,8 @@
 				}
 			]
 			title: "冶炼炉"
-			x: -7.0d
-			y: 0.5d
+			x: -4.0d
+			y: 2.5d
 		}
 		{
 			dependencies: [
@@ -102,8 +133,8 @@
 				item: "cmi:railway_mechanism"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 1.5d
+			x: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2FE21275DACCE692"]
@@ -128,8 +159,8 @@
 				title: "致密坚固板"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 2.5d
+			x: -4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2E72074B83610585"]
@@ -154,21 +185,23 @@
 				title: "坚固板"
 				type: "item"
 			}]
-			x: -7.0d
-			y: 2.5d
+			x: -5.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["6FE26470A8A3B7B1"]
+			dependencies: ["2CE848599231C333"]
+			description: ["*待添加剧情文本*"]
 			icon: "create:track_station"
 			id: "2E72074B83610585"
 			quest_enhance_disable_scroll_paging: false
+			size: 1.5d
 			tasks: [{
 				id: "4AD5422AE72805BE"
 				title: "汽鸣铁道"
 				type: "checkmark"
 			}]
-			x: -9.0d
-			y: 1.5d
+			x: -6.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["6BA8D6727D497F84"]
@@ -183,12 +216,8 @@
 			}]
 			shape: "hexagon"
 			size: 1.0d
+			subtitle: "关于列车搭建具体知识请查阅思索"
 			tasks: [
-				{
-					id: "3537A7A71306AEB3"
-					item: "railways:track_coupler"
-					type: "item"
-				}
 				{
 					id: "03738EBAE6036F28"
 					item: "create:track_station"
@@ -200,19 +229,22 @@
 					type: "item"
 				}
 				{
-					id: "6E111E41FCDEFEB3"
-					item: "create:track_observer"
-					type: "item"
-				}
-				{
-					id: "723C1D283B51E406"
-					item: "create:track_signal"
+					count: 64L
+					id: "4DD3816D33FCF15F"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "create:tracks"
+						}
+					}
+					title: "任意轨道"
 					type: "item"
 				}
 			]
 			title: "列车套件"
-			x: -1.0d
-			y: 3.5d
+			x: -2.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["2FE21275DACCE692"]
@@ -224,8 +256,8 @@
 				item: "create:schedule"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 3.5d
+			x: -4.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -311,8 +343,8 @@
 				}
 			]
 			title: "来自远方的矿石"
-			x: -3.0d
-			y: 4.5d
+			x: -2.0d
+			y: -3.0d
 		}
 		{
 			dependencies: ["2F00DD29F68238BA"]
@@ -326,8 +358,8 @@
 				item: "steam_letters:steam_mechanism"
 				type: "item"
 			}]
-			x: -1.0d
-			y: -0.5d
+			x: 0.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["5BB078BA5116FE68"]
@@ -371,8 +403,8 @@
 				}
 			]
 			title: "人类的科技就是烧开水..."
-			x: 1.0d
-			y: -1.5d
+			x: 0.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["12CEF39F02D4EB3A"]
@@ -411,8 +443,8 @@
 				}
 			]
 			title: "...当然烧了开水也得用"
-			x: 4.0d
-			y: -1.5d
+			x: 0.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["5BB078BA5116FE68"]
@@ -468,8 +500,8 @@
 				}
 			]
 			title: "潜水套装"
-			x: 1.0d
-			y: 0.5d
+			x: 3.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["08A35C2D450B20F3"]
@@ -495,8 +527,8 @@
 				title: "前往下界维度"
 				type: "dimension"
 			}]
-			x: 4.0d
-			y: 1.5d
+			x: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["667B8EFCF3ACD51D"]
@@ -504,11 +536,13 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [
 				{
+					count: 64L
 					id: "48CBA68351FB5DCC"
 					item: "minecraft:magma_block"
 					type: "item"
 				}
 				{
+					count: 64L
 					id: "5BBBEB9AF7A2FF30"
 					item: {
 						Count: 1
@@ -530,6 +564,7 @@
 					type: "item"
 				}
 				{
+					count: 64L
 					id: "1679D021A6195D70"
 					item: {
 						Count: 1
@@ -542,9 +577,9 @@
 					type: "item"
 				}
 			]
-			title: "下界的一些材料"
-			x: 4.0d
-			y: 3.5d
+			title: "关键材料收集"
+			x: 7.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["2802F9503EB14965"]
@@ -564,11 +599,15 @@
 				}
 			]
 			title: "熔铸炉碎片"
-			x: 4.0d
-			y: 5.5d
+			x: 9.0d
+			y: 2.5d
 		}
 		{
-			dependencies: ["470156018DA261F4"]
+			dependencies: [
+				"470156018DA261F4"
+				"6A17821C6A1715D2"
+				"6C004F5FA5E6DE6A"
+			]
 			id: "4A19D6FEC975D2B9"
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"
@@ -579,8 +618,8 @@
 				item: "cmi:nether_mechanism"
 				type: "item"
 			}]
-			x: 7.0d
-			y: 3.0d
+			x: 11.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["4A19D6FEC975D2B9"]
@@ -603,7 +642,7 @@
 					type: "item"
 				}
 			]
-			shape: "gear"
+			shape: "hexagon"
 			size: 2.0d
 			subtitle: "冶炼炉分支"
 			tasks: [
@@ -636,21 +675,23 @@
 				}
 			]
 			title: "熔铸炉"
-			x: 10.0d
-			y: 3.0d
+			x: 13.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["4A19D6FEC975D2B9"]
+			description: ["当然你也可以自己抓一只幸运观众"]
 			id: "04004B46385E2AF2"
 			quest_enhance_disable_scroll_paging: false
-			size: 1.0d
+			shape: "gear"
+			subtitle: "这个小盒才是你永远的家"
 			tasks: [{
 				id: "01452F41DB130491"
 				item: "create:blaze_burner"
 				type: "item"
 			}]
-			x: 8.5d
-			y: 1.5d
+			x: 11.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["5BB078BA5116FE68"]
@@ -661,11 +702,18 @@
 				item: "vintageimprovements:vacuum_chamber"
 				type: "item"
 			}]
-			x: 1.0d
-			y: -0.5d
+			x: 0.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["78250BAEED3506BA"]
+			description: [
+				"在&6压缩机&r内处理掺入&e硫粉&r的&a植物胶乳&r时, 同步注入&b蒸汽&r可显著提升反应热传导与交联效率, 从而大幅提高&6硫化橡胶&r的最终产量."
+				""
+				"从重工产线角度看, &b蒸汽&r不仅能加速橡胶分子链的硫化交联, 还能降低单次压制周期的能耗损耗, 是扩大高阶弹性材料吞吐量的关键增效手段--至于为什么热腾腾的蒸汽加进黏液胶乳里能把产量顶上去, &bL-01&r 系统只管算账, 不管解释这份莫名其妙的工业玄学."
+				""
+				"建议在&6硫化橡胶&r产线进入规模化阶段后尽早接入稳定的&b蒸汽&r管网, 兼顾高产出与低单位成本."
+			]
 			id: "4C2F1D5F0FAA50F3"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "更高效的方式"
@@ -674,11 +722,12 @@
 				item: "cmi:cured_rubber_bucket"
 				type: "item"
 			}]
-			x: 4.0d
-			y: -0.5d
+			x: 0.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["12CEF39F02D4EB3A"]
+			hide_until_deps_complete: true
 			id: "3426EEB10B251CA4"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "♻️环保模式♻️"
@@ -695,8 +744,8 @@
 				type: "item"
 			}]
 			title: "整点太阳能的"
-			x: 2.5d
-			y: -2.5d
+			x: 1.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["470156018DA261F4"]
@@ -756,8 +805,8 @@
 					type: "item"
 				}
 			]
-			x: 7.0d
-			y: 5.5d
+			x: 9.0d
+			y: 4.5d
 		}
 		{
 			dependencies: ["2F00DD29F68238BA"]
@@ -782,8 +831,8 @@
 				title: "流体管道"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 1.0d
+			x: -2.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["5227B74E4F8FF3F5"]
@@ -808,8 +857,8 @@
 				type: "item"
 			}]
 			title: "升级太麻烦?"
-			x: 6.0d
-			y: -1.5d
+			x: 1.5d
+			y: -0.5d
 		}
 		{
 			dependencies: ["2F00DD29F68238BA"]
@@ -827,33 +876,371 @@
 				item: "steam_letters:bronze_steam_pump"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 0.0d
+			x: -1.5d
+			y: 4.0d
 		}
 		{
 			dependencies: ["6BA8D6727D497F84"]
+			description: [
+				"使用说明："
+				"将&e轨道放置器&f放在起点；用&b地图定位器&f右击终点"
+				"*&c地面&f*，再右击&e轨道放置器&f"
+				"顶面的两个框用于设定转弯半径和铺路材料"
+				"看向已绑定终点的&e轨道放置器&f会显示需要的材料"
+				"用&b任意一种轨道&f右键&e轨道放置器&f更改铺设的轨道类型"
+				"将需要的材料放在*&c周围的容器里&f*（和蓝图大炮一样）"
+				"最后，用&4红石信号&f激活轨道放置器完成铺设"
+			]
 			icon: "railway_automation:track_placer"
 			id: "09E6EA6DD3C19844"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				id: "4A705F318F9A1BD9"
-				item: {
-					Count: 1
-					id: "createdieselgenerators:track_layers_bag"
-					tag: { }
+			rewards: [
+				{
+					id: "4A705F318F9A1BD9"
+					item: {
+						Count: 1
+						id: "createdieselgenerators:track_layers_bag"
+						tag: { }
+					}
+					type: "item"
 				}
-				type: "item"
-			}]
+				{
+					id: "2590FC01354339DC"
+					item: "railway_automation:map_locator"
+					type: "item"
+				}
+			]
+			subtitle: "拉铁轨哈哈"
 			tasks: [{
 				id: "5AF3CA0ED44780FE"
 				item: "railway_automation:track_placer"
 				type: "item"
 			}]
 			title: "自动铺铁轨?!"
-			x: 1.0d
-			y: 2.5d
+			x: -0.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"04004B46385E2AF2"
+				"403220A7B9A4642E"
+			]
+			id: "3EFCFE15DC6DA5E2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "这又何尝不是一种肾上腺素"
+			tasks: [{
+				id: "7CD0B32A56FC5A47"
+				item: "create:blaze_cake"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"62AE5792794B8426"
+				"1435CB21347437AA"
+				"78211B7CE1761D94"
+			]
+			id: "403220A7B9A4642E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "49F27E1900FC7FF2"
+				item: "create:blaze_cake_base"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"2E72074B83610585"
+				"0911E9043E7593E1"
+			]
+			dependency_requirement: "one_started"
+			icon: "minecraft:milk_bucket"
+			id: "62AE5792794B8426"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "0B2A43FB88790A23"
+					item: "minecraft:milk_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7F0EC02EA3F84E2A"
+					title: "牛奶"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2E72074B83610585"]
+			id: "1435CB21347437AA"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4133ECE8DA888337"
+				item: "create:cinder_flour"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["280FB8EF55210C6C"]
+			id: "78211B7CE1761D94"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0870C9FBE381D04E"
+				item: "minecraft:sugar"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5227B74E4F8FF3F5"]
+			description: [
+				"只使用小锅炉生产蒸汽的效率可能还嫌不够"
+				"&bL-01&r 经过评估, 认为将设备相连后使用&9超级燃烧&r态的燃烧室"
+				"可以更快的生产大量蒸汽"
+				"为其加装&6过热蒸汽组件&r可以直接生产&d过热蒸汽&r"
+			]
+			id: "53A02C48E43ECF94"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "多快好省的烧开水"
+			tasks: [
+				{
+					count: 4L
+					id: "38727D9CA555680E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "steam_letters:steam_boiler"
+						}
+					}
+					title: "蒸汽锅炉"
+					type: "item"
+				}
+				{
+					id: "432A69E466B4D843"
+					item: "steam_letters:sh_steam_component"
+					type: "item"
+				}
+			]
+			title: "大型蒸汽锅炉"
+			x: 0.5d
+			y: -2.25d
+		}
+		{
+			dependencies: ["2E72074B83610585"]
+			description: [
+				"🐮😅"
+				"{image:cmi:textures/images/meme/cow.png width:199 height:199 align:center fit:true}"
+			]
+			icon: "create:deployer"
+			id: "0911E9043E7593E1"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1F4692B0CB89ECCA"
+				type: "xp"
+				xp: 1145
+			}]
+			subtitle: "来吧 坐上黄金王座"
+			tasks: [
+				{
+					id: "60FBF4624A21C463"
+					item: "create:deployer"
+					type: "item"
+				}
+				{
+					id: "5CF36BD780E8E4A9"
+					item: "create:item_drain"
+					type: "item"
+				}
+				{
+					id: "0EB2BD04E3A6ED3D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "create:seats"
+						}
+					}
+					title: "坐垫"
+					type: "item"
+				}
+			]
+			title: "你知道我要说什么"
+			x: 10.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["79EF51A3C7D8075C"]
+			id: "6A17821C6A1715D2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "27A54E199A3E0A9D"
+				item: "cmi:magical_mechanism_part"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2802F9503EB14965"]
+			description: ["加热搅拌灵魂沙即可，不需要种下界藤蔓"]
+			icon: "tconstruct:liquid_soul_bucket"
+			id: "6C004F5FA5E6DE6A"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "感觉隐隐约约能听到尖叫声..."
+			tasks: [
+				{
+					id: "62143A0495796A6A"
+					item: "tconstruct:liquid_soul_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1DC8601E45E23538"
+					title: "液态灵魂"
+					type: "checkmark"
+				}
+			]
+			title: "Tip：液态灵魂"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["52AE29C9BB2B6F00"]
+			description: [
+				"将&e金&r和&b银&r混合后, &e琥珀金&r就出现了"
+				"作为一种&6导电性能还不错&r的合金材料, 琥珀金被大量用于&9电力传输&r与&9用电器制造&r"
+			]
+			id: "5F0BB5EE6AFEE840"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "低电阻合金"
+			tasks: [{
+				count: 8L
+				id: "6D13E1209F08F9B9"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/electrum"
+					}
+				}
+				title: "琥珀金锭"
+				type: "item"
+			}]
+			title: "琥珀金"
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5F0BB5EE6AFEE840"]
+			description: [
+				"结构搭建好后使用右键中心的伊甸水晶就可以开启传送门, 传送门开启时会有5道落雷, 还请小心！"
+				""
+				"{image:cmi:textures/images/eden/portal.png width:138 height:114 align:center fit:true}"
+			]
+			icon: "cmi:eden_crystal"
+			id: "30665E701364CEE8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "Keep me from the cages under the control"
+			tasks: [
+				{
+					id: "62970D4C5F334E84"
+					item: "cmi:eden_crystal"
+					type: "item"
+				}
+				{
+					id: "6D927822B3B061F8"
+					item: "cmi:astral_core"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "682B20FB7EB98377"
+					item: "create:brass_block"
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "02E78C4D599922E6"
+					item: "cmi:brass_stairs"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "265C5E18F5A85D6A"
+					item: "minecraft:amethyst_block"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "26EC5635E250B87E"
+					item: "minecraft:amethyst_cluster"
+					type: "item"
+				}
+			]
+			title: "前往伊甸星环"
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["30665E701364CEE8"]
+			description: [
+				"炼钢的必要材料, 用来做炉子的"
+				"{image:cmi:textures/images/eden/kaolinite.png width:199 height:199 align:center fit:true}"
+			]
+			id: "71CAA61984378CFA"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "你需要这个"
+			tasks: [{
+				id: "0BF7B14CA3094226"
+				item: "cmi:kaolinite_ball"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2E72074B83610585"]
+			description: [
+				"别费劲巴拉的粉碎甘蔗制糖了"
+				"不妨试试在工作盆里冲压然后分液产糖浆，加热搅拌得到糖"
+			]
+			id: "280FB8EF55210C6C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "200C2C8C12B283CB"
+				item: "minecraft:sugar_cane"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -2.0d
 		}
 	]
-	subtitle: ["来自蒸汽的信"]
+	subtitle: [
+		"火车带着蒸汽滚滚而来"
+		"远方与诗从此同样触手可及"
+	]
 	title: "汽鸣铁道"
 }
