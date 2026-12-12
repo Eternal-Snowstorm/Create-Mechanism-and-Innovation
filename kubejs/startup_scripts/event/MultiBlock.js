@@ -12,7 +12,7 @@ IEEvents.multiblockForm((event) => {
 
 	const Multiblocks = Object.freeze({
 		IE: Object.freeze({
-			ALLOT_SMELTER: "alloy_smelter",
+			ALLOY_SMELTER: "alloy_smelter",
 			ASSEMBLER: "assembler",
 			AUTO_WORKBENCH: "auto_workbench",
 			BLAST_FURNACE: "blast_furnace",
@@ -67,6 +67,6 @@ IEEvents.multiblockForm((event) => {
 		return false
 	}
 
-	disableMultiblock(Namespace.IE, Multiblocks.IE.ALLOT_SMELTER)
+	disableMultiblock(Namespace.IE, Multiblocks.IE.ALLOY_SMELTER)
 	disableMultiblock(Namespace.IE, Multiblocks.IE.CRUSHER)
 })
