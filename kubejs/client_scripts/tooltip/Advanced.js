@@ -1,6 +1,9 @@
 let $FontHelper$Palette =
 	Java.loadClass("net.createmod.catnip.lang.FontHelper$Palette")
 
+let $Tag =
+	Java.loadClass("net.minecraft.nbt.Tag")
+
 ItemEvents.tooltip((event) => {
 	// 制作组fumo
 	addAdvancedTooltip("cmi:re_construction")
@@ -45,9 +48,7 @@ ItemEvents.tooltip((event) => {
 		if (item.hasNBT()) {
 			let nbt = item.getNbt()
 
-			let x = nbt.x
-			let y = nbt.y
-			let z = nbt.z
+			let {x, y, z} = nbt
 
 			let dimId = nbt.dim
 
@@ -199,4 +200,88 @@ ItemEvents.tooltip((event) => {
 			tooltip.add(Component.empty())
 		}
 	})
+
+	event.addAdvanced("create:rare_up_package", (item, advanced, tooltip) => {
+		if (item.hasNBT()) {
+			tooltip.add(Component.empty())
+
+			/**
+			 * {Items:{Items:[{Count:1b,Slot:0,id:"minecraft:stone"}],Size:9}}
+			 */
+			let nbt = item.getNbt()
+
+			// 拿 Items 项
+			getTag(nbt, "Items", "Compound", (
+				/**
+				 * {Items:[{Count:1b,Slot:0,id:"minecraft:stone"}],Size:9}
+				 */
+				itemsDefinieTag
+			) => {
+				getTag(itemsDefinieTag, "Items", "List", (
+					/**
+					 * [{Count:1b,Slot:0,id:"minecraft:stone"}]
+					 * @type {Internal.ListTag}
+					 */
+					itemsList
+				) => { 
+					itemsList.forEach((
+						/**
+						 * {Count:1b,Slot:0,id:"minecraft:stone"}
+						 * @type {Internal.CompoundTag}
+						 */
+						itemTag
+					) => {
+						getTag(itemTag, "id", "String", (
+							/**
+							 * "minecraft:stone"
+							 * @type {string}
+							 */
+							itemId
+						) => {
+							getTag(itemTag, "Count", "Byte", (
+								/**
+								 * 1
+								 * @type {number}
+								 */
+								itemCount
+							) => {
+								tooltip.add(
+									Component.literal(`{${itemId}, 1}`)
+										.append(Item.of(itemId, itemCount).getDisplayName())
+										.append(Component.literal(` x${itemCount}`))
+										.green()
+								)
+							})
+						})
+					})
+				}, $Tag.TAG_COMPOUND)
+			})
+
+			tooltip.add(Component.empty())
+		}
+	})
+
+	/**
+	 * @param {Internal.CompoundTag_} nbt 
+	 * @param {string} name 
+	 * @param {"Byte" | "Short" | "Int" | "Long" | "Float" | "Double" | "ByteArray" | "IntArray" | "LongArray" | "String" | "Boolean" | "Compound" | "List"} get
+	 * @param {(tag: Internal.CompoundTag | boolean | number | string | number[] | Internal.ListTag) => void} operation 
+	 * @param {number} [listType] 
+	 * @return {boolean}
+	 */
+	function getTag(nbt, name, get, operation, listType) {
+		if (nbt.contains(name)) {
+			try {
+				operation((get === "List")? (nbt.getList(name, listType || $Tag.TAG_COMPOUND)): (nbt[`get${get}`](name)))
+				return true
+			} catch (error) {
+				console.warn("Operation error!")
+				console.warn(error)
+				return false
+			}
+		} else {
+			console.warn(`No ${name} tag in a spawned package!`)
+			return false
+		}
+	}
 })
