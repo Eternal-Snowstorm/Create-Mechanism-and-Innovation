@@ -1,0 +1,26 @@
+filename = 'caupona-1.20.1-0.4.14.jar'
+name = 'Caupona'
+side = ''
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'caupona-1.20.1-0.4.14.jar'
+
+[download]
+hash = '18a7d7e0e1847a52dd71648de56b3f0bf54fca2f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7112017
+project-id = 656147
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '306770'
+type = 'OPTIONAL'

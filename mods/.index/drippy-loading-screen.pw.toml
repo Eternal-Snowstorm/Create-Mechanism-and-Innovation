@@ -1,28 +1,28 @@
-filename = 'drippyloadingscreen_forge_3.2.0_MC_1.20.1.jar'
+filename = 'drippyloadingscreen_forge_3.2.1_MC_1.20.1.jar'
 name = 'Drippy Loading Screen'
 side = 'client'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '[Forge] v3.2.0 MC 1.20.1'
+x-prismlauncher-version-number = '[Forge] v3.2.1 MC 1.20.1'
 
 [download]
-hash = '3139689f7cf420a47422ad1d39a4d058fd836c52'
+hash = 'faa2d180913ddae586c8d67195defcd4ac57ff71'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10090162
+file-id = 10238412
 project-id = 511770
 
 [[x-prismlauncher-dependencies]]
-addonId = '367706'
+addonId = '410295'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '410295'
+addonId = '367706'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]

@@ -1,20 +1,25 @@
-filename = 'ftb-chunks-forge-2001.3.8.jar'
-name = 'FTB Chunks (NeoForge)'
-side = ''
+filename = 'ftb-chunks-forge-2001.3.9.jar'
+name = 'FTB Chunks'
+side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'ftb-chunks-forge-2001.3.8.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[FORGE][1.20.1] FTB Chunks 2001.3.9'
 
 [download]
-hash = 'ee2d0cdac6d2ca31f43da30f76dff8c6bae9d687'
+hash = 'f825a9f97817c7d918f4b35078919c59bfbe7123'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8216874
+file-id = 10218557
 project-id = 314906
+
+[[x-prismlauncher-dependencies]]
+addonId = '404465'
+type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = '419699'
@@ -26,8 +31,4 @@ type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '404468'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '404465'
 type = 'REQUIRED'

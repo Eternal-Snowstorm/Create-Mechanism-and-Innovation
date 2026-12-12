@@ -369,23 +369,17 @@ ServerEvents.recipes((event) => {
 		.time(20 * 50)
 		.build()
 
-	// endregion
-
 	// 草木灰肥料
 	event.custom({
 		type: "immersiveengineering:fertilizer",
 		growthModifier: 1.2,
-		input: {
-			tag: "forge:plant_ash"
-		}
+		input: Ingredient.of("#forge:plant_ash")
 	})
 
 	// 金坷垃
 	event.custom({
 		type: "immersiveengineering:fertilizer",
 		growthModifier: 2.5,
-		input: {
-			tag: "forge:dusts/fertilizer"
-		}
+		input: Ingredient.of("#forge:dusts/fertilizer")
 	})
 })

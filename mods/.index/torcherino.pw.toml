@@ -1,18 +1,19 @@
-filename = 'Torcherino-forge-1.20.1-20.0.0.jar'
+filename = 'Torcherino-forge-1.20.1-20.1.0.jar'
 name = 'Torcherino'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
-x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Forge 1.20.1] 20.0.0'
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Torcherino-forge-1.20.1-20.1.0.jar'
 
 [download]
-hash = '013680b29aac6438a970fe713342f2f61658c4e8'
+hash = 'd8dff64385532b9facf11e7b272572e0d3e8b6c7'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 4722725
+file-id = 10209666
 project-id = 236794
