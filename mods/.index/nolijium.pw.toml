@@ -2,8 +2,9 @@ filename = 'nolijium-0.1.3.jar'
 name = 'Nolijium'
 side = ''
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = true
 x-prismlauncher-mc-versions = [ '1.20.1', '1.21', '1.21.1' ]
-x-prismlauncher-release-type = 'release'
+x-prismlauncher-release-type = 'Release'
 x-prismlauncher-version-number = '0.1.3'
 
 [download]

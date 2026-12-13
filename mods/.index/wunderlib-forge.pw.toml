@@ -1,18 +1,19 @@
-filename = 'WunderLib-20.0.1.jar'
-name = 'WunderLib Forge'
-side = 'server'
+filename = 'WunderLib-20.0.2.jar'
+name = 'WunderLib'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'WunderLib-20.0.1 [1.20.1]'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'WunderLib-20.0.2 [1.20.1]'
 
 [download]
-hash = '6a46259eb5cbf8d37697a20dfe7238ed180e4602'
+hash = 'cb5f541dd6a0cf2f46449ec8e372daf65229ff28'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7486522
+file-id = 10241548
 project-id = 1435097
