@@ -1,3 +1,6 @@
+let $Integer =
+	Java.loadClass("java.lang.Integer")
+
 ServerEvents.recipes((event) => {
 	let { thermal } = event.getRecipes()
 
@@ -222,7 +225,7 @@ ServerEvents.recipes((event) => {
 
 		/**
 		 * 
-		 * @type {{ie: {type: "immersiveengineering:cloche", input: Internal.JsonObject, soil: Internal.JsonObject, results: Internal.JsonObject[], render: {type: "crop" | "generic", block: Special.Block}, time: number}, thermal: {results: (Internal.OutputFluid_ | OutputItem_)[], ingredients: (Internal.InputFluid_ | InputItem_)[], water: number, energy: number}, mekmm: {type: "mekmm:planting", itemInput: {ingredient: Internal.JsonObject}, gasInput: {gas: ResourceLocation_,  amount?: number}, mainOutput: Internal.JsonObject, secondaryOutput?: Internal.JsonObject, secondaryChance?: number}}}
+		 * @type {{ie: {type: "immersiveengineering:cloche", input: Internal.JsonObject, soil: Internal.JsonObject, results: Internal.JsonObject[], render: {type: "crop" | "generic", block: Special.Block}, time: number}, thermal: {results: (Internal.OutputFluid_ | OutputItem_)[], ingredients: (Internal.InputFluid_ | InputItem_)[], water: number, energy: number}, mekmm: {type: "mekmm:planting", itemInput: Internal.JsonObject, gasInput: {gas: ResourceLocation_,  amount?: number}, mainOutput: Internal.JsonObject, secondaryOutput?: Internal.JsonObject, secondaryChance?: number}}}
 		 */
 		this.recipes = {
 			ie: {
@@ -244,9 +247,7 @@ ServerEvents.recipes((event) => {
 			},
 			mekmm: {
 				type: "mekmm:planting",
-				itemInput: {
-					ingredient: undefined
-				},
+				itemInput: undefined,
 				gasInput: MekType.Gas.of("mekmm:nutrient_solution")
 			}
 		}
@@ -306,7 +307,7 @@ ServerEvents.recipes((event) => {
 		this.recipes.mekmm = builder.recipe
 		this.outputs = builder.outputs
 		this.outputsJson = [builder.recipe.mainOutput]
-		this.ingredients.main = builder.item
+		this.ingredients.main = builder.input
 
 		if (builder.recipe.secondaryOutput) {
 			let _secondary = builder.recipe.secondaryOutput.deepCopy()
@@ -333,8 +334,8 @@ ServerEvents.recipes((event) => {
 				 * @returns 
 				 */
 				let _outputAt = (index) => {
-					let _stack = notUndefinedValue(this.outputsJson[index], Item.getEmpty().toJson()).deepCopy()
-					_stack["addProperty(java.lang.String,java.lang.Number)"]("Slot", index - 1)
+					let _stack = notUndefinedValue(this.outputsJson[index], Item.getEmpty().toJson()).deepCopy().asJsonObject
+					_stack["addProperty(java.lang.String,java.lang.Number)"]("Slot", $Integer.valueOf(index - 1))
 					return _stack
 				}
 				this.recipes.mekmm.mainOutput = this.outputsJson[0]
@@ -397,7 +398,7 @@ ServerEvents.recipes((event) => {
 	PlantsRecipeIntegrationBuilder.prototype.syncInput = function () {
 		this.recipes.ie.soil = this.ingredients.soil.toJson()
 		this.recipes.ie.input = this.ingredients.main.toJson()
-		this.recipes.mekmm.itemInput.ingredient = this.ingredients.main.toJson()
+		this.recipes.mekmm.itemInput = this.ingredients.main.toJson()
 		this.recipes.thermal.ingredients = [this.ingredients.main]
 
 		return this
@@ -554,6 +555,7 @@ ServerEvents.recipes((event) => {
 	new PlantsRecipeIntegrationBuilder()
 		.fromClocheRecipeBuilder(oak_test)
 		.syncOutput("plant_bundle")
+		.syncInput()
 		.build("cmi:popoppopopopopoppopp")
 
 	// 小麦种子：主产物小麦种子，副产物小麦
@@ -564,6 +566,7 @@ ServerEvents.recipes((event) => {
 				.gas("mekanism:oxygen", 2)
 				.secondary("minecraft:redstone", 0.95)
 		)
+		.render("crop", "minecraft:wheat")
 		.setSoil("minecraft:farmland")
 		.setGas("mekmm:nutrient_solution", 50)
 		.syncInput()
