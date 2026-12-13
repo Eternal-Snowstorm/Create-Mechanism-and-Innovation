@@ -36,7 +36,6 @@ EntityEvents.spawned("create:package", (event) => {
 				return false
 			}
 		} else {
-			console.warn(`No ${name} tag in a spawned package!`)
 			return false
 		}
 	}

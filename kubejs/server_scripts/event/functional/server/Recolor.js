@@ -11,6 +11,8 @@ BlockEvents.rightClicked((event) => {
 	// 从 AE2 的 16 种有效颜色中随机选一种
 	const VALID_COLORS = $AEColor.VALID_COLORS
 	let color = VALID_COLORS.get(Math.floor(Math.random() * VALID_COLORS.size()))
+	const DYE_COLOR_GROUP =  CmiGlobal.DYE_COLOR_GROUP
+	let colorString = DYE_COLOR_GROUP.get(Math.floor(Math.random() * DYE_COLOR_GROUP.size()))
 
 	const MECHAN = Mechanisms.COLOR.COM.getId()
 
@@ -38,7 +40,6 @@ BlockEvents.rightClicked((event) => {
 
 	/**
 	 * 染色后的方块
-	 * @type {Internal.Block_}
 	 */
 	let colouredBlock = $BlockRecolorer.recolor(uncolouredBlock, color)
 
