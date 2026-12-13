@@ -134,6 +134,12 @@
   "nebula_libs": {
     "common": true
   },
+  "neoecoae": {
+    "eco_drive": true,
+    "eco_storage_system": true,
+    "smart_cooling_module": true,
+    "large_workstation_core": true
+  },
   "fluidlogistics": {
     "snow_golem_freezer_icon": true
   },
