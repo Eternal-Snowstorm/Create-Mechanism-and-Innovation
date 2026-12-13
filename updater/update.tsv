@@ -57,6 +57,7 @@ f1c493ed7198c1f39a60b88bd15e3bf1c9c530a4	mods/createsimpleschematic-1.2.2-for-cr
 7852606824f98e35c4d2466aac09c8b7a13a4947	mods/Steam_Rails-1.7.4-forge-mc1.20.1.jar	https://edge.forgecdn.net/files/10082/478/Steam_Rails-1.7.4-forge-mc1.20.1.jar	curseforge:688231	
 b13d912b9247a38d66d11598c121442585a1c1e9	mods/create-1.20.1-6.0.8.jar	https://edge.forgecdn.net/files/7178/761/create-1.20.1-6.0.8.jar	curseforge:328085	
 c7d464c451fdc2979bc29a67d7eec2a30858af12	mods/createaddition-1.20.1-1.3.3.jar	https://edge.forgecdn.net/files/7208/610/createaddition-1.20.1-1.3.3.jar	curseforge:439890	
+c8f4649bcdbb7c6595ace5939cf0b1c703a1d251	mods/createjs-1.20.1-forge-1.1.0.jar	https://edge.forgecdn.net/files/10268/737/createjs-1.20.1-forge-1.1.0.jar	curseforge:1864885	
 1df289c0ac3ffb4b924eb73dc3d673af961479a8	mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar	https://edge.forgecdn.net/files/9542/632/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar	curseforge:257814	
 5381b3092d99c8f16f9fe36b3b680dee63db33a9	mods/CTM-1.20.1-1.1.10.jar	https://edge.forgecdn.net/files/5983/309/CTM-1.20.1-1.1.10.jar	curseforge:267602	
 db25dfc4935b7f1bde62c69f13a7b70e2ecd9f2f	mods/cupboard-1.20.1-4.2.jar	https://edge.forgecdn.net/files/8889/41/cupboard-1.20.1-4.2.jar	curseforge:326652	
@@ -127,7 +128,6 @@ ad07ae00e6a1d9270fda145fb72c3fb87fc80473	mods/kaleidoscope_nether-1.1.8-forge+mc
 f751c96d858698ddf944cdf45badd0065ddf7e8d	mods/kotlinforforge-4.13.0-all.jar	https://edge.forgecdn.net/files/9695/363/kotlinforforge-4.13.0-all.jar	curseforge:351264	
 6de6271329e0c83e3ccc0512a0d3cfcc3e790d3f	mods/Ksyxis-1.4.6.jar	https://edge.forgecdn.net/files/9102/78/Ksyxis-1.4.6.jar	curseforge:537533	
 c2720e589a292d5d168ef71a57f5dc3436db96b1	mods/kubejsadditions-forge-4.3.4.jar	https://edge.forgecdn.net/files/6302/185/kubejsadditions-forge-4.3.4.jar	curseforge:594387	
-cbeb6643d1cea979a7e01c87cfb08b9210a1c393	mods/kubejs-create-forge-2001.3.0-build.8.jar	https://edge.forgecdn.net/files/6265/498/kubejs-create-forge-2001.3.0-build.8.jar	curseforge:429371	
 d16736c07c210f41d4987a95c26f439bb5121d14	mods/kubejs-mekanism-forge-2001.1.5.1-build.2.jar	https://edge.forgecdn.net/files/5532/573/kubejs-mekanism-forge-2001.1.5.1-build.2.jar	curseforge:1062867	
 34b49996a309b60542459eaea58405066dcae4a0	mods/kubejsthermalaugments-1.20.1-1.0.0.jar	https://edge.forgecdn.net/files/6039/588/kubejsthermalaugments-1.20.1-1.0.0.jar	curseforge:1169089	
 b18e0b08daf4f2d83af0439448b61d2a036e604a	mods/kubejs-thermal-2001.1.10-build.5.jar	https://edge.forgecdn.net/files/8043/140/kubejs-thermal-2001.1.10-build.5.jar	curseforge:421694	
