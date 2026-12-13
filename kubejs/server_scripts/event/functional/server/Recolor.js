@@ -139,7 +139,8 @@ BlockEvents.rightClicked((event) => {
 
 	// 自定义普通方块染色区域
 	{
-		let blockType, recolouredBlockId
+		let blockType
+		let recolouredBlockId = "minecraft:air"
 		let originalBlockId = block.getId()
 
 		// 找到方块类型
