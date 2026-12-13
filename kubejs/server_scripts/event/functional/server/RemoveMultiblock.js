@@ -1,74 +1,50 @@
 MbtoolKJSEvents.InitMbtoolStructures((event) => {
 	let { structures } = event
 
-	if (CmiGlobal.isDebug) {
-		for (let i = 0; i < structures.length; i++) {
-			console.log(structures[i].getId().toString())
-		}
-	}
+	let removes = [
+		"ballmill", 
+		"coker", 
+		"derrick", 
+		"distillation_tower", 
+		"hpru", 
+		"oil_tank", 
+		"pumpjack", 
+		"big_alternator", 
+		"big_steam_turbine", 
+		"centrifuge", 
+		"chemical_reactor", 
+		"core_drill", 
+		"crude_bloomery", 
+		"crystallizer", 
+		"geothermal_exchanger", 
+		"gravity_separator", 
+		"heat_exchanger", 
+		"pelletizer", 
+		"reverberation_furnace", 
+		"rotary_kiln", 
+		"small_chemical_reactor", 
+		"alternator", 
+		"boiler_tank", 
+		"cooling_tower", 
+		"distiller", 
+		"gas_turbine", 
+		"liquid_burner", 
+		"solar_melting_tower", 
+		"solar_reflector", 
+		"solar_tower", 
+		"solid_burner", 
+		"steel_fluid_tank", 
+		"tconstruct_smeltery"
+	]
 
-	removeStructure("ballmill")
-	removeStructure("coker")
-	removeStructure("derrick")
-	removeStructure("distillation_tower")
-	removeStructure("hpru")
-	removeStructure("oil_tank")
-	removeStructure("pumpjack")
-	removeStructure("big_alternator")
-	removeStructure("big_steam_turbine")
-	removeStructure("centrifuge")
-	removeStructure("chemical_reactor")
-	removeStructure("core_drill")
-	removeStructure("crude_bloomery")
-	removeStructure("crystallizer")
-	removeStructure("geothermal_exchanger")
-	removeStructure("gravity_separator")
-	removeStructure("heat_exchanger")
-	removeStructure("pelletizer")
-	removeStructure("reverberation_furnace")
-	removeStructure("rotary_kiln")
-	removeStructure("small_chemical_reactor")
-	removeStructure("alternator")
-	removeStructure("boiler_tank")
-	removeStructure("cooling_tower")
-	removeStructure("distiller")
-	removeStructure("gas_turbine")
-	removeStructure("liquid_burner")
-	removeStructure("solar_melting_tower")
-	removeStructure("solar_reflector")
-	removeStructure("solar_tower")
-	removeStructure("solid_burner")
-	removeStructure("steel_fluid_tank")
-	removeStructure("tconstruct_smeltery")
-
-	/**
-	 * 
-	 * @param {string} structure 
-	 */
-	function removeStructure(structure) {
-		for (let i = 0; i < structures.length; i++) {
-			let idStr = structures[i].getId() ? structures[i].getId().toString() : ""
-
-			/*
-			 * 日志里出现过两种 ID 形式, 都匹配:
-			 * mbtool.structure.ballmill
-			 * mbtool:mbtool_structures/ballmill.nbt
-			 */
-			let isTarget = idStr === `mbtool:mbtool_structures/${structure}.nbt`
-				|| idStr === `mbtool.structure.${structure}`
-
-			if (isTarget) {
-				let nbt = structures[i].getStructureNbt()
-
-				if (nbt.palette && nbt.palette[0]) {
-					nbt.palette[0].Name = "cmi:1145141919810"
-					structures[i].setStructureNbt(nbt)
-				}
-			}
-		}
-
+	structures.forEach((structure) => {
 		if (CmiGlobal.isDebug) {
-			console.info(`remove structure: ${structure}`)
+			console.log(structure.getName())
 		}
-	}
+		removes.forEach((remove) => {
+			if (structure.getName().includes(remove)) {
+				structures["remove(java.lang.Object)"](structure)	
+			}
+		})
+	})
 })
