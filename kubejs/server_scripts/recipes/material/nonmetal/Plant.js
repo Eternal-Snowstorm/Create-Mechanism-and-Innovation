@@ -228,7 +228,7 @@ ServerEvents.recipes((event) => {
 
 		/**
 		 * 
-		 * @type {{ie: {type: "immersiveengineering:cloche", input: Internal.JsonObject, soil: Internal.JsonObject, results: Internal.JsonObject[], render: {type: "crop" | "generic", block: Special.Block}, time: number}, thermal: {results: (Internal.OutputFluid_ | OutputItem_)[], ingredients: (Internal.InputFluid_ | InputItem_)[], water: number, energy: number}, mekmm: {type: "mekmm:planting", itemInput: {ingredients: Internal.JsonObject, count: number}, gasInput: {gas: ResourceLocation_,  amount?: number}, mainOutput: Internal.JsonObject, secondaryOutput?: Internal.JsonObject, secondaryChance?: number}}}
+		 * @type {{ie: {type: "immersiveengineering:cloche", input: Internal.JsonObject, soil: Internal.JsonObject, results: Internal.JsonObject[], render: {type: "crop" | "generic", block: Special.Block}, time: number}, thermal: {results: (Internal.OutputFluid_ | OutputItem_)[], ingredients: (Internal.InputFluid_ | InputItem_)[], fluid: Internal.FluidStackJS_ | Special.Fluid, energy: number}, mekmm: {type: "mekmm:planting", itemInput: {ingredient: Internal.JsonObject}, gasInput: {gas: ResourceLocation_, amount?: number}, mainOutput: Internal.JsonObject, secondaryOutput?: Internal.JsonObject, secondaryChance?: number}}}
 		 */
 		this.recipes = {
 			ie: {
@@ -245,16 +245,15 @@ ServerEvents.recipes((event) => {
 			thermal: {
 				results: undefined,
 				ingredients: undefined,
-				water: 1000,
+				fluid: Fluid.of("minecraft:water", 1000),
 				energy: 2000
 			},
 			mekmm: {
 				type: "mekmm:planting",
 				itemInput: {
-					ingredients: {
+					ingredient: {
 						item: undefined
-					},
-					count: 0
+					}
 				},
 				gasInput: MekType.Gas.of("mekmm:nutrient_solution")
 			}
@@ -354,8 +353,13 @@ ServerEvents.recipes((event) => {
 					return _json.toJson()
 				}
 				this.recipes.mekmm.mainOutput = this.outputsJson[0]
+				let _secondaryItems = []
+				let _secondarySize = this.outputsJson.length - 1
+				for (let i = 1; i < this.outputsJson.length; i++) {
+					_secondaryItems.push(_outputAt(i))
+				}
 				this.recipes.mekmm.secondaryOutput = Item.of("create:rare_up_package").withNBT({
-					Items: { Items: [_outputAt(1), _outputAt(2), _outputAt(3)], Size: $Integer.valueOf("3") }
+					Items: { Items: _secondaryItems, Size: $Integer.valueOf(String(_secondarySize)) }
 				}).toJson()
 				this.recipes.mekmm.secondaryChance = 1
 			} else if (mekmm === "choose_two") {
@@ -402,7 +406,6 @@ ServerEvents.recipes((event) => {
 	 */
 	PlantsRecipeIntegrationBuilder.prototype.setInput = function (ingredient, count) {
 		this.ingredients.main = Ingredient.of(ingredient)
-		this.recipes.mekmm.itemInput.count = count || 1
 
 		return this
 	}
@@ -457,12 +460,15 @@ ServerEvents.recipes((event) => {
 	}
 
 	/**
-	 * 生产所需水量 (mB)
-	 * @param {number} water 
+	 * 生产所需液体, 默认为 1000mB 水
+	 * @param {Special.Fluid | Internal.FluidStackJS_} [fluid] - 液体
+	 * @param {number} [amount=1000] - 数量 (mB), 默认 1000 mB
 	 * @returns 
 	 */
-	PlantsRecipeIntegrationBuilder.prototype.setWater = function (water) {
-		this.recipes.thermal.water = water
+	PlantsRecipeIntegrationBuilder.prototype.setFluid = function (fluid, amount) {
+		this.recipes.thermal.fluid = Fluid.of(
+			notUndefinedValue(fluid, "minecraft:water"), notUndefinedValue(amount, 1000))
+		
 		return this
 	}
 
@@ -529,8 +535,8 @@ ServerEvents.recipes((event) => {
 		if (this.enable.thermal) {
 			let thermalRecipeJson = this.recipes.thermal
 			let thermalRecipe = thermal.insolator(
-				thermalRecipeJson.results, thermalRecipeJson.ingredients
-			).water(thermalRecipeJson.water).energy(thermalRecipeJson.energy)
+				thermalRecipeJson.results, thermalRecipeJson.ingredients.concat(thermalRecipeJson.fluid)
+			).energy(thermalRecipeJson.energy)
 			result.push(id ? thermalRecipe.id(`${id}/thermal`) : thermalRecipe)
 		}
 		if (this.enable.mekmm) {
@@ -554,327 +560,280 @@ ServerEvents.recipes((event) => {
 	}
 
 	// 橡树
-	let oak_test = new ClocheRecipeBuilder()
-		.item("minecraft:oak_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("minecraft:oak_sapling")
+		.addOutput("minecraft:oak_log")
+		.addOutput("minecraft:oak_leaves")
+		.addOutput("minecraft:oak_sapling")
+		.addOutput("minecraft:apple")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "minecraft:oak_sapling")
-		.results([
-			Item.of("minecraft:oak_log"),
-			Item.of("minecraft:oak_leaves"),
-			Item.of("minecraft:oak_sapling"),
-			Item.of("minecraft:apple")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-
-
-	// Test
-	new PlantsRecipeIntegrationBuilder()
-		.fromClocheRecipeBuilder(oak_test)
+		.setTime(20 * 20)
+		.syncInput()
 		.syncOutput("plant_bundle")
-		.syncInput()
-		.build("cmi:popoppopopopopoppopp")
-
-	// 小麦种子：主产物小麦种子，副产物小麦
-	new PlantsRecipeIntegrationBuilder()
-		.fromPlantingRecipeBuilder(
-			new PlantingRecipeBuilder("minecraft:grass_block", 4)
-				.item("minecraft:grass")
-				.gas("mekanism:oxygen", 2)
-				.secondary("minecraft:redstone", 0.95)
-		)
-		.render("crop", "minecraft:wheat")
-		.setSoil("minecraft:farmland")
-		.setGas("mekmm:nutrient_solution", 50)
-		.syncInput()
-		.syncOutput("choose_two")
-		.build("cmi:wheat_seeds")
-
-	// 红石：主产物红石粉，不要副产物
-	new PlantsRecipeIntegrationBuilder()
-		.setInput("minecraft:redstone")
-		.addOutput("minecraft:redstone", 4)
-		.addOutput("minecraft:redstone_block", 1, 0.1)
-		.setSoil("minecraft:dirt")
-		.render("crop", "minecraft:beetroots")
-		.setTime(20 * 60 * 3)
-		.setEnergy(4000)
-		.setWater(2000)
-		.setGas("mekmm:nutrient_solution", 3)
-		.syncInput()
-		.syncOutput("choose_one")
-		.build("cmi:redstone")
-
-	new PlantsRecipeIntegrationBuilder(false, true, false)  // thermalInsolator = true 表示不使用
-		.setInput("minecraft:carrot")
-		.addOutput("minecraft:carrot", 3)
-		.setSoil("minecraft:farmland")
-		.render("crop", "minecraft:carrots")
-		.syncInput()
-		.syncOutput("choose_one")
-		.build("cmi:carrot")
+		.build("cmi:oak_sapling")
 
 	// 白桦
-	new ClocheRecipeBuilder()
-		.item("minecraft:birch_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("minecraft:birch_sapling")
+		.addOutput("minecraft:birch_log")
+		.addOutput("minecraft:birch_leaves")
+		.addOutput("minecraft:birch_sapling")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "minecraft:birch_sapling")
-		.results([
-			Item.of("minecraft:birch_log"),
-			Item.of("minecraft:birch_leaves"),
-			Item.of("minecraft:birch_sapling")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:birch_sapling")
 
 	// 云杉
-	new ClocheRecipeBuilder()
-		.item("minecraft:spruce_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("minecraft:spruce_sapling")
+		.addOutput("minecraft:spruce_log")
+		.addOutput("minecraft:spruce_leaves")
+		.addOutput("minecraft:spruce_sapling")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "minecraft:spruce_sapling")
-		.results([
-			Item.of("minecraft:spruce_log"),
-			Item.of("minecraft:spruce_leaves"),
-			Item.of("minecraft:spruce_sapling")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:spruce_sapling")
 
 	// 金合欢
-	new ClocheRecipeBuilder()
-		.item("minecraft:acacia_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("minecraft:acacia_sapling")
+		.addOutput("minecraft:acacia_log")
+		.addOutput("minecraft:acacia_leaves")
+		.addOutput("minecraft:acacia_sapling")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "minecraft:acacia_sapling")
-		.results([
-			Item.of("minecraft:acacia_log"),
-			Item.of("minecraft:acacia_leaves"),
-			Item.of("minecraft:acacia_sapling")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:acacia_sapling")
 
 	// 深色橡木
-	new ClocheRecipeBuilder()
-		.item("minecraft:dark_oak_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("minecraft:dark_oak_sapling")
+		.addOutput("minecraft:dark_oak_log")
+		.addOutput("minecraft:dark_oak_leaves")
+		.addOutput("minecraft:dark_oak_sapling")
+		.addOutput("minecraft:apple")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "minecraft:dark_oak_sapling")
-		.results([
-			Item.of("minecraft:dark_oak_log"),
-			Item.of("minecraft:dark_oak_leaves"),
-			Item.of("minecraft:dark_oak_sapling"),
-			Item.of("minecraft:apple")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:dark_oak_sapling")
 
 	// 红树
-	new ClocheRecipeBuilder()
-		.item("minecraft:mangrove_propagule")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("minecraft:mangrove_propagule")
+		.addOutput("minecraft:mangrove_log")
+		.addOutput("minecraft:mangrove_leaves")
+		.addOutput("minecraft:mangrove_roots")
+		.addOutput("minecraft:mangrove_propagule")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "minecraft:mangrove_propagule")
-		.results([
-			Item.of("minecraft:mangrove_log"),
-			Item.of("minecraft:mangrove_leaves"),
-			Item.of("minecraft:mangrove_roots"),
-			Item.of("minecraft:mangrove_propagule")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:mangrove_propagule")
 
 	// 樱花
-	new ClocheRecipeBuilder()
-		.item("minecraft:cherry_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("minecraft:cherry_sapling")
+		.addOutput("minecraft:cherry_log")
+		.addOutput("minecraft:cherry_leaves")
+		.addOutput("minecraft:cherry_sapling")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "minecraft:cherry_sapling")
-		.results([
-			Item.of("minecraft:cherry_log"),
-			Item.of("minecraft:cherry_leaves"),
-			Item.of("minecraft:cherry_sapling")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:cherry_sapling")
 
 	// 杜鹃
-	new ClocheRecipeBuilder()
-		.item("minecraft:azalea")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("minecraft:azalea")
+		.addOutput("minecraft:oak_log")
+		.addOutput("minecraft:azalea_leaves")
+		.addOutput("minecraft:azalea")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "minecraft:azalea")
-		.results([
-			Item.of("minecraft:oak_log"),
-			Item.of("minecraft:azalea_leaves"),
-			Item.of("minecraft:azalea")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:azalea")
 
 	// 开花杜鹃
-	new ClocheRecipeBuilder()
-		.item("minecraft:flowering_azalea")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("minecraft:flowering_azalea")
+		.addOutput("minecraft:oak_log")
+		.addOutput("minecraft:flowering_azalea_leaves")
+		.addOutput("minecraft:flowering_azalea")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "minecraft:flowering_azalea")
-		.results([
-			Item.of("minecraft:oak_log"),
-			Item.of("minecraft:flowering_azalea_leaves"),
-			Item.of("minecraft:flowering_azalea")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:flowering_azalea")
 
 	// 南洋
-	new ClocheRecipeBuilder()
-		.item("alexscaves:pewen_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("alexscaves:pewen_sapling")
+		.addOutput("alexscaves:pewen_log")
+		.addOutput("alexscaves:pine_nuts")
+		.addOutput("alexscaves:pewen_sapling")
+		.addOutput("alexscaves:pewen_sap")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "alexscaves:pewen_sapling")
-		.results([
-			Item.of("alexscaves:pewen_log"),
-			Item.of("alexscaves:pine_nuts"),
-			Item.of("alexscaves:pewen_sapling"),
-			Item.of("alexscaves:pewen_sap")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:pewen_sapling")
 
 	// 远古
-	new ClocheRecipeBuilder()
-		.item("alexscaves:ancient_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("alexscaves:ancient_sapling")
+		.addOutput("minecraft:jungle_log")
+		.addOutput("alexscaves:ancient_leaves")
+		.addOutput("alexscaves:ancient_sapling")
+		.addOutput("alexscaves:tree_star")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "alexscaves:ancient_sapling")
-		.results([
-			Item.of("minecraft:jungle_log"),
-			Item.of("alexscaves:ancient_leaves"),
-			Item.of("alexscaves:ancient_sapling"),
-			Item.of("alexscaves:tree_star")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:ancient_sapling")
 
 	// 荆棘
-	new ClocheRecipeBuilder()
-		.item("alexscaves:thornwood_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("alexscaves:thornwood_sapling")
+		.addOutput("alexscaves:thornwood_log")
+		.addOutput("alexscaves:thornwood_sapling")
+		.addOutput("alexscaves:thornwood_branch")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "alexscaves:thornwood_sapling")
-		.results([
-			Item.of("alexscaves:thornwood_log"),
-			Item.of("alexscaves:thornwood_sapling"),
-			Item.of("alexscaves:thornwood_branch")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:thornwood_sapling")
 
 	// 橡胶
-	new ClocheRecipeBuilder()
-		.item("thermal:rubberwood_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("thermal:rubberwood_sapling")
+		.addOutput("thermal:rubberwood_log")
+		.addOutput("thermal:rubberwood_leaves")
+		.addOutput("thermal:rubberwood_sapling")
+		.addOutput("thermal:rubber")
+		.setSoil("#minecraft:dirt")
 		.render("generic", "thermal:rubberwood_sapling")
-		.results([
-			Item.of("thermal:rubberwood_log"),
-			Item.of("thermal:rubberwood_leaves"),
-			Item.of("thermal:rubberwood_sapling"),
-			Item.of("thermal:rubber")
-		])
-		.soils("#minecraft:dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:rubberwood_sapling")
 
 	// 大地粘液
-	new ClocheRecipeBuilder()
-		.item("tconstruct:earth_slime_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("tconstruct:earth_slime_sapling")
+		.addOutput("tconstruct:greenheart_log")
+		.addOutput("tconstruct:earth_slime_leaves")
+		.addOutput("tconstruct:earth_slime_sapling")
+		.addOutput("minecraft:slime_ball")
+		.setSoil("tconstruct:earth_slime_dirt")
 		.render("generic", "tconstruct:earth_slime_sapling")
-		.results([
-			Item.of("tconstruct:greenheart_log"),
-			Item.of("tconstruct:earth_slime_leaves"),
-			Item.of("tconstruct:earth_slime_sapling"),
-			Item.of("minecraft:slime_ball")
-		])
-		.soils("tconstruct:earth_slime_dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:earth_slime_sapling")
 
 	// 碧空粘液
-	new ClocheRecipeBuilder()
-		.item("tconstruct:sky_slime_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("tconstruct:sky_slime_sapling")
+		.addOutput("tconstruct:skyroot_log")
+		.addOutput("tconstruct:sky_slime_leaves")
+		.addOutput("tconstruct:sky_slime_sapling")
+		.addOutput("tconstruct:sky_slime_ball")
+		.setSoil("tconstruct:sky_slime_dirt")
 		.render("generic", "tconstruct:sky_slime_sapling")
-		.results([
-			Item.of("tconstruct:skyroot_log"),
-			Item.of("tconstruct:sky_slime_leaves"),
-			Item.of("tconstruct:sky_slime_sapling"),
-			Item.of("tconstruct:sky_slime_ball")
-		])
-		.soils("tconstruct:sky_slime_dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:sky_slime_sapling")
 
 	// ender粘液
-	new ClocheRecipeBuilder()
-		.item("tconstruct:ender_slime_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("tconstruct:ender_slime_sapling")
+		.addOutput("tconstruct:enderbark_log")
+		.addOutput("tconstruct:ender_slime_leaves")
+		.addOutput("tconstruct:ender_slime_sapling")
+		.addOutput("tconstruct:ender_slime_ball")
+		.setSoil("tconstruct:ender_slime_dirt")
 		.render("generic", "tconstruct:ender_slime_sapling")
-		.results([
-			Item.of("tconstruct:enderbark_log"),
-			Item.of("tconstruct:ender_slime_leaves"),
-			Item.of("tconstruct:ender_slime_sapling"),
-			Item.of("tconstruct:ender_slime_ball")
-		])
-		.soils("tconstruct:ender_slime_dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:ender_slime_sapling")
 
 	// 血菌
-	new ClocheRecipeBuilder()
-		.item("tconstruct:blood_slime_sapling")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("tconstruct:blood_slime_sapling")
+		.addOutput("tconstruct:bloodshroom_log")
+		.addOutput("tconstruct:blood_slime_leaves")
+		.addOutput("tconstruct:blood_slime_sapling")
+		.addOutput("tconstruct:ichor_slime_ball")
+		.setSoil("tconstruct:ichor_slime_dirt")
 		.render("generic", "tconstruct:blood_slime_sapling")
-		.results([
-			Item.of("tconstruct:bloodshroom_log"),
-			Item.of("tconstruct:blood_slime_leaves"),
-			Item.of("tconstruct:blood_slime_sapling"),
-			Item.of("tconstruct:ichor_slime_ball")
-		])
-		.soils("tconstruct:ichor_slime_dirt")
-		.time(20 * 20)
-		.build()
+		.setTime(20 * 20)
+		.syncInput()
+		.syncOutput("plant_bundle")
+		.build("cmi:blood_slime_sapling")
 
 	// 稻米
-	new ClocheRecipeBuilder()
-		.item("#forge:seeds/rice")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("#forge:seeds/rice")
+		.addOutput("kaleidoscope_cookery:rice_panicle", 2)
+		.setSoil("minecraft:mud")
 		.render("crop", "kaleidoscope_cookery:rice_crop")
-		.results([
-			Item.of("kaleidoscope_cookery:rice_panicle", 2)
-		])
-		.soils("minecraft:mud")
-		.time(20 * 50)
-		.build()
+		.setTime(20 * 50)
+		.syncInput()
+		.syncOutput("choose_one")
+		.build("cmi:rice")
 
 	// 番茄
-	new ClocheRecipeBuilder()
-		.item("#forge:seeds/tomato")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("#forge:seeds/tomato")
+		.addOutput("kaleidoscope_cookery:tomato", 4)
+		.setSoil("minecraft:dirt")
 		.render("crop", "kaleidoscope_cookery:tomato_crop")
-		.results([
-			Item.of("kaleidoscope_cookery:tomato", 4)
-		])
-		.soils("minecraft:dirt")
-		.time(20 * 50)
-		.build()
-		.id("farmersdelight:integration/immersiveengineering/cloche/tomato")
+		.setTime(20 * 50)
+		.syncInput()
+		.syncOutput("choose_one")
+		.build("cmi:tomato")
 
 	// 辣椒
-	new ClocheRecipeBuilder()
-		.item("#forge:seeds/chilipepper")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("#forge:seeds/chilipepper")
+		.addOutput("kaleidoscope_cookery:red_chili", 2)
+		.addOutput("kaleidoscope_cookery:green_chili")
+		.setSoil("minecraft:dirt")
 		.render("crop", "kaleidoscope_cookery:chili_crop")
-		.results([
-			Item.of("kaleidoscope_cookery:red_chili", 2),
-			Item.of("kaleidoscope_cookery:green_chili")
-		])
-		.soils("minecraft:dirt")
-		.time(20 * 50)
-		.build()
+		.setTime(20 * 50)
+		.syncInput()
+		.syncOutput("choose_two")
+		.build("cmi:chilipepper")
 
 	// 生菜
-	new ClocheRecipeBuilder()
-		.item("#forge:seeds/lettuce")
+	new PlantsRecipeIntegrationBuilder()
+		.setInput("#forge:seeds/lettuce")
+		.addOutput("kaleidoscope_cookery:lettuce", 2)
+		.setSoil("minecraft:dirt")
 		.render("crop", "kaleidoscope_cookery:lettuce_crop")
-		.results([
-			Item.of("kaleidoscope_cookery:lettuce", 2)
-		])
-		.soils("minecraft:dirt")
-		.time(20 * 50)
-		.build()
+		.setTime(20 * 50)
+		.syncInput()
+		.syncOutput("choose_one")
+		.build("cmi:lettuce")
 
 	fertilizer("#forge:plant_ash", 1.2)
 	fertilizer("#forge:dusts/fertilizer", 2.5)
