@@ -167,6 +167,7 @@
   },
   "cmi": {
     "common": true,
-    "space_elevator_cargo_fluid": true
+    "space_elevator_cargo_fluid": true,
+    "solar_panel": true
   }
 }
