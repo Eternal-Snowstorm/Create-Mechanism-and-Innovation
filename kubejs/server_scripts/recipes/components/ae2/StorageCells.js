@@ -1,13 +1,5 @@
 ServerEvents.recipes((event) => {
 	let { kubejs, create, thermal_extra, neoecoae } = event.getRecipes()
-	const DRIVE = /^ae2:(?!.*portable)(?!.*spatial).*cell(?!.*workbench$).+$/;
-
-	event.remove([
-		{
-			type: "minecraft:crafting_shaped",
-			output: DRIVE
-		}
-	])
 
 	// ME物品元件外壳
 	kubejs.shaped("2x ae2:item_cell_housing", [

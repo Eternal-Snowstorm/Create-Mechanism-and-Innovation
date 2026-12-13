@@ -336,4 +336,9 @@ ServerEvents.recipes((event) => {
 		removeRecipe(event, `createdeco:${color}_shipping_container`)
 		removeRecipe(event, `vintageimprovements:centrifugation/${color}_dye`)
 	})
+
+	event.remove({
+		type: "minecraft:crafting_shaped",
+		output: /^ae2:(?!.*portable)(?!.*spatial).*cell(?!.*workbench$).+$/
+	})
 })
