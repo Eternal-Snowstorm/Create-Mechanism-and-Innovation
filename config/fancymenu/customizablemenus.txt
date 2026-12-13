@@ -39,9 +39,6 @@ net.minecraft.client.gui.screens.CreditsAndAttributionScreen {
 net.minecraft.client.gui.screens.WinScreen {
 }
 
-net.minecraft.client.gui.screens.ConfirmLinkScreen {
-}
-
 net.minecraft.client.gui.screens.telemetry.TelemetryInfoScreen {
 }
 
