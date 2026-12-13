@@ -81,3 +81,21 @@
 		#Range: 1 ~ 20
 		smoking_frequency = 5
 
+	#Solar Panel Settings
+	[general.solar_panel]
+		#Peak energy output of a single solar panel per tick
+		#Unit: Joules per tick, 20 ticks = 1 second
+		#Range: 1 ~ 1000000
+		production = 50
+		#Energy storage of a single solar panel
+		#A rectangular array multiplies this value by its panel count
+		#Range: 1 ~ 1000000000
+		capacity = 96000
+		#Output multiplier while raining in a biome that supports rain
+		#Range: 0.0 ~ 1.0
+		rain_penalty = 0.2
+		#Keyword used to detect orbit dimensions by dimension id, dimension type effects or biome id
+		orbit_keyword = "orbit"
+		#Extra dimension ids that are always treated as orbit dimensions
+		orbit_dimensions = []
+
