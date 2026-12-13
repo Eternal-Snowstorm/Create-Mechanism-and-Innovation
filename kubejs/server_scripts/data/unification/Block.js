@@ -125,6 +125,11 @@ ServerEvents.highPriorityData((event) => {
 		"fluidlogistics:copper_basin"
 	], "steam_letters:bronze_basin")
 
+	// 太阳能板
+	addUnification("solar_panel", [
+		"mekanismgenerators:solar_generator"
+	], "cmi:solar_panel")
+
 	/**
 	 * 
 	 * @param {string} name 
