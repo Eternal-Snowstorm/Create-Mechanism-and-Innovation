@@ -1,6 +1,9 @@
 let $Integer =
 	Java.loadClass("java.lang.Integer")
 
+let $Byte =
+	Java.loadClass("java.lang.Byte")
+
 ServerEvents.recipes((event) => {
 	let { thermal } = event.getRecipes()
 
@@ -225,7 +228,7 @@ ServerEvents.recipes((event) => {
 
 		/**
 		 * 
-		 * @type {{ie: {type: "immersiveengineering:cloche", input: Internal.JsonObject, soil: Internal.JsonObject, results: Internal.JsonObject[], render: {type: "crop" | "generic", block: Special.Block}, time: number}, thermal: {results: (Internal.OutputFluid_ | OutputItem_)[], ingredients: (Internal.InputFluid_ | InputItem_)[], water: number, energy: number}, mekmm: {type: "mekmm:planting", itemInput: Internal.JsonObject, gasInput: {gas: ResourceLocation_,  amount?: number}, mainOutput: Internal.JsonObject, secondaryOutput?: Internal.JsonObject, secondaryChance?: number}}}
+		 * @type {{ie: {type: "immersiveengineering:cloche", input: Internal.JsonObject, soil: Internal.JsonObject, results: Internal.JsonObject[], render: {type: "crop" | "generic", block: Special.Block}, time: number}, thermal: {results: (Internal.OutputFluid_ | OutputItem_)[], ingredients: (Internal.InputFluid_ | InputItem_)[], water: number, energy: number}, mekmm: {type: "mekmm:planting", itemInput: {ingredients: Internal.JsonObject, count: number}, gasInput: {gas: ResourceLocation_,  amount?: number}, mainOutput: Internal.JsonObject, secondaryOutput?: Internal.JsonObject, secondaryChance?: number}}}
 		 */
 		this.recipes = {
 			ie: {
@@ -247,7 +250,12 @@ ServerEvents.recipes((event) => {
 			},
 			mekmm: {
 				type: "mekmm:planting",
-				itemInput: undefined,
+				itemInput: {
+					ingredients: {
+						item: undefined
+					},
+					count: 0
+				},
 				gasInput: MekType.Gas.of("mekmm:nutrient_solution")
 			}
 		}
@@ -334,13 +342,20 @@ ServerEvents.recipes((event) => {
 				 * @returns 
 				 */
 				let _outputAt = (index) => {
-					let _stack = notUndefinedValue(this.outputsJson[index], Item.getEmpty().toJson()).deepCopy().asJsonObject
-					_stack["addProperty(java.lang.String,java.lang.Number)"]("Slot", $Integer.valueOf(String(index - 1).replace(".0", "")))
-					return _stack
+					let _output = notUndefinedValue(this.outputs[index], Item.getEmpty())
+					
+					let _json = new JsonWrapper()
+					_json.addNumberProperty("Slot", $Integer.valueOf
+						(String(index - 1).replace(".0", "")))
+					_json.addNumberProperty("Count", $Byte.valueOf
+						(String(_output.getCount()).replace(".0", "")))
+					_json.addStringProperty("id", _output.getId())
+
+					return _json.toJson()
 				}
 				this.recipes.mekmm.mainOutput = this.outputsJson[0]
 				this.recipes.mekmm.secondaryOutput = Item.of("create:rare_up_package").withNBT({
-					Items: { Items: [_outputAt(1), _outputAt(2), _outputAt(3)], Size: 3 }
+					Items: { Items: [_outputAt(1), _outputAt(2), _outputAt(3)], Size: $Integer.valueOf("3") }
 				}).toJson()
 				this.recipes.mekmm.secondaryChance = 1
 			} else if (mekmm === "choose_two") {
@@ -386,7 +401,8 @@ ServerEvents.recipes((event) => {
 	 * @returns 
 	 */
 	PlantsRecipeIntegrationBuilder.prototype.setInput = function (ingredient, count) {
-		this.ingredients.main = Ingredient.of(ingredient, count || 1)
+		this.ingredients.main = Ingredient.of(ingredient)
+		this.recipes.mekmm.itemInput.count = count || 1
 
 		return this
 	}
@@ -398,7 +414,7 @@ ServerEvents.recipes((event) => {
 	PlantsRecipeIntegrationBuilder.prototype.syncInput = function () {
 		this.recipes.ie.soil = this.ingredients.soil.toJson()
 		this.recipes.ie.input = this.ingredients.main.toJson()
-		this.recipes.mekmm.itemInput = this.ingredients.main.toJson()
+		this.recipes.mekmm.itemInput.ingredient = this.ingredients.main.toJson()
 		this.recipes.thermal.ingredients = [this.ingredients.main]
 
 		return this
@@ -592,6 +608,7 @@ ServerEvents.recipes((event) => {
 		.setInput("minecraft:carrot")
 		.addOutput("minecraft:carrot", 3)
 		.setSoil("minecraft:farmland")
+		.render("crop", "minecraft:carrots")
 		.syncInput()
 		.syncOutput("choose_one")
 		.build("cmi:carrot")

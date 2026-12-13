@@ -37,14 +37,20 @@ MbtoolKJSEvents.InitMbtoolStructures((event) => {
 		"tconstruct_smeltery"
 	]
 
+	let targets = []
+
 	structures.forEach((structure) => {
 		if (CmiGlobal.isDebug) {
 			console.log(structure.getName())
 		}
 		removes.forEach((remove) => {
 			if (structure.getName().includes(remove)) {
-				structures["remove(java.lang.Object)"](structure)	
+				targets.push(structure)
 			}
 		})
+	})
+
+	targets.forEach((target) => {
+		structures["remove(java.lang.Object)"](target)
 	})
 })
