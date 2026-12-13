@@ -8,6 +8,21 @@ ServerEvents.recipes((event) => {
 		Material.Dreamcores.RECOMBINE
 	).duration(20 * 5)
 
+	// 空晶体
+	thermal.centrifuge([
+		"mekmm:empty_crystal",
+		Fluid.of("cmi:liquid_crystal_dreamcore", Math.floor(1 + Math.random() * 499))
+	], Material.Dreamcores.RECOMBINE).id("mekmm:reaction/empty_crystal")
+
+	// UU 物质
+	mekanism.reaction(
+		"mekmm:empty_crystal",
+		MekType.Gas.of("mekanism:antimatter", 1),
+		Fluid.of("cmi:copy_enzyme_solution", 20),
+		"mekmm:uu_matter",
+		MekType.Gas.of("mekanism:spent_nuclear_waste")
+	).energyRequired(100000).duration(20 * 20).id("mekmm:nucleosynthesizing/uu_matter")
+
 	// 富集幻晶
 	mekanism.enriching(Material.Dreamcores.ENRICHED,
 		Material.Dreamcores.RECOMBINE
