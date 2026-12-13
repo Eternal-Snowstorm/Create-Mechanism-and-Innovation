@@ -7,7 +7,7 @@ ServerEvents.recipes((event) => {
 	 *		RES: OutputItem_,
 	 *		ING: InputItem_,
 	 *  	TRANS: InputItem_
-	 *  }} item
+	 *  }} mechanism
 	 * @returns 
 	 */
 	function SequencedAssemblyRecipe(mechanism) {
