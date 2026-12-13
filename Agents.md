@@ -2,7 +2,7 @@
 
 ## 项目概述
 
-- 本项目是基于Minecraft-1.20.1 Forge-47.4.10构建与运行的Minecraft 整合包(Modpack)项目
+- 本项目是基于Minecraft-1.20.1 Forge-47.4.29构建与运行的Minecraft 整合包(Modpack)项目
 
 ## 提示词解析规范
 
