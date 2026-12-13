@@ -96,8 +96,8 @@ StartupEvents.registry("fluid", (event) => {
 	// 富铁粘液
 	addColorFluid("ferrouslime", 0x5b6463)
 
-	// 光合反应液
-	addColorFluid("photosyn_fluid", 0x00FA9A)
+	// // 光合反应液
+	// addColorFluid("photosyn_fluid", 0x00FA9A)
 
 	// 甲烷燃油
 	addColorFluid("methane_fuel", 0xDBDBDB)

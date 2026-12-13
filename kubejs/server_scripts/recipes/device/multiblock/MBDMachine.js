@@ -23,8 +23,11 @@ ServerEvents.recipes((event) => {
 
 	thermal_extra.component_assembly("cmi:reinforced_chemical_reactor", [
 		"cmi:chemical_reactor",
-		Mechanisms.HEAVY.COM,
-		"create:blaze_burner"
+		"16x cmi:heavy_engineering_mechanism",
+		"4x cmi:basic_mekanism_mechanism",
+		"8x create:blaze_burner",
+		"8x cmi:motor_rotor",
+		"4x cmi:driller_fluid_pump"
 	])
 
 	// 三相电解机

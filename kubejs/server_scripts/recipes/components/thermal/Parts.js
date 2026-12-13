@@ -1,5 +1,5 @@
 ServerEvents.recipes((event) => {
-	let { kubejs, thermal } = event.getRecipes()
+	let { kubejs, thermal, neoecoae } = event.getRecipes()
 
 	// 红石伺服器
 	kubejs.shaped("thermal:redstone_servo", [
@@ -53,6 +53,25 @@ ServerEvents.recipes((event) => {
 		B: "#forge:plates/iron"
 	}).id("thermal:drill_head")
 
+	// 并行2 4
+	kubejs.shaped("cmi:2_parallel_upgrade", [
+		"AB",
+		"CD"
+	], {
+		A: "#forge:gears/signalum",
+		B: "#forge:plates/silver",
+		C: "thermal:rf_coil",
+		D: Mechanisms.GOLD.COM
+	})//.id("cmi:2_parallel_upgrade")
+
+	kubejs.shaped("cmi:4_parallel_upgrade", [
+		"ABC"
+	], {
+		A: "#forge:gears/rose_gold",
+		B: "cmi:2_parallel_upgrade",
+		C: "create:electron_tube"
+	})
+
 	// 红宝石齿轮
 	thermal.press("thermal:ruby_gear", [
 		"4x #forge:gems/ruby",
@@ -84,4 +103,32 @@ ServerEvents.recipes((event) => {
 		"cmi:thermal_unit",
 		Fluid.of("thermalconstruct:blizz_blood", 100)
 	])
+
+	// 并行 64 128 256
+	neoecoae.integrated_working_station()
+		.itemOutput("cmi:64_parallel_upgrade")
+		.inputItems([
+			"#forge:gears/enderium",
+			"cmi:32_parallel_upgrade",
+			"cmi:advanced_electronic_components"
+		])
+		.energy(2000)
+
+	neoecoae.integrated_working_station()
+		.itemOutput("cmi:128_parallel_upgrade")
+		.inputItems([
+			"#forge:gears/shellite",
+			"cmi:64_parallel_upgrade",
+			"cmi:elite_electronic_components"
+		])
+		.energy(2000)
+
+	neoecoae.integrated_working_station()
+		.itemOutput("cmi:256_parallel_upgrade")
+		.inputItems([
+			"#forge:gears/abyssal",
+			"cmi:128_parallel_upgrade",
+			"cmi:ultimate_electronic_components"
+		])
+		.energy(2000)
 })

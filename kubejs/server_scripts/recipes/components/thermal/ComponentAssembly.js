@@ -117,27 +117,23 @@ ServerEvents.recipes((event) => {
 		"#forge:plates/iron"
 	]).energy(ENERGY).id("thermal_extra:machine/component_assembly/redstone_servo")
 
-	// 并行升级 +4
-	thermal_extra.component_assembly("cmi:4_parallel_upgrade", [
-		"cmi:2_parallel_upgrade",
-		[
-			"#forge:ingots/cobalt",
-			"#forge:plates/cobalt"
-		],
-		"immersiveengineering:component_electronic",
-		"2x #forge:gears/rose_gold"
+	// 并行升级 8 16 32
+	thermal_extra.component_assembly("cmi:8_parallel_upgrade", [
+		"#forge:gears/lumium",
+		"cmi:4_parallel_upgrade",
+		"immersiveengineering:component_electronic"
 	]).energy(ENERGY)
 
-	// 并行升级 +4 流体配方虽然麻烦, 但是相对应的造价更便宜
-	thermal_extra.component_assembly("cmi:4_parallel_upgrade", [
-		"cmi:2_parallel_upgrade",
-		"immersiveengineering:component_electronic",
-		[
-			"#forge:ingots/cobalt",
-			"#forge:plates/cobalt"
-		],
-		"#forge:dusts/redstone",
-		Fluid.of("tconstruct:molten_rose_gold", 90)
+	thermal_extra.component_assembly("cmi:16_parallel_upgrade", [
+		"#forge:gears/emerald",
+		"cmi:8_parallel_upgrade",
+		"immersiveengineering:component_electronic_adv"
+	]).energy(ENERGY)
+
+	thermal_extra.component_assembly("cmi:32_parallel_upgrade", [
+		"#forge:gears/titanium_alloy",
+		"cmi:16_parallel_upgrade",
+		"cmi:basic_electronic_components"
 	]).energy(ENERGY)
 
 	// 光谱的钥匙
