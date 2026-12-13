@@ -1,0 +1,19 @@
+filename = 'MekanismUpgradeCaps-Forge-1.20.1-1.0.0.jar'
+name = 'Mekanism Upgrade Caps'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Mekanism Upgrade Caps 1.0.0 - Forge 1.20.1'
+
+[download]
+hash = '74ff722e73e6ae06445f02c5f5f9954d7ff9bbed'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8865883
+project-id = 1691790
