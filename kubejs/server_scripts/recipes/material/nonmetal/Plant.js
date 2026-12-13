@@ -335,7 +335,7 @@ ServerEvents.recipes((event) => {
 				 */
 				let _outputAt = (index) => {
 					let _stack = notUndefinedValue(this.outputsJson[index], Item.getEmpty().toJson()).deepCopy().asJsonObject
-					_stack["addProperty(java.lang.String,java.lang.Number)"]("Slot", $Integer.valueOf(index - 1))
+					_stack["addProperty(java.lang.String,java.lang.Number)"]("Slot", $Integer.valueOf(String(index - 1).replace(".0", "")))
 					return _stack
 				}
 				this.recipes.mekmm.mainOutput = this.outputsJson[0]
