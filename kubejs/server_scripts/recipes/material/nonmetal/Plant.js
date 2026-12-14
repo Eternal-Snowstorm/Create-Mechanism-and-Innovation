@@ -228,7 +228,7 @@ ServerEvents.recipes((event) => {
 
 		/**
 		 * 
-		 * @type {{ie: {type: "immersiveengineering:cloche", input: Internal.JsonObject, soil: Internal.JsonObject, results: Internal.JsonObject[], render: {type: "crop" | "generic", block: Special.Block}, time: number}, thermal: {results: (Internal.OutputFluid_ | OutputItem_)[], ingredients: (Internal.InputFluid_ | InputItem_)[], fluid: Internal.FluidStackJS_ | Special.Fluid, energy: number}, mekmm: {type: "mekmm:planting", itemInput: {ingredient: Internal.JsonObject}, gasInput: {gas: ResourceLocation_, amount?: number}, mainOutput: Internal.JsonObject, secondaryOutput?: Internal.JsonObject, secondaryChance?: number}}}
+		 * @type {{ie: {type: "immersiveengineering:cloche", input: Internal.JsonObject, soil: Internal.JsonObject, results: Internal.JsonObject[], render: {type: "crop" | "generic", block: Special.Block}, time: number}, thermal: {results: (Internal.OutputFluid_ | OutputItem_)[], ingredients: (Internal.InputFluid_ | InputItem_)[], fluid: Internal.FluidStackJS_ | Special.Fluid, energy: number}, mekmm: {type: "mekmm:planting", itemInput: {ingredient: Internal.JsonObject, count: number}, gasInput: {gas: ResourceLocation_, amount?: number}, mainOutput: Internal.JsonObject, secondaryOutput?: Internal.JsonObject, secondaryChance?: number}}}
 		 */
 		this.recipes = {
 			ie: {
@@ -253,7 +253,8 @@ ServerEvents.recipes((event) => {
 				itemInput: {
 					ingredient: {
 						item: undefined
-					}
+					},
+					count: 1
 				},
 				gasInput: MekType.Gas.of("mekmm:nutrient_solution")
 			}
@@ -359,7 +360,9 @@ ServerEvents.recipes((event) => {
 					_secondaryItems.push(_outputAt(i))
 				}
 				this.recipes.mekmm.secondaryOutput = Item.of("create:rare_up_package").withNBT({
-					Items: { Items: _secondaryItems, Size: $Integer.valueOf(String(_secondarySize)) }
+					Items: { Items: _secondaryItems, Size: $Integer.valueOf(
+						String(_secondarySize).replace(".0", "")
+					)}
 				}).toJson()
 				this.recipes.mekmm.secondaryChance = 1
 			} else if (mekmm === "choose_two") {
@@ -406,6 +409,7 @@ ServerEvents.recipes((event) => {
 	 */
 	PlantsRecipeIntegrationBuilder.prototype.setInput = function (ingredient, count) {
 		this.ingredients.main = Ingredient.of(ingredient)
+		this.recipes.mekmm.itemInput.count = notUndefinedValue(count, 1)
 
 		return this
 	}
