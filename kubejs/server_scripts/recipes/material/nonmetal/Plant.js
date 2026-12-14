@@ -355,14 +355,11 @@ ServerEvents.recipes((event) => {
 				}
 				this.recipes.mekmm.mainOutput = this.outputsJson[0]
 				let _secondaryItems = []
-				let _secondarySize = this.outputsJson.length - 1
 				for (let i = 1; i < this.outputsJson.length; i++) {
 					_secondaryItems.push(_outputAt(i))
 				}
 				this.recipes.mekmm.secondaryOutput = Item.of("create:rare_up_package").withNBT({
-					Items: { Items: _secondaryItems, Size: $Integer.valueOf(
-						String(_secondarySize).replace(".0", "")
-					)}
+					Items: { Items: _secondaryItems, Size: $Integer.valueOf("3") }
 				}).toJson()
 				this.recipes.mekmm.secondaryChance = 1
 			} else if (mekmm === "choose_two") {
