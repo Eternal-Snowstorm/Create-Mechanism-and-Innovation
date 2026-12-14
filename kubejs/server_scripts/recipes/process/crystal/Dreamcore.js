@@ -20,8 +20,9 @@ ServerEvents.recipes((event) => {
 		MekType.Gas.of("mekanism:antimatter", 1),
 		Fluid.of("cmi:copy_enzyme_solution", 20),
 		"mekmm:uu_matter",
-		MekType.Gas.of("mekanism:spent_nuclear_waste")
-	).energyRequired(100000).duration(20 * 20).id("mekmm:nucleosynthesizing/uu_matter")
+		MekType.Gas.of("mekanism:spent_nuclear_waste", 1)
+	).energyRequired(100000)
+		.duration(20 * 20).id("mekmm:nucleosynthesizing/uu_matter")
 
 	// 富集幻晶
 	mekanism.enriching(Material.Dreamcores.ENRICHED,
