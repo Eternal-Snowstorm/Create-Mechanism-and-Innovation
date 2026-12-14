@@ -74,9 +74,9 @@ JEIEvents.hideItems((event) => {
 	})
 
 	/**
-		 * Forge 的物品注册表在首次服务器资源重载前已经可用
-		 * 这里只收集参与金属优先级选择的命名空间, 避免扫描后续逻辑无关的物品
-		 */
+	 * Forge 的物品注册表在首次服务器资源重载前已经可用
+	 * 这里只收集参与金属优先级选择的命名空间, 避免扫描后续逻辑无关的物品
+	 */
 	function collectRegisteredMetalItems() {
 		let allowedNamespaces = new Set(namespacePriority)
 		let itemsByNamespace = {}

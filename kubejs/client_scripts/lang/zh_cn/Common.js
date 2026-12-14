@@ -58,8 +58,8 @@ ClientEvents.lang("zh_cn", (event) => {
 	 * @param {string} key 
 	 * @param {string} name 
 	 */
-	function addStructureLang(key, name) {
-		event.add(`structure.${Cmi.MODID}.${key}`, name)
+	function addOreNodeLang(key, name) {
+		event.add(`structure.${Cmi.MODID}.ore_node.${key}_node`, `${name}矿物节点`)
 	}
 
 	/**
@@ -143,19 +143,19 @@ ClientEvents.lang("zh_cn", (event) => {
 	addPaintingLang("qi_month", "柒月", "柒月")
 	addPaintingLang("sacabambaspis", "萨卡班甲鱼", "⑨Dropper_QWQ⑨")
 	addPaintingLang("delta", "德尔塔", "德尔塔")
-
-	addStructureLang("ore_node.coal_node", "煤炭矿物节点")
-	addStructureLang("ore_node.copper_node", "铜矿物节点")
-	addStructureLang("ore_node.gold_node", "金矿物节点")
-	addStructureLang("ore_node.iron_node", "铁矿物节点")
-	addStructureLang("ore_node.oil_shale_node", "油页岩矿物节点")
-	addStructureLang("ore_node.platinum_node", "铂矿物节点")
-	addStructureLang("ore_node.tin_node", "锡矿物节点")
-	addStructureLang("ore_node.zinc_node", "锌矿物节点")
-	addStructureLang("ore_node.quartz_node", "石英矿物节点")
-	addStructureLang("ore_node.cobalt_node", "钴矿物节点")
-	addStructureLang("ore_node.vanadium_node", "钒矿物节点")
-	addStructureLang("ore_node.osmium_node", "锇矿物节点")
+	
+	addOreNodeLang("coal", "煤炭")
+	addOreNodeLang("copper", "铜")
+	addOreNodeLang("gold", "金")
+	addOreNodeLang("iron", "铁")
+	addOreNodeLang("oil_shale", "油页岩")
+	addOreNodeLang("platinum", "铂")
+	addOreNodeLang("tin", "锡")
+	addOreNodeLang("zinc", "锌")
+	addOreNodeLang("quartz", "石英")
+	addOreNodeLang("cobalt", "钴")
+	addOreNodeLang("vanadium", "钒")
+	addOreNodeLang("osmium", "锇")
 
 	addMusicDiscLang("mechanism", "Mechanism", "DontkillBelalus")
 
