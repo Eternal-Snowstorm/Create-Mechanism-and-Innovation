@@ -12,7 +12,7 @@ ClientEvents.lang("zh_cn", (event) => {
 		 * 
 		 * @param {string} value 
 		 */
-		let setModName = (value) => {
+		function setModName(value) {
 			modName = value
 		}
 
@@ -67,7 +67,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	addStructureLang("tank", "ie", "流体储罐")
 	addStructureLang("silo", "ie", "储物筒仓")
 	addStructureLang("squeezer", "ie", "工业挤压机")
-	
+
 	addStructureLang("car_kiln", "ii", "车窑")
 	addStructureLang("crucible", "ii", "炼钢坩埚")
 	addStructureLang("industrial_electrolyzer", "ii", "工业电解槽")
@@ -79,7 +79,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	addStructureLang("fusion_reactor", "mek", "聚变反应堆")
 	addStructureLang("sps", "mek", "超临界移相器")
 	addStructureLang("turbine", "mek", "工业涡轮")
-	
+
 	addStructureLang("scorched_smeltery", "tcon", "焦褐炉")
 	addStructureLang("seared_smeltery", "tcon", "焦黑炉")
 })
