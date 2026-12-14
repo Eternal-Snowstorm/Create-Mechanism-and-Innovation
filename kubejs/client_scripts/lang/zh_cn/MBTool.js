@@ -1,40 +1,78 @@
 ClientEvents.lang("zh_cn", (event) => {
+	// CMI
+	addCmiLang("blazing_blood_well", "烈焰血井")
+	addCmiLang("lava_well", "熔岩井")
+	addCmiLang("water_well", "水井")
+	addCmiLang("eden_portal", "伊甸传送门")
+	addCmiLang("_electrolyzer", "三相电解机")
+
+	// IE
+	addIELang("alloy_smelter", "合金窑")
+	addIELang("arc_furnace", "电弧炉")
+	addIELang("assembler", "装配机")
+	addIELang("auto_workbench", "自动化工程师装配台")
+	addIELang("blast_furnace", "高炉")
+	addIELang("bottling_machine", "灌装机")
+	addIELang("coke_oven", "焦炉")
+	addIELang("diesel_generator", "柴油发电机")
+	addIELang("excavator_full", "斗轮式挖掘机 (完整)")
+	addIELang("fermenter", "工业发酵机")
+	addIELang("improved_blast_furnace", "强化高炉")
+	addIELang("lightning_rod", "避雷针")
+	addIELang("metal_press", "金属冲压机")
+	addIELang("mixer", "搅拌机")
+	addIELang("refinery", "炼油厂")
+	addIELang("sawmill", "锯木机")
+	addIELang("tank", "流体储罐")
+	addIELang("silo", "储物筒仓")
+	addIELang("squeezer", "工业挤压机")
+
+	// II
+	addIILang("car_kiln", "车窑")
+	addIILang("crucible", "炼钢坩埚")
+	addIILang("industrial_electrolyzer", "工业电解槽")
+	addIILang("_steam_turbine", "工业蒸汽轮机")
+
+	// Mekanism
+	addMekanismLang("boiler", "锅炉")
+	addMekanismLang("evaporation_tower", "蒸馏塔")
+	addMekanismLang("fission_reactor", "裂变反应堆")
+	addMekanismLang("fusion_reactor", "聚变反应堆")
+	addMekanismLang("sps", "超临界移相器")
+	addMekanismLang("turbine", "工业涡轮")
+
+	// TConstruct
+	addTConLang("scorched_smeltery", "焦褐炉")
+	addTConLang("seared_smeltery", "焦黑炉")
+
 	/**
 	 * 
-	 * @param {string} key 
-	 * @param {"cmi" | "ie" | "ii" |  "tcon" | "mek"} modid
-	 * @param {string} name 
+	 * @param {string} key
+	 * @param {"cmi" | "ie" | "ii" | "tcon" | "mek"} modid
+	 * @param {string} name
 	 */
 	function addStructureLang(key, modid, name) {
 		let modName = "未知"
 
-		/**
-		 * 
-		 * @param {string} value 
-		 */
-		function setModName(value) {
-			modName = value
-		}
-
 		switch (modid) {
-			case ("cmi"): {
-				setModName("构件与革新")
+			case "cmi": {
+				modName = "构件与革新"
 				break
 			}
-			case ("ie"): {
-				setModName("沉浸工程")
+			case "ie": {
+				modName = "沉浸工程"
 				break
 			}
-			case ("ii"): {
-				setModName("沉浸工业")
+			case "ii": {
+				modName = "沉浸工业"
 				break
 			}
-			case ("tcon"): {
-				setModName("匠魂")
+			case "tcon": {
+				modName = "匠魂"
 				break
 			}
-			case ("mek"): {
-				setModName("通用机械")
+			case "mek": {
+				modName = "通用机械"
 				break
 			}
 		}
@@ -42,44 +80,48 @@ ClientEvents.lang("zh_cn", (event) => {
 		event.add(`mbtool.structure.${key}`, `${modName}: ${name}`)
 	}
 
-	addStructureLang("blazing_blood_well", "cmi", "烈焰血井")
-	addStructureLang("lava_well", "cmi", "熔岩井")
-	addStructureLang("water_well", "cmi", "水井")
-	addStructureLang("eden_portal", "cmi", "伊甸传送门")
-	addStructureLang("_electrolyzer", "cmi", "三相电解机")
+	/**
+	 * 
+	 * @param {string} key
+	 * @param {string} name
+	 */
+	function addCmiLang(key, name) {
+		addStructureLang(key, "cmi", name)
+	}
 
-	addStructureLang("alloy_smelter", "ie", "合金窑")
-	addStructureLang("arc_furnace", "ie", "电弧炉")
-	addStructureLang("assembler", "ie", "装配机")
-	addStructureLang("auto_workbench", "ie", "自动化工程师装配台")
-	addStructureLang("blast_furnace", "ie", "高炉")
-	addStructureLang("bottling_machine", "ie", "灌装机")
-	addStructureLang("coke_oven", "ie", "焦炉")
-	addStructureLang("diesel_generator", "ie", "柴油发电机")
-	addStructureLang("excavator_full", "ie", "斗轮式挖掘机 (完整)")
-	addStructureLang("fermenter", "ie", "工业发酵机")
-	addStructureLang("improved_blast_furnace", "ie", "强化高炉")
-	addStructureLang("lightning_rod", "ie", "避雷针")
-	addStructureLang("metal_press", "ie", "金属冲压机")
-	addStructureLang("mixer", "ie", "搅拌机")
-	addStructureLang("refinery", "ie", "炼油厂")
-	addStructureLang("sawmill", "ie", "锯木机")
-	addStructureLang("tank", "ie", "流体储罐")
-	addStructureLang("silo", "ie", "储物筒仓")
-	addStructureLang("squeezer", "ie", "工业挤压机")
+	/**
+	 * 
+	 * @param {string} key
+	 * @param {string} name
+	 */
+	function addIELang(key, name) {
+		addStructureLang(key, "ie", name)
+	}
 
-	addStructureLang("car_kiln", "ii", "车窑")
-	addStructureLang("crucible", "ii", "炼钢坩埚")
-	addStructureLang("industrial_electrolyzer", "ii", "工业电解槽")
-	addStructureLang("_steam_turbine", "ii", "工业蒸汽轮机")
+	/**
+	 * 
+	 * @param {string} key
+	 * @param {string} name
+	 */
+	function addIILang(key, name) {
+		addStructureLang(key, "ii", name)
+	}
 
-	addStructureLang("boiler", "mek", "锅炉")
-	addStructureLang("evaporation_tower", "mek", "蒸馏塔")
-	addStructureLang("fission_reactor", "mek", "裂变反应堆")
-	addStructureLang("fusion_reactor", "mek", "聚变反应堆")
-	addStructureLang("sps", "mek", "超临界移相器")
-	addStructureLang("turbine", "mek", "工业涡轮")
+	/**
+	 * 
+	 * @param {string} key
+	 * @param {string} name
+	 */
+	function addTConLang(key, name) {
+		addStructureLang(key, "tcon", name)
+	}
 
-	addStructureLang("scorched_smeltery", "tcon", "焦褐炉")
-	addStructureLang("seared_smeltery", "tcon", "焦黑炉")
+	/**
+	 * 
+	 * @param {string} key
+	 * @param {string} name
+	 */
+	function addMekanismLang(key, name) {
+		addStructureLang(key, "mek", name)
+	}
 })
