@@ -1,5 +1,5 @@
 NebulaEvents.registerJeiAliases((event) => {
-	// 集装箱 & 纸箱
+	// 集装箱 & (纸箱)
 	event.addItemAlias("mekanism:cardboard_box", "alias.cmi.cardboard_box")
 
 	// 流体传输器 & (流体溜槽, 铜溜槽)
@@ -7,6 +7,9 @@ NebulaEvents.registerJeiAliases((event) => {
 		"alias.cmi.fluid_transporter.1",
 		"alias.cmi.fluid_transporter.2"
 	])
+
+	// 植物胶乳 & (熔融橡胶)
+	event.addFluidAlias("thermal:latex", "alias.cmi.latex")
 
 	// 盐 & 盐巴
 	event.addIngredientAlias("#forge:dusts/salt", "alias.cmi.salts")
@@ -17,7 +20,7 @@ NebulaEvents.registerJeiAliases((event) => {
 		"alias.cmi.caustic_soda_solution.2"
 	])
 
-	// 机壳 & 机器外壳
+	// 机壳 & (机器外壳)
 	let castingAliases = {
 		"create:andesite_casing": "alias.cmi.andesite_casing",
 		"create:brass_casing": "alias.cmi.brass_casing",
