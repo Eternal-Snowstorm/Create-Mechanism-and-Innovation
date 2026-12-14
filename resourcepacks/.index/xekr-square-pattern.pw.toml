@@ -1,0 +1,32 @@
+filename = 'Squareful 方纹v3.76 for MC 1.20.2~1.21.5.zip'
+name = 'Squareful'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = []
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.20.5',
+    '1.20.6',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6-snapshot'
+]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'v3.76 for MC 1.20.2~1.21.5.zip'
+
+[download]
+hash = '417d1a39b39ebeb4ddd2c30a8d07c3674d8a8aff'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6432214
+project-id = 338808

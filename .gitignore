@@ -99,8 +99,9 @@ graphflow-out/*
 !/resourcepacks/Cu Again 2.1.zip
 !/resourcepacks/GTM-RubberWood.zip
 !/resourcepacks/Pretty X Smart Pipez.zip
-!/resourcepacks/OUpdated_Engineering_1.20.1_*.zip
+!/resourcepacks/Updated_Engineering_1.20.1_*.zip
 !/resourcepacks/彩色边框.zip
+!/resourcepacks/OreUI-For-Everyone*.zip
 
 # ShaderPacks
 /shaderpacks/*
