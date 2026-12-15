@@ -2,7 +2,7 @@
 	"type": "create:crushing",
 	"ingredients": [
 		{
-			"tag": "minecraft:logs"
+			"tag": "cmi:not_slimy_logs"
 		}
 	],
 	"results": [

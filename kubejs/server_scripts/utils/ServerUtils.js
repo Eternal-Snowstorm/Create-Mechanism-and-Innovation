@@ -198,7 +198,7 @@ const Mechanisms = Object.freeze({
 	})
 })
 
-let Material = Object.freeze({
+const Material = Object.freeze({
 	Incomplete: Object.freeze({
 		Circuit: Object.freeze({
 			ADVANCED: Item.of("cmi:incomplete_advanced_control_circuit"),
@@ -407,7 +407,7 @@ const Wood = Object.freeze({
 	})
 })
 
-let CDGMolds = Object.freeze({
+const CDGMolds = Object.freeze({
 	CDG: Object.freeze({
 		BOWL: "createdieselgenerators:bowl",
 		LINES: "createdieselgenerators:lines",
@@ -419,7 +419,7 @@ let CDGMolds = Object.freeze({
 	})
 })
 
-let WoodMaterials = [
+const WoodMaterials = [
 	Wood.OAK,
 	Wood.SPRUCE,
 	Wood.BIRCH,

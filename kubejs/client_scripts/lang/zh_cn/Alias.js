@@ -6,6 +6,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	addAliasLang("caustic_soda_solution.1", "氢氧化钠")
 	addAliasLang("caustic_soda_solution.2", "碱液")
 	addAliasLang("latex", "熔融橡胶")
+	addAliasLang("dustsWood", "木屑")
 
 	let aliasLangs = {
 		"andesite_casing": "安山机器外壳",

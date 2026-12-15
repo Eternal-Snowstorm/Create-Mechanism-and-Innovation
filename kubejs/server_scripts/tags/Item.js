@@ -1059,6 +1059,28 @@ ServerEvents.tags("item", (event) => {
 			.add(PLANKS)
 	})
 
+	let logs = []
+	let slimyLogs = new Set()
+
+	event.get("minecraft:logs")
+		.getObjectIds()
+		.forEach((id) => {
+			logs.push(String(id))
+		})
+
+	event.get("tconstruct:slimy_logs")
+		.getObjectIds()
+		.forEach((id) => {
+			slimyLogs.add(String(id))
+		})
+
+	logs.forEach((id) => {
+		if (!slimyLogs.has(id)) {
+			event.add("cmi:not_slimy_logs")
+				.add(id)
+		}
+	})
+
 	/**
 	 * 
 	 * @param {Special.ItemTag} tag 
