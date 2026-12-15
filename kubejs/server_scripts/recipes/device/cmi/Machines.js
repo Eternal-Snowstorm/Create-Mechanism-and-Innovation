@@ -1,5 +1,5 @@
 ServerEvents.recipes((event) => {
-	let { kubejs } = event.getRecipes()
+	let { kubejs, thermal_extra } = event.getRecipes()
 
 	// 催生器
 	kubejs.shaped("cmi:accelerator", [
@@ -58,5 +58,14 @@ ServerEvents.recipes((event) => {
 		"cmi:airtight_casing",
 		"cmi:nuke_cooler",
 		"#forge:plates/industrial_iron"
+	])
+
+	// 地热发电机
+	thermal_extra.component_assembly("cmi:geothermal_generator", [
+		`4x ${Casing.STEEL}`,
+		"2x minecraft:blaze_rod",
+		`4x ${Mechanisms.COIL.COM.getId()}`,
+		Mechanisms.NETHER.COM,
+		"2x cmi:basalz_unit"
 	])
 })
