@@ -202,7 +202,7 @@ Remove-Item Env:GIT_CONFIG_COUNT,Env:GIT_CONFIG_KEY_0,Env:GIT_CONFIG_VALUE_0
    并不是终止错误, `try/catch` 抓不住, 会退化成每条提示都刷一次英文报错. 
 
 6. **mod 下载的四层容错不要退化成"一条 curl 打天下"**: `mods-sync.ps1` / `mods-sync.sh` 的
-   下载路径现在是「内建备用域名 + 下载前域名预检 + 代理支持 + 手动项目页兜底」。改动时注意:
+   下载路径现在是「内建备用域名 + 下载前域名预检 + 代理支持 + 手动项目页兜底」. 改动时注意:
    - 备用域名映射集中在 `$script:CfMirrors`(`.sh` 里是 `host_mirror`), 只对 CurseForge CDN 成立
      (`edge.forgecdn.net` ↔ `mediafilez.forgecdn.net`, 实测同文件 sha1 一致), Modrinth 没有公开镜像, 不要瞎加;
    - 域名预检必须在**第 3 节备份之前**执行 —— 预检全部失败时要 `exit 1` 且**不移动任何本地文件**,

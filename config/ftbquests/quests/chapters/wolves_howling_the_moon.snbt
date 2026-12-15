@@ -1025,7 +1025,7 @@
 		}
 		{
 			dependencies: ["10418384B75CCFF8"]
-			description: ["感应炉，1钛1铬"]
+			description: ["感应炉, 1钛1铬"]
 			id: "713BA5FA6060E50D"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "铬钛合金"
@@ -1082,10 +1082,10 @@
 				"54B7DF3F4B9BD3A4"
 			]
 			description: [
-				"用来获取星球坐标进行定位，不至于让你在太空里找不到星球位置而孤独的飘"
+				"用来获取星球坐标进行定位, 不至于让你在太空里找不到星球位置而孤独的飘"
 				""
 				"{@pagebreak}"
-				"多方块结构在多方块搭建器里没有，在JEI里可以找到。"
+				"多方块结构在多方块搭建器里没有, 在JEI里可以找到. "
 			]
 			icon: "cmi:radar_antenna"
 			icon_scale: 2.0d
@@ -1150,7 +1150,7 @@
 			hide_dependency_lines: true
 			id: "75C538011FCBACA7"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "致敬传奇优化模组（？）"
+			subtitle: "致敬传奇优化模组(？)"
 			tasks: [{
 				id: "391FBCFE363F1FC9"
 				item: "cmi:ferrit_core"
@@ -1844,7 +1844,7 @@
 			dependencies: ["5095EB55709B5982"]
 			id: "388229D72F8CF289"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "感应炉，1铜1紫水晶"
+			subtitle: "感应炉, 1铜1紫水晶"
 			tasks: [{
 				id: "18F9083ECC4580C3"
 				item: {
@@ -1918,7 +1918,7 @@
 			]
 			id: "26E287BB030DA79D"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "电弧炉，1钢1铬1殷钢"
+			subtitle: "电弧炉, 1钢1铬1殷钢"
 			tasks: [{
 				id: "7BFA90D6036EC181"
 				item: {
@@ -2102,7 +2102,7 @@
 			dependencies: ["148F3FA46EC6B2F4"]
 			id: "4E0F91E27DEA0FAD"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "与其丢虚空，不如直接用虚空粉"
+			subtitle: "与其丢虚空, 不如直接用虚空粉"
 			tasks: [{
 				id: "0BE5CB1E6182E8B0"
 				item: {
@@ -2216,7 +2216,7 @@
 			y: -3.5d
 		}
 		{
-			description: ["什么叫粉碎陨石不仅会出陨石粉，陨石还会自己变多？"]
+			description: ["什么叫粉碎陨石不仅会出陨石粉, 陨石还会自己变多？"]
 			id: "260D9FC6935E9535"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2390,7 +2390,7 @@
 			dependencies: ["2E6485B21A9B2D5F"]
 			id: "5273F629DC2D2EC1"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "电弧炉，不需要了"
+			subtitle: "电弧炉, 不需要了"
 			tasks: [{
 				id: "088B0D81309F2DFC"
 				item: "cmi:electronic_blast_furnace"
@@ -2485,7 +2485,7 @@
 		}
 		{
 			dependency_requirement: "one_completed"
-			description: ["用雷劈赛特斯石英母岩（任意等级）就能得到盈能水晶母岩"]
+			description: ["用雷劈赛特斯石英母岩(任意等级)就能得到盈能水晶母岩"]
 			icon: "minecraft:lightning_rod"
 			id: "2A269F5250865D09"
 			quest_enhance_disable_scroll_paging: false

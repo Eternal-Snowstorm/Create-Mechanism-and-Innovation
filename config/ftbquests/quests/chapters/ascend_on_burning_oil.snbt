@@ -21,7 +21,7 @@
 	quests: [
 		{
 			dependencies: ["16854FB39C805578"]
-			description: ["注：这一阶段的*大部分*流体都有自己独特的用处，所以请务必做好缓存"]
+			description: ["注：这一阶段的*大部分*流体都有自己独特的用处, 所以请务必做好缓存"]
 			hide_dependency_lines: true
 			hide_until_deps_complete: false
 			id: "00C55399CC674B4A"
@@ -206,7 +206,7 @@
 			id: "0FF8EDFBF1C6AF7A"
 			quest_enhance_disable_scroll_paging: false
 			quest_enhance_minimum_tasks: 1
-			subtitle: "建议直接销毁，苯酚有更方便的配方"
+			subtitle: "建议直接销毁, 苯酚有更方便的配方"
 			tasks: [
 				{
 					id: "472003D510B6E410"
@@ -562,7 +562,7 @@
 		}
 		{
 			dependencies: ["13D039AACB37789D"]
-			description: ["注: 右侧圆形标记为分馏配方, 其余均为流体精炼机配方"]
+			description: ["注: 右侧圆形标记为分馏配方, 圆角方形为流体精炼机配方(以原料形状为准)"]
 			id: "6D44CD11B8BFFEA4"
 			quest_enhance_disable_scroll_paging: false
 			shape: "circle"
@@ -683,7 +683,14 @@
 			shape: "gear"
 			tasks: [{
 				id: "2AF1E4470999FA71"
-				item: "immersiveengineering:plate_duroplast"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:plates/plastic"
+					}
+				}
+				title: "工程塑胶板"
 				type: "item"
 			}]
 			x: 11.0d
@@ -725,7 +732,7 @@
 		}
 		{
 			dependencies: ["6444BAF372233C91"]
-			description: ["下下章才用到，不急"]
+			description: ["下下章才用到, 不急"]
 			id: "73DE254315B24E51"
 			quest_enhance_disable_scroll_paging: false
 			shape: "diamond"
@@ -734,8 +741,8 @@
 				item: "thermal_extra:polyolefin_plate"
 				type: "item"
 			}]
-			x: 6.0d
-			y: 22.0d
+			x: 10.5d
+			y: 20.5d
 		}
 		{
 			dependencies: ["3640CEE4D21C8BB5"]
@@ -837,15 +844,16 @@
 				"虽然也可以普通高炉慢慢烧"
 				"但是还是要做的"
 			]
+			icon: "immersiveengineering:arc_furnace"
 			id: "039491D996606B87"
 			quest_enhance_disable_scroll_paging: false
 			shape: "gear"
 			size: 1.5d
 			tasks: [{
-				id: "19C62F80A65D3DE3"
-				item: "immersiveengineering:arc_furnace"
-				type: "item"
+				id: "4F8FFE53F4577F6B"
+				type: "checkmark"
 			}]
+			title: "电弧炉"
 			x: 17.5d
 			y: 20.0d
 		}
@@ -915,14 +923,15 @@
 		}
 		{
 			dependencies: ["1A5E08FD7A606C72"]
+			icon: "immersiveengineering:fermenter"
 			id: "26B86633296413F5"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.5d
 			tasks: [{
-				id: "51307AC91FD01D9A"
-				item: "immersiveengineering:fermenter"
-				type: "item"
+				id: "541CE22D7C9D9D6E"
+				type: "checkmark"
 			}]
+			title: "工业发酵机"
 			x: 15.5d
 			y: 20.0d
 		}
@@ -944,8 +953,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.5d
-			y: 22.0d
+			x: 9.0d
+			y: 20.5d
 		}
 	]
 	subtitle: [

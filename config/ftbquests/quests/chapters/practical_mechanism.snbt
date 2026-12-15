@@ -5,7 +5,7 @@
 	group: "6A6C7C5BAEF247E2"
 	icon: "cmi:colorful_mechanism"
 	id: "67C71691EE0FB154"
-	order_index: 2
+	order_index: 1
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
@@ -117,6 +117,7 @@
 			dependencies: ["5AF90A54B8D29AE1"]
 			id: "5DF918465F2602A8"
 			quest_enhance_disable_scroll_paging: false
+			subtitle: "带上60秒后生效"
 			tasks: [{
 				id: "46EE4AB39FB4FE14"
 				item: "cmi:nutrition_syringe"

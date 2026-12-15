@@ -2,7 +2,7 @@
 	always_invisible: true
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "qwq"
+	filename: "first_glimpse_of_the_skies"
 	group: "050255AE19A93344"
 	icon: {
 		Count: 1
@@ -242,7 +242,7 @@
 		}
 		{
 			dependencies: ["13F89F6E636F7C28"]
-			description: ["别看了，加压反应室早着呢"]
+			description: ["别看了, 加压反应室早着呢"]
 			id: "2D66BF8E3E968E2F"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "脱水聚合"
@@ -391,7 +391,7 @@
 						value: "ad_astra:moon_stones"
 					}
 				}
-				title: "Any #ad_astra:moon_stones"
+				title: "月岩"
 				type: "item"
 			}]
 			title: "月岩"
@@ -416,7 +416,14 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "6F5000E8C4029BF4"
-				item: "cmi:machalite_dust"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:dusts/machalite"
+					}
+				}
+				title: "燕雀石粉"
 				type: "item"
 			}]
 			x: -13.5d
@@ -534,7 +541,14 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "19EA62DCA00B8187"
-				item: "ad_astra:desh_ingot"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:ingots/desh"
+					}
+				}
+				title: "戴斯锭"
 				type: "item"
 			}]
 			x: -12.0d
@@ -547,7 +561,14 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "70DAB7773CEE96DD"
-				item: "ad_astra:raw_desh"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "forge:raw_materials/desh_scrap"
+					}
+				}
+				title: "粗戴斯"
 				type: "item"
 			}]
 			x: -10.0d
@@ -603,7 +624,7 @@
 		}
 		{
 			dependencies: ["00B7469BC3E60AA8"]
-			description: ["其他部件同理，注意引擎是齿轮换材质"]
+			description: ["其他部件同理, 注意引擎是齿轮换材质"]
 			id: "4A0F8DE9981293AF"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "把一阶的钨钢板换成戴斯板"
@@ -622,7 +643,14 @@
 			subtitle: "铬灌注红石"
 			tasks: [{
 				id: "0991E7906BECDEDD"
-				item: "mekanism:alloy_infused"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "mekanism:alloys/infused"
+					}
+				}
+				title: "灌注合金"
 				type: "item"
 			}]
 			x: -11.0d
@@ -714,7 +742,14 @@
 			tasks: [
 				{
 					id: "74C85DE5BE3D31C1"
-					item: "cmi:dirty_uranium_dust"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "mekanism:dirty_dusts/uranium"
+						}
+					}
+					title: "污浊铀粉"
 					type: "item"
 				}
 				{
@@ -1315,7 +1350,14 @@
 			subtitle: "往钛里灌注红石"
 			tasks: [{
 				id: "3D0A74DA7548DB72"
-				item: "mekanism:alloy_reinforced"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "mekanism:alloys/reinforced"
+					}
+				}
+				title: "强化合金"
 				type: "item"
 			}]
 			x: -9.5d
@@ -1424,10 +1466,14 @@
 		{
 			dependencies: ["21F338C67C13EEA6"]
 			description: [
-				"首先，在星系的航天页面中点击任一星球并建立空间站。登陆该星球后再次从该星球发射火箭，在航天页面中&4右击&r空间站按钮，选择建立地面基站。随后来到该星球对应基站，在平台正面（三个绿色方块所在面），用扳手对准中间方块，准备好所需材料后&4长按鼠标右键&r。建造完成后平台上会出现太空电梯本体。"
+				"平整出一块建设太空电梯的地面后, 在中心位置放置发射台发射火箭并建立空间站. "
+				"(结构占地17*9, 中心位于短边中间, 长边方向上从一边数的第7格)"
+				"在物品栏里准备好材料并再次发射火箭, 在航天页面中*&4右击&r*空间站按钮, 选择建立地面基站. "
+				"随后降落在星球, 用扳手对准中间的绿色屏幕, 准备好所需材料后&4长按鼠标右键&r. 建造完成后平台上会出现太空电梯本体. "
 				"{@pagebreak}"
-				"注意，平台左侧为输入端，右侧为输出端，背后为能源输入。因此可用电梯进行星际物资运输。你可以用红石信号来控制电梯的发射与降落。"
-				"&atips：最好给电梯的地面与太空两端设置强加载，以防止电梯实体滚木&r"
+				"太空电梯需要在背后能量接口输入能源才能运作. 平台左侧为物品和流体输入端, 右侧为物品和流体输出端, 用于进行星际物资运输. 两端均可以用红石脉冲控制电梯的往返. "
+				"玩家也可以乘坐太空电梯, 右键上电梯后按空格即可出发(上升下降都是空格), 按shift脱离"
+				"&atips：最好给电梯的地面与太空两端设置强加载, 以防止电梯实体滚木&r"
 			]
 			icon: "cmi:space_elevator_base_console"
 			id: "0146E5D69DBE3AF8"

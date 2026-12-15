@@ -20,7 +20,7 @@
 		{
 			click: "https://www.curseforge.com/minecraft/modpacks/create-mechanism-and-innovation"
 			height: 1.0d
-			hover: ["Curseforge"]
+			hover: ["CurseForge"]
 			image: "nebula_libs:textures/icon/cf.png"
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
@@ -43,7 +43,7 @@
 			click: "https://space.bilibili.com/3461572013853145"
 			height: 1.0d
 			hover: [
-				"Bilibili"
+				"BiliBili"
 				"Re_Construction"
 			]
 			image: "nebula_libs:textures/icon/bili.png"
@@ -79,8 +79,8 @@
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
-			x: 7.5d
-			y: -4.5d
+			x: 5.5d
+			y: -9.0d
 		}
 		{
 			click: "file:kubejs/assets/cmi/texts/docs.txt"
@@ -93,8 +93,8 @@
 			quest_enhance_exclude_from_box_selection: false
 			rotation: 0.0d
 			width: 1.0d
-			x: 7.5d
-			y: -5.5d
+			x: 1.5d
+			y: -9.0d
 		}
 	]
 	order_index: 0
@@ -136,8 +136,8 @@
 				type: "checkmark"
 			}]
 			title: "关于思索, 任务和JEI"
-			x: 2.0d
-			y: -5.5d
+			x: 1.5d
+			y: -6.5d
 		}
 		{
 			description: ["整合包内添加了些许彩蛋, 这些彩蛋里有开发组的恶趣味, 也有让玩家更舒服的内容. 但是希望大家发现一个彩蛋后还请&l&c不要声张&r&r! 当彩蛋不再是彩蛋那它便失去了它作为彩蛋的意义了!"]
@@ -159,7 +159,7 @@
 				type: "checkmark"
 			}]
 			title: "关于彩蛋"
-			x: 2.0d
+			x: 1.5d
 			y: -2.5d
 		}
 		{
@@ -174,14 +174,14 @@
 				type: "item"
 			}]
 			shape: "hexagon"
-			subtitle: "当前版本:Beta-2.5.0"
+			subtitle: "当前版本: Beta-2.5.0"
 			tasks: [{
 				id: "79D5B1959C780861"
 				type: "checkmark"
 			}]
 			title: "预发行版"
-			x: 5.0d
-			y: -5.5d
+			x: 5.5d
+			y: -6.5d
 		}
 		{
 			description: [
@@ -247,8 +247,8 @@
 				title: "关于任务线"
 				type: "checkmark"
 			}]
-			x: 5.0d
-			y: -4.0d
+			x: 5.5d
+			y: -4.5d
 		}
 		{
 			description: [
@@ -517,15 +517,14 @@
 				type: "checkmark"
 			}]
 			title: "关于难度"
-			x: 2.0d
-			y: -4.0d
+			x: 1.5d
+			y: -4.5d
 		}
 		{
 			description: [
 				"[程序] 史莱姆li(黄铜协奏曲作者)"
 				"[程序] Jason(齿轮盛宴作者)"
 				"[音乐] DontkillBelalus"
-				"[结构] 咸到老时变成鱼(知名建筑up主)"
 				"[测试] Aooo531"
 				"[测试] 肖克洛夫Shocknov"
 				"[测试] 幻想星辰"
@@ -546,7 +545,7 @@
 				title: "致谢名单"
 				type: "checkmark"
 			}]
-			x: 5.0d
+			x: 5.5d
 			y: -2.5d
 		}
 		{
@@ -568,59 +567,82 @@
 			}]
 			title: "欢迎, 工程师！"
 			x: 3.5d
-			y: -5.5d
+			y: -6.5d
 		}
 		{
-			id: "550330A6594D1E98"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				auto: "invisible"
-				id: "2664A3F815D51366"
-				ignore_reward_blocking: true
-				stage: "init"
-				type: "gamestage"
-			}]
-			size: 4.0d
-			subtitle: "&4完成任务领取阶段后才可以破坏方块"
-			tasks: [{
-				id: "210219FB9E7115CA"
-				title: "测试中保留"
-				type: "checkmark"
-			}]
-			x: -2.0d
-			y: -2.0d
-		}
-		{
-			description: ["整合包默认开启了&4无限熔岩&r(像无限水一样), 不需要做一万格的超大熔岩泳池了"]
-			id: "0A91D4F9A4266A20"
-			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 64
-				id: "043078682198BBCE"
-				item: "kaleidoscope_nether:ruby_steak"
-				type: "item"
-			}]
-			subtitle: "无限的熔岩"
-			tasks: [{
-				id: "5048AF13395022E0"
-				item: "minecraft:lava_bucket"
-				type: "item"
-			}]
-			title: "无限燃料"
-			x: 0.0d
-			y: -5.5d
-		}
-		{
+			description: [
+				"2.5.x Hotfix计划"
+				"· 完善现有任务线"
+				"· 修bug, 欢迎反馈"
+				"· 完善引导和部分机器的使用方法"
+				"{@pagebreak}"
+				""
+				""
+				"2.6.0计划"
+				"· 新的矿处线"
+				"· 更多矿物节点"
+				"· 多方块结构重做"
+				"· 基于&5秘药&r&3幽匿&r&9附魔&r&a多彩&r&d生铁&r&4下界&r构件的炼金支线"
+				"  - 产出生物掉落物, 矿物, 强效药水"
+				"  - 目的是利用用处过少的魔力构件系列"
+				"  - &m顺便宣传DeepTech&r"
+				"· 材料平衡性调整"
+				"· 电力的产生和使用梯度"
+				"· 伊甸维度的资源利用"
+				"· 任务书的构件任务线"
+				"· 终章线的重构"
+				"· &b发布&r"
+			]
+			icon: "railway_automation:map_locator"
 			id: "4E17D25808CFE72F"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "这里是截止Beta-2.5.0发布时打算在热修复或B260做的计划"
+			rewards: [{
+				id: "6962905F08E1BBCA"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "截止Beta-2.5.0发布时打算在热修复或B260做的计划"
 			tasks: [{
 				id: "3C4592955D69ED43"
 				type: "checkmark"
 			}]
-			title: "Beta-2.6.0部分计划"
+			title: "部分更新计划"
 			x: 3.5d
-			y: -7.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"1970EFE7924032F0"
+				"79AA74F5F585BC6B"
+				"30ED8BD20D50F96D"
+				"04615C350964977A"
+				"16E08617F49E62A9"
+				"5A4FC2CACB726A2B"
+				"1EA33F05E5B01612"
+				"405D0556F11BCE2C"
+			]
+			icon: "cmi:creative_mechanism"
+			id: "16F8B185D8BBFC33"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				auto: "invisible"
+				id: "6F1E6D92478414AE"
+				ignore_reward_blocking: true
+				stage: "init"
+				type: "gamestage"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "55456BE4C590ECD7"
+				title: "让游戏正式开始"
+				type: "checkmark"
+			}]
+			title: "准备好了吗?"
+			x: 3.5d
+			y: -4.5d
 		}
 	]
 	title: "开始"

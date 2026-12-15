@@ -11,13 +11,18 @@
 		}
 	}
 	id: "4D96ACCE1356C17D"
-	order_index: 1
+	order_index: 0
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
 	quests: [
 		{
-			description: ["建筑手杖是一种可以快速搭建方块的工具, 搭建冶炼炉或地板时可以发挥大用"]
+			description: [
+				"建筑手杖是一种可以快速搭建方块的工具, 搭建冶炼炉或地板时可以发挥大用"
+				""
+				""
+				"...你到底有没有在听我说话, 我说不能用来抡人你听不见吗(敲)"
+			]
 			hide_dependency_lines: true
 			id: "794382603730734B"
 			quest_enhance_disable_scroll_paging: false
@@ -214,7 +219,7 @@
 				title: "垃圾桶"
 				type: "item"
 			}]
-			x: 12.0d
+			x: 1.0d
 			y: 5.0d
 		}
 		{
@@ -247,7 +252,7 @@
 			}]
 			title: "!?加速火把?!"
 			x: 0.0d
-			y: 7.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["4CCF561EE0B2C3A6"]
@@ -290,8 +295,8 @@
 				type: "item"
 			}]
 			title: "无限石墨电极"
-			x: 7.5d
-			y: 1.0d
+			x: 6.0d
+			y: -0.5d
 		}
 		{
 			description: ["灌注液态超经验获得无限耐久!"]
@@ -311,8 +316,8 @@
 				}
 				type: "item"
 			}]
-			x: 8.5d
-			y: 1.0d
+			x: 7.5d
+			y: -0.5d
 		}
 		{
 			description: [
@@ -331,8 +336,8 @@
 				type: "checkmark"
 			}]
 			title: "ESM"
-			x: 2.0d
-			y: 7.0d
+			x: 3.0d
+			y: 5.0d
 		}
 		{
 			hide_dependency_lines: true
@@ -352,8 +357,8 @@
 				type: "checkmark"
 			}]
 			title: "工业平台"
-			x: 6.0d
-			y: 5.0d
+			x: 4.5d
+			y: -0.5d
 		}
 		{
 			hide_dependency_lines: true
@@ -366,7 +371,7 @@
 				type: "item"
 			}]
 			title: "训练假人是你吗"
-			x: 10.0d
+			x: 4.0d
 			y: 5.0d
 		}
 		{

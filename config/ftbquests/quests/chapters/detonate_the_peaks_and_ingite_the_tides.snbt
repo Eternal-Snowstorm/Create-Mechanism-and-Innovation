@@ -402,7 +402,7 @@
 			y: 7.0d
 		}
 		{
-			description: ["虽然目前只能当个快速焦炉，但是后面硝酸要用"]
+			description: ["虽然目前只能当个快速焦炉, 但是后面硝酸要用"]
 			icon: "immersiveindustry:rotary_kiln"
 			icon_scale: 2.0d
 			id: "3744FA3C39E0B312"

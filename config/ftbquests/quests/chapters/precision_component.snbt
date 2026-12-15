@@ -644,7 +644,7 @@
 				"3BF57E0ABA01536E"
 				"0D42B454A2E79B59"
 			]
-			description: ["将草木灰和树脂粘液&6加压处理&f，会得到纯净树脂粘液"]
+			description: ["将草木灰和树脂粘液&6加压处理&f, 会得到纯净树脂粘液"]
 			icon: "cmi:pure_resin_slime_bucket"
 			id: "31AFACCB8232139A"
 			quest_enhance_disable_scroll_paging: false
@@ -668,7 +668,7 @@
 				"3BF57E0ABA01536E"
 				"0D42B454A2E79B59"
 			]
-			description: ["而如果&6加热搅拌&f，则会得到胶乳"]
+			description: ["而如果&6加热搅拌&f, 则会得到胶乳"]
 			icon: "thermal:latex_bucket"
 			id: "7FECD36C4777C646"
 			quest_enhance_disable_scroll_paging: false
@@ -1087,7 +1087,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["7D39ACD3D41B4AB6"]
+			dependencies: ["28DFB902C00FCB4D"]
 			description: ["使用工业电解机电解水获取"]
 			icon: "immersiveindustry:industrial_electrolyzer"
 			id: "1F14BEEC13D44DDB"
@@ -1622,7 +1622,7 @@
 		{
 			dependencies: ["662A1304331857B0"]
 			description: [
-				"\"克罗姆，你害怕黑暗吗?\""
+				"\"克罗姆, 你害怕黑暗吗?\""
 				"\"当然害怕啊, 黑漆漆的一片, 什么都看不清.\""
 				"\"是啊...看不清前进的道路, 只能在迷茫中探寻真相.\""
 				"\"但在我们的时代, 不存在黑暗\""
@@ -1671,7 +1671,7 @@
 		{
 			description: [
 				"有机器没有电怎么行？"
-				"更高级的发电机需要线圈构件——也就是需要电，所以先用着吧"
+				"更高级的发电机需要线圈构件——也就是需要电, 所以先用着吧"
 			]
 			id: "504E60B5564BCDF9"
 			quest_enhance_disable_scroll_paging: false
@@ -1707,10 +1707,11 @@
 		}
 		{
 			dependencies: ["11740320D0A190E9"]
-			description: ["幻晶用光了？没事——既然是水晶，那就有催生的办法。"]
+			description: ["幻晶用光了？没事——既然是水晶, 那就有催生的办法. "]
 			icon: "cmi:dreamcore_seed"
 			id: "3B7FACDF7156AFE8"
 			quest_enhance_disable_scroll_paging: false
+			size: 1.0d
 			tasks: [
 				{
 					id: "053236A473FFACB1"
@@ -1873,7 +1874,7 @@
 			dependencies: ["4E8E07E604841842"]
 			description: [
 				"重要的造矿手段！"
-				"虽然大部分配方都不回本，但是可以用低级材料产高级材料，比如钻石和远古残骸"
+				"虽然大部分配方都不回本, 但是可以用低级材料产高级材料, 比如钻石和远古残骸"
 			]
 			id: "5C0C404F99BB9AC5"
 			quest_enhance_disable_scroll_paging: false

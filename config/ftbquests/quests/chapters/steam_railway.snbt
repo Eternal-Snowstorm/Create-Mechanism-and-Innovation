@@ -514,6 +514,7 @@
 			}]
 			shape: "square"
 			size: 2.0d
+			subtitle: "杀穿冥界"
 			tasks: [{
 				dimension: "minecraft:the_nether"
 				icon: {
@@ -577,7 +578,7 @@
 					type: "item"
 				}
 			]
-			title: "关键材料收集"
+			title: "来自下界的土特产"
 			x: 7.0d
 			y: 2.5d
 		}
@@ -884,12 +885,12 @@
 			description: [
 				"使用说明："
 				"将&e轨道放置器&f放在起点；用&b地图定位器&f右击终点"
-				"*&c地面&f*，再右击&e轨道放置器&f"
+				"*&c地面&f*, 再右击&e轨道放置器&f"
 				"顶面的两个框用于设定转弯半径和铺路材料"
 				"看向已绑定终点的&e轨道放置器&f会显示需要的材料"
 				"用&b任意一种轨道&f右键&e轨道放置器&f更改铺设的轨道类型"
-				"将需要的材料放在*&c周围的容器里&f*（和蓝图大炮一样）"
-				"最后，用&4红石信号&f激活轨道放置器完成铺设"
+				"将需要的材料放在*&c周围的容器里&f*(和蓝图大炮一样)"
+				"最后, 用&4红石信号&f激活轨道放置器完成铺设"
 			]
 			icon: "railway_automation:track_placer"
 			id: "09E6EA6DD3C19844"
@@ -918,7 +919,7 @@
 			}]
 			title: "自动铺铁轨?!"
 			x: -0.5d
-			y: -1.5d
+			y: -1.0d
 		}
 		{
 			dependencies: [
@@ -1102,7 +1103,7 @@
 		}
 		{
 			dependencies: ["2802F9503EB14965"]
-			description: ["加热搅拌灵魂沙即可，不需要种下界藤蔓"]
+			description: ["加热搅拌灵魂沙即可, 不需要种下界藤蔓"]
 			icon: "tconstruct:liquid_soul_bucket"
 			id: "6C004F5FA5E6DE6A"
 			quest_enhance_disable_scroll_paging: false
@@ -1224,7 +1225,7 @@
 			dependencies: ["2E72074B83610585"]
 			description: [
 				"别费劲巴拉的粉碎甘蔗制糖了"
-				"不妨试试在工作盆里冲压然后分液产糖浆，加热搅拌得到糖"
+				"不妨试试在工作盆里冲压然后分液产糖浆, 加热搅拌得到糖"
 			]
 			id: "280FB8EF55210C6C"
 			optional: true

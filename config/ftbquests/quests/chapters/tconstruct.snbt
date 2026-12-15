@@ -104,7 +104,7 @@
 		}
 	}
 	id: "06EA4014B2578D31"
-	order_index: 3
+	order_index: 2
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
 	quest_links: [ ]
@@ -163,7 +163,7 @@
 		}
 		{
 			dependencies: ["060CE1F140832373"]
-			description: ["使用部件制作所有的工具（除了做不了的）"]
+			description: ["使用部件制作所有的工具(除了做不了的)"]
 			id: "6FEE63C3D045CF70"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -175,7 +175,7 @@
 						value: "tconstruct:tinkers_anvil"
 					}
 				}
-				title: "Any #tconstruct:tinkers_anvil"
+				title: "工匠砧"
 				type: "item"
 			}]
 			title: "工匠砧"
@@ -211,7 +211,7 @@
 		{
 			dependencies: ["2A1A7BFD925717F6"]
 			description: [
-				"用来装载冶炼炉的液体燃料, 基本都是使用液体燃料来进行冶炼。"
+				"用来装载冶炼炉的液体燃料, 基本都是使用液体燃料来进行冶炼. "
 				"利用本包的无限岩浆可以熔炼大多数金属"
 				"具体金属熔点可以看对应金属, 下面都会写熔点"
 			]
@@ -227,7 +227,7 @@
 		}
 		{
 			dependencies: ["4AE3E0ABC87407D1"]
-			description: ["除了卡科技的金属基本都能融化（大概"]
+			description: ["除了卡科技的金属基本都能融化(大概"]
 			id: "5F270039A542B87A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -243,8 +243,8 @@
 				"工匠大百科里面详细记载了："
 				"  匠魂的材料属性和特殊能力；"
 				"  武器, 工具与盔甲;"
-				"  各种升级的详细属性和能力。"
-				"只要仔细翻翻就能找到最适合的。"
+				"  各种升级的详细属性和能力. "
+				"只要仔细翻翻就能找到最适合的. "
 				""
 				"下面就只介绍一点工匠大百科里没写的装配台和熔炼炉(详细记载在《入门熔炼术》, 《大师熔炼术》和《奇异熔铸术》里)"
 				""
@@ -305,7 +305,7 @@
 		}
 		{
 			dependencies: ["2152DD07041EA829"]
-			description: ["更高级的熔炼炉(?),里面熔炼的金属不会自己合金(带熔炼功能的焦黑储罐)"]
+			description: ["更高级的熔炼炉(?), 里面熔炼的金属不会自己合金(带熔炼功能的焦黑储罐)"]
 			id: "6C9C3E1E3D8B3079"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -331,11 +331,22 @@
 			y: 6.0d
 		}
 		{
-			description: ["村庄的工匠小屋中有大量的&6冶炼炉元件&r, 或许可以帮助你快速发展"]
+			description: [
+				"村庄的工匠小屋中有大量的&6冶炼炉元件&r, 或许可以帮助你快速发展"
+				""
+				"工匠小屋的特点很明显: 有一个院子; 以及屋子后面有一座很大的冶炼炉"
+				""
+				"向后&b翻页&r可以查看工匠小屋的图片"
+				"{@pagebreak}"
+				"{image:cmi:textures/images/cmi/tinker_cabin1.png width:199 height:199 align:center fit:true}"
+				"{@pagebreak}"
+				"{image:cmi:textures/images/cmi/tinker_cabin2.png width:199 height:199 align:center fit:true}"
+			]
 			id: "35D993D8B21B6A08"
 			optional: true
 			quest_enhance_disable_scroll_paging: false
 			size: 1.5d
+			subtitle: "!?轮椅?!"
 			tasks: [{
 				icon: "tconstruct:smeltery_controller"
 				id: "540EA61DF6E6697E"
@@ -684,5 +695,6 @@
 			y: 2.5d
 		}
 	]
+	subtitle: ["工工又匠匠"]
 	title: "匠魂"
 }

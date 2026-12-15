@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "9"
+	filename: "seizing_the_stars"
 	group: "050255AE19A93344"
 	icon: {
 		Count: 1
@@ -130,7 +130,7 @@
 			]
 			id: "4428A348F7867D33"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "小型核弹（"
+			subtitle: "小型核弹("
 			tasks: [{
 				id: "113445CEF913C9A1"
 				item: "alexscaves:fissile_core"
@@ -1039,7 +1039,7 @@
 			y: 15.0d
 		}
 		{
-			description: ["什么颜色的液态混凝土都行，白色的应该比较好做"]
+			description: ["什么颜色的液态混凝土都行, 白色的应该比较好做"]
 			id: "00902A5A35CB354E"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "还没凝固"
@@ -1312,7 +1312,7 @@
 			y: 18.0d
 		}
 		{
-			description: ["黑曜石粉末灌注钻石，再烧"]
+			description: ["黑曜石粉末灌注钻石, 再烧"]
 			id: "6EFB5D2BA3257511"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1472,7 +1472,7 @@
 			dependencies: ["15FABF31F174D5D2"]
 			id: "6DF1938747609029"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "是的，没有套娃了"
+			subtitle: "是的, 没有套娃了"
 			tasks: [{
 				id: "24DD298DA1E55FCF"
 				item: "ae2:cell_component_256k"
@@ -1568,7 +1568,7 @@
 		}
 		{
 			dependencies: ["10418384B75CCFF8"]
-			description: ["电力高炉，2钨1钛2盈能福鲁伊克斯水晶粉"]
+			description: ["电力高炉, 2钨1钛2盈能福鲁伊克斯水晶粉"]
 			id: "48A5394C015A9EC6"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
