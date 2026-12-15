@@ -13,7 +13,6 @@ NebulaEvents.registerJeiAliases((event) => {
 
 	// 锯末 & (木屑)
 	event.addIngredientAlias("#forge:dusts/wood", "alias.cmi.dustsWood")
-	event.addIngredientAlias("#forge:sawdust", "alias.cmi.dustsWood")
 
 	// 盐 & 盐巴
 	event.addIngredientAlias("#forge:dusts/salt", "alias.cmi.salts")
