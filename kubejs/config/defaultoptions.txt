@@ -52,3 +52,5 @@ key_key.leawind_third_person.adjust_position:key.keyboard.grave.accent
 key_key.leawind_third_person.toggle_side:key.keyboard.unknown
 key_key.leawind_third_person.toggle_mod_enable:key.keyboard.unknown
 key_key.ftbchunks.map:key.keyboard.home
+key_key.ftbquests.quests:key.keyboard.t
+key_key.curios.open.desc:key.keyboard.unknown
