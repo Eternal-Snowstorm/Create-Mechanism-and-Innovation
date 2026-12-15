@@ -238,5 +238,4 @@ ServerEvents.recipes((event) => {
 		.middle("neoecoae:crystal_matrix")
 		.bottom("cmi:ultimate_electronic_components")
 		.press()
-
 })
