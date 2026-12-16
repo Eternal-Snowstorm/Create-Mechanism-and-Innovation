@@ -273,7 +273,7 @@
 				"407B07E58215BDFB"
 				"6179FA9F59C46834"
 			]
-			description: ["前往外星……挖矿！"]
+			description: ["前往外星...挖矿！"]
 			id: "23BB012D81200647"
 			quest_enhance_disable_scroll_paging: false
 			size: 2.0d
@@ -732,7 +732,6 @@
 		}
 		{
 			dependencies: ["40C1F0F504964026"]
-			description: [""]
 			id: "481552A49309F9D9"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "第一桶硫酸！"
@@ -2390,7 +2389,7 @@
 			dependencies: ["2E6485B21A9B2D5F"]
 			id: "5273F629DC2D2EC1"
 			quest_enhance_disable_scroll_paging: false
-			subtitle: "电弧炉, 不需要了"
+			subtitle: "电弧炉是个外行"
 			tasks: [{
 				id: "088B0D81309F2DFC"
 				item: "cmi:electronic_blast_furnace"
@@ -2426,9 +2425,9 @@
 		}
 		{
 			dependencies: ["11B2066810421699"]
-			description: ["想必你已经从柴油脱硫那里攒了不少了"]
 			id: "4144C29766D85D1C"
 			quest_enhance_disable_scroll_paging: false
+			subtitle: "想必你已经从柴油脱硫那里攒了不少了"
 			tasks: [{
 				id: "53447B2061B57E2A"
 				item: {
@@ -2531,15 +2530,25 @@
 			dependencies: ["23BB012D81200647"]
 			description: [
 				"在轨道上搭建一个空间站, 当你下次从地面升天时, 你可以右键空间站图标, 在右侧UI将空间站升级为货运空间站"
+				""
 				"货运空间站将会有太空电梯与货运火箭发射台供使用, 轻松实现物资的星际周转."
+				""
 				"使用{cmi:digital_locator,1}数字定位仪可以设定火箭航线"
+				""
 				"先使用定位仪右键目标通用航天平台, 然后右键一个放置了货运火箭的航天平台"
+				""
 				"现在向航天平台中输入燃料与需要运输的物品, 使用红石信号激活后即可发射"
+				""
 				"请注意: 货运空间站会有地面站点, 若需要搭建, 在发射火箭时请使其离你的产线至少有30格远"
 			]
 			icon: "cmi:cargo_rocket_tier1"
 			id: "5432B254AE450505"
 			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "13CB75C4D679EFBD"
+				item: "cmi:digital_locator"
+				type: "item"
+			}]
 			subtitle: "老实托钛, 很枯燥吧"
 			tasks: [{
 				id: "053CE9FBAEDCA4E5"

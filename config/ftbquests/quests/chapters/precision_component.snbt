@@ -211,7 +211,7 @@
 				type: "item"
 			}]
 			x: 3.0d
-			y: -5.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["1F50E3758C88EC09"]
@@ -1111,8 +1111,29 @@
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "铁Plus"
 			tasks: [{
-				id: "4DCEE1A96D9C8974"
-				item: "cmi:cast_iron_ingot"
+				id: "4DBA80CDBF87AF1E"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:tag"
+								tag: {
+									value: "forge:ingots/cast_iron"
+								}
+							}
+							{
+								Count: 1b
+								id: "itemfilters:tag"
+								tag: {
+									value: "forge:dusts/cast_iron"
+								}
+							}
+						]
+					}
+				}
 				title: "铸铁"
 				type: "item"
 			}]
@@ -1409,7 +1430,6 @@
 				"本阶段最常用的几种合金"
 				"&4强烈建议大量备货"
 			]
-			icon: "thermal:constantan_ingot"
 			id: "75571DF52FFB121E"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.5d
@@ -1417,22 +1437,50 @@
 			tasks: [
 				{
 					id: "2FE3B3525F0E79EE"
-					item: "thermal:invar_ingot"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/invar"
+						}
+					}
+					title: "殷钢锭"
 					type: "item"
 				}
 				{
 					id: "4AA829EE910009BC"
-					item: "thermal:electrum_ingot"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/electrum"
+						}
+					}
+					title: "琥珀金锭"
 					type: "item"
 				}
 				{
 					id: "4E35C14BA51BEA2B"
-					item: "thermal:constantan_ingot"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/constantan"
+						}
+					}
+					title: "康铜锭"
 					type: "item"
 				}
 				{
 					id: "72F27A7B2A9E6775"
-					item: "thermal:signalum_ingot"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:ingots/signalum"
+						}
+					}
+					title: "信素锭"
 					type: "item"
 				}
 			]
@@ -1725,8 +1773,8 @@
 					type: "item"
 				}
 			]
-			x: -9.0d
-			y: -0.5d
+			x: -8.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3994F9957791D4AC"]
@@ -1818,7 +1866,7 @@
 				type: "item"
 			}]
 			title: "得把电存起来"
-			x: -7.5d
+			x: -7.0d
 			y: -3.0d
 		}
 		{
@@ -1831,7 +1879,7 @@
 				type: "item"
 			}]
 			x: 10.0d
-			y: 0.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["79461202D5061059"]
@@ -1932,6 +1980,24 @@
 			}]
 			x: -7.5d
 			y: 1.0d
+		}
+		{
+			dependencies: ["2807667BDB5EEC9E"]
+			description: [
+				"L-01分析显示, &4岩石粉&r可以用于高效利用热差, 将其大量转化为电能"
+				"使用耐高温的&b钢机壳&r包裹岩石元件, 可以将其制成热能发电机"
+				"虽然只有&#FF4A54下界&r环境可以支持这种设备运行, 但是它的发电量十分可观, 可以用于供应下界产线的电能需要"
+			]
+			id: "6575156BAC673FAE"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "热腾腾的电力~"
+			tasks: [{
+				id: "2704EE390177FF47"
+				item: "cmi:geothermal_generator"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 0.0d
 		}
 	]
 	subtitle: [
