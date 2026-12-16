@@ -363,14 +363,14 @@ StartupEvents.registry("item", (event) => {
 		}
 	}
 
-	addItem("incomplete_cogwheel", "create:sequenced_assembly")
+	addItem("incomplete_cogwheel")
 		.modelJson({
 			"parent": "create:block/cogwheel_shaftless"
 		})
 		.tag("create:incomplete_cogwheels")
 		.tag(Cmi.loadResource("incomplete_items"))
 
-	addItem("incomplete_large_cogwheel", "create:sequenced_assembly")
+	addItem("incomplete_large_cogwheel")
 		.modelJson({
 			"parent": "create:block/large_cogwheel_shaftless"
 		})
