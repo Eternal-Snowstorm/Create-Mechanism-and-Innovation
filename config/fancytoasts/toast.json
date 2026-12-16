@@ -1,0 +1,10 @@
+{
+	"textureId": "fancytoasts:textures/toast/vanilla.png",
+	"animationId": "fancytoasts:animations/toast/standard",
+	"soundIds": {
+		"TASK": "minecraft:block.note_block.chime",
+		"GOAL": "minecraft:entity.firework_rocket.twinkle_far",
+		"CHALLENGE": "minecraft:ui.toast.challenge_complete"
+	},
+	"version": 1
+}

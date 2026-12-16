@@ -1,0 +1,18 @@
+{
+	"fancyAdvancementToastsEnabled": true,
+	"fancyQuestToastsEnabled": true,
+	"fancyQuestlogToastsEnabled": true,
+	"toastsToIgnore": [],
+	"typesToIgnore": {
+		"TASK": false,
+		"GOAL": false,
+		"CHALLENGE": false
+	},
+	"questTypesToIgnore": {
+		"TASK": false,
+		"QUEST": false,
+		"CHAPTER": false,
+		"BOOK": false
+	},
+	"version": 2
+}
