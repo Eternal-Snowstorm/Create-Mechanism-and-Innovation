@@ -1,0 +1,19 @@
+filename = 'CMI Core-1.3.1-1.20.1-all.jar'
+name = 'CMI Core'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'CMI Core-1.3.1-1.20.1-all.jar'
+
+[download]
+hash = '0ea4b30a1091949377b9ae03a1eec4b66b747412'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10356418
+project-id = 1349729
