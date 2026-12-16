@@ -1,19 +1,20 @@
-filename = 'ALICompat-forge-1.20.1-1.3.1.jar'
+filename = 'ALICompat-forge-1.20.1-1.4.1.jar'
 name = 'ALICompat'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = 'ALICompat-forge-1.20.1-1.3.1.jar'
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'ALICompat-forge-1.20.1-1.4.1.jar'
 
 [download]
-hash = '28a74f952ceb80106f0aac021e22f746a761a4d0'
+hash = 'e356847332205b3ea04b4248e965309a00f287cb'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9817098
+file-id = 10342131
 project-id = 1700110
 
 [[x-prismlauncher-dependencies]]

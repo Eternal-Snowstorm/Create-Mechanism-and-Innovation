@@ -1,18 +1,19 @@
-filename = 'ImmediatelyFast-Forge-1.5.5+1.20.4.jar'
+filename = 'ImmediatelyFast-Forge-1.5.6-1.20.4.jar'
 name = 'ImmediatelyFast'
-side = ''
+side = 'client'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'ImmediatelyFast 1.5.5'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'ImmediatelyFast 1.5.6'
 
 [download]
-hash = '9eacd407b7dea636d375dc47335d92f616484ea2'
+hash = 'a26bba8e847880a7cfb11aafbd81b0aabd85f19d'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8348481
+file-id = 10309432
 project-id = 686911

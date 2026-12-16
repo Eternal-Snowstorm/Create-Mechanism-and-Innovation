@@ -1,19 +1,20 @@
-filename = 'AdvancedLootInfo-forge-1.20.1-2.6.0.jar'
+filename = 'AdvancedLootInfo-forge-1.20.1-3.0.0.jar'
 name = 'AdvancedLootInfo'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = 'AdvancedLootInfo-forge-1.20.1-2.6.0.jar'
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'AdvancedLootInfo-forge-1.20.1-3.0.0.jar'
 
 [download]
-hash = 'bda582ac4ed71569e2f3c914c538b97ab5b31e47'
+hash = '88a17af002a9866e6bc36aa8e82f5e1469f25323'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9817093
+file-id = 10342119
 project-id = 1205426
 
 [[x-prismlauncher-dependencies]]

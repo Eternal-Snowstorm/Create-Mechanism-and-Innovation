@@ -1,18 +1,19 @@
-filename = 'cloth-config-11.1.136-forge.jar'
-name = 'Cloth Config API (Fabric/Forge/NeoForge)'
-side = ''
+filename = 'cloth-config-11.1.165-forge.jar'
+name = 'Cloth Config v10 API'
+side = 'both'
 x-prismlauncher-dependencies = []
-x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Forge 1.20(.1)] v11.1.136'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Forge 1.20(.1)] v11.1.165'
 
 [download]
-hash = 'c65d07748acc57ceb45d53b3964368b84f34d54f'
+hash = '9649282f21d2c8c5a9b7be819b42a68f16fb4194'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 5729105
+file-id = 10271108
 project-id = 348521
