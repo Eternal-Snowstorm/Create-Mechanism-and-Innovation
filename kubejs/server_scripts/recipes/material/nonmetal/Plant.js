@@ -256,7 +256,7 @@ ServerEvents.recipes((event) => {
 					},
 					count: 1
 				},
-				gasInput: MekType.Gas.of("mekmm:nutrient_solution")
+				gasInput: MekType.Gas.of("mekmm:nutrient_solution", 1)
 			}
 		}
 
@@ -365,7 +365,8 @@ ServerEvents.recipes((event) => {
 			} else if (mekmm === "choose_two") {
 				this.recipes.mekmm.mainOutput = this.outputsJson[0]
 				this.recipes.mekmm.secondaryOutput = this.outputsJson[1]
-				this.recipes.mekmm.secondaryChance = notUndefinedValue(this.outputsJson[1].chance, 1)
+				this.recipes.mekmm.secondaryChance = this.outputsJson[1].has("chance")? 
+					this.outputsJson[1].get("chance").getAsNumber(): 1
 			} else if (mekmm === "choose_one") {
 				this.recipes.mekmm.mainOutput = this.outputsJson[0]
 			}

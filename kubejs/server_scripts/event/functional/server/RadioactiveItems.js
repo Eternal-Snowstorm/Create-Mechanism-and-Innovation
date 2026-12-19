@@ -20,7 +20,6 @@ PlayerEvents.tick((event) => {
 
 	let hasRadioactive = false
 	player.getAllSlots().forEach((stack) => {
-		
 		if (stack && !stack.isEmpty() && radioactiveItems.includes(stack.id)) {
 			hasRadioactive = true
 		}
