@@ -4,6 +4,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	renameBlock("create_jetpack:jetpack", "黄铜喷气背包")
 	renameBlock("create_jetpack:netherite_jetpack", "钢制喷气背包")
 	renameBlock("steam_letters:bronze_basin", "铜工作盆")
+	renameBlock("createdieselgenerators:bulk_fermenter", "大型密封处理储罐")
 
 	renameBlock("ad_astra:desh_fluid_pipe", "黄铜流体管道")
 	renameBlock("ad_astra:ostrum_fluid_pipe", "铸铁流体管道")
@@ -14,6 +15,8 @@ ClientEvents.lang("zh_cn", (event) => {
 
 	renameBlock("edenring:parignum", "藻衣")
 	renameBlock("edenring:eden_vine", "悬生藤")
+	renameBlock("edenring:portal_block", "伊甸传送门")
+	renameBlock("edenring:portal_center", "伊甸传送门中心")
 
 	/**
 	 * 
@@ -22,6 +25,10 @@ ClientEvents.lang("zh_cn", (event) => {
 	 */
 	function renameBlock(block, name) {
 		event.renameBlock(block, name)
-		event.renameItem(block, name)
+
+		let item = Item.of(block)
+		if (!item.isEmpty()) {
+			event.renameItem(item, name)
+		}
 	}
 })
