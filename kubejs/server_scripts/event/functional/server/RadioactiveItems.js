@@ -19,12 +19,12 @@ PlayerEvents.tick((event) => {
 	}
 
 	let hasRadioactive = false
-	for (let stack of player.inventory.items) {
-		if (!stack.isEmpty() && radioactiveItems.includes(stack.id)) {
+	player.getAllSlots().forEach((stack) => {
+		
+		if (stack && !stack.isEmpty() && radioactiveItems.includes(stack.id)) {
 			hasRadioactive = true
-			break
 		}
-	}
+	})
 
 	if (hasRadioactive) {
 		level.runCommandSilent(`mek radiation addEntity ${player.getUsername()} 0.00000001`)
