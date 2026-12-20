@@ -79,6 +79,8 @@
 	"resourcepack.ore_ui_cmi_addon.description": "§bOreUI 经典蓝图按钮\n§d作者: Re_Construction",
 	"resourcepack.gtm_rubber_wood.description": "橡胶木, 但是 GTM 风格!",
 	"resourcepack.cmi_squarefully.description": "中微子的整合包自用资源包, 置于方纹主包上方",
+	"resourcepack.resourceful_resource.description": "§b材料->资源",
+	"resourcepack.materials_textures.description": "§b资源贴图是§a对的!",
 	"resourcepack.modpack.description": "§b整合包资源包",
 
 	"thermal.hive_hopper": "蜂箱漏斗"
