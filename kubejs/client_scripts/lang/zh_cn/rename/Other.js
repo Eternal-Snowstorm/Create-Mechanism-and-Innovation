@@ -8,13 +8,4 @@ ClientEvents.lang("zh_cn", (event) => {
 		event.add("ponder.ui.index_title", "Wagggggh索引")
 		event.add("key.ponder.ponder", "Wagggggh")
 	}
-
-	/**
-	 * 
-	 * @param {Special.EntityType} entity 
-	 * @param {string} name 
-	 */
-	function renameEntity(entity, name) {
-		event.renameEntity(entity, name)
-	}
 })

@@ -18,6 +18,12 @@ ClientEvents.lang("zh_cn", (event) => {
 	renameBlock("edenring:portal_block", "伊甸传送门")
 	renameBlock("edenring:portal_center", "伊甸传送门中心")
 
+	renameBlock("immersiveindustry:chemical_reactor", "反应釜")
+
+	renameBlock("mekanism:basic_fluid_tank", "基础流体储罐")
+	renameBlock("mekanism:cardboard_box", "集装箱")
+	renameBlock("mekanism:steel_casing", "不锈钢机壳")
+
 	/**
 	 * 
 	 * @param {Internal.Block_ | Internal.ItemStack_} block 

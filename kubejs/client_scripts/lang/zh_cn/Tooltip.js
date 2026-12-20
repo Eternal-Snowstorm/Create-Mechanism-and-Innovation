@@ -46,6 +46,15 @@ ClientEvents.lang("zh_cn", (event) => {
 		event.add(`jei.info.${key}`.replace(":", "."), name)
 	}
 
+	/**
+	 * 
+	 * @param {string} key 
+	 * @param {string} name 
+	 */
+	function addDescLang(key, name) {
+		event.add(`desc.${key}`.replace(":", "."), name)
+	}
+
 	addCommonTooltipLang("cmi:re_construction", "整合包主创")
 	addCommonTooltipLang("cmi:dkrkoo_weihe", "吉祥物")
 	addCommonTooltipLang("cmi:dropper_qwq", "美工")
@@ -139,4 +148,9 @@ ClientEvents.lang("zh_cn", (event) => {
 	addCustomTooltipLang("tooltip.moreburners.electric_burner.2", "§b通上{createaddition:electrum_spool, 1}电后会缓慢的升温, 需要保持供电")
 	addCustomTooltipLang("tooltip.cmi.fan", "§b可加快{[tconstruct:seared_table, tconstruct:scorched_table, tconstruct:seared_basin, tconstruct:scorched_basin], 1}{#tconstruct:casts, 1}铸造冷却速度")
 	addCustomTooltipLang("tooltip.cmi.cast", "§b冷却时可被{[create:encased_fan, ratatouille:oven_fan], 1}鼓风机加速")
+
+	addDescLang("immersiveengineering:info.blueprint.mechanism_augments", "构件组件")
+	addDescLang("immersiveengineering:info.blueprint.mechanism_basements", "构件底座")
+	addDescLang("immersiveengineering:jei.category.fertilizer", "园艺玻璃罩-肥料")
+	addDescLang("immersiveengineering:jei.cloche_modifier", "生长倍率: %1$s")
 })
