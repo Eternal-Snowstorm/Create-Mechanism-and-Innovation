@@ -45,6 +45,7 @@
 
 	"display.cmi.nether_crops": "§c下界作物只能种植在位于下界的下界农田方块上!",
 	"display.cmi.disabled_multiblock": " (已禁用)",
+	"display.cmi.mode_change": "§a已切换到模式: ",
 
 	"create.recipe.heat_requirement.grilled": "炙烤",
 	"create.cmi.recipe.tip.fire": "燃烧介质块上方的火焰可以无限燃烧",
