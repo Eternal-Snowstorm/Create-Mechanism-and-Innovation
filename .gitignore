@@ -130,6 +130,7 @@ graphflow-out/*
 !/config/ftbquests/
 !/config/jade/
 !/config/jei/
+!/config/MekanismMoreMachine/
 !/config/fancytoasts
 !/config/immersiveengineering-client.toml
 !/config/ad_astra.jsonc
