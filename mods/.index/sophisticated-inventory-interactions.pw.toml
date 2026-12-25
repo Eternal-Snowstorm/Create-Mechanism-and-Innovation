@@ -1,0 +1,22 @@
+filename = 'sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar'
+name = 'Sophisticated Inventory Interactions'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar'
+
+[download]
+hash = 'b67df29fbeb6620ca8827ac4ade4f3cfe6c42262'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9651728
+project-id = 1491239
+
+[[x-prismlauncher-dependencies]]
+addonId = '618298'
+type = 'REQUIRED'
