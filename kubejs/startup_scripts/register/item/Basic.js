@@ -223,7 +223,7 @@ StartupEvents.registry("item", (event) => {
 	addMaterial("titanium_alloy_coil")
 
 	// 废料(盒)
-	addMaterial("large_scrap")
+	addMaterial("heavy_scrap")
 	addMaterial("scrap_box_lid").rarity("uncommon")
 	addMaterial("scrap_box_base").rarity("uncommon")
 

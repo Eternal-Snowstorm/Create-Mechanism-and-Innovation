@@ -10,7 +10,7 @@ ServerEvents.recipes((event) => {
 	function addRecyclerRecipe(ingredient, outputChance) {
 		return event.custom({
 			type: "mekmm:recycler",
-			input: Ingredient.of(ingredient).toJson(),
+			input: Ingredient.of(ingredient).withCount(1).toJson(),
 			chance: outputChance || 0.8,
 			output: {
 				"item": "mekmm:scrap"

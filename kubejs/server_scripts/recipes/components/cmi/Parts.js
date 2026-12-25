@@ -102,6 +102,16 @@ ServerEvents.recipes((event) => {
 		"#minecraft:logs"
 	]).itemAsHead("cmi:gear_mold")
 
+	// 废料盒
+	vintageimprovements.curving("cmi:scrap_box_base", [
+		"#forge:plates/refined_glowstone"
+	]).itemAsHead("vintageimprovements:convex_curving_head")
+
+	thermal.press("cmi:scrap_box_lid", [
+		"#forge:wires/refined_glowstone",
+		"#forge:plates/refined_glowstone"
+	])
+
 	// 黏土模具
 	Ingredient.of("#cmi:clay_molds")
 		.getItemIds()

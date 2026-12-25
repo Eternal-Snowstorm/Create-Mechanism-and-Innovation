@@ -164,7 +164,7 @@ graphflow-out/*
 !config/fluidlogistics-server.toml
 !config/mbtool-common.toml
 !config/curios-common.toml
-!config/MekanismMoreMachine/general.toml
+!config/sophisticatedinventoryinteractions-client.toml
 
 # Developer tools (private, not shipped with pack)
 updater/dev/
@@ -180,4 +180,5 @@ _userdiff.txt
 hotbar.nbt
 /config/jei
 /config/jei/client
+/config/nebula/cmi/value.txt
 /immersive_melodies

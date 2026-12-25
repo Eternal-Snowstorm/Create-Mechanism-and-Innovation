@@ -107,7 +107,7 @@ ServerEvents.recipes((event) => {
 	
 	// 大块废料
 	thermal.press([
-		"cmi:large_scrap",
+		"cmi:heavy_scrap",
 		Fluid.of("tconstruct:molten_debris", 1)
 	], [
 		"64x mekmm:scrap",
