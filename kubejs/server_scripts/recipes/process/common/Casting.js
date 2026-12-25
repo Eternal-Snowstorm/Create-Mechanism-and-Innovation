@@ -76,6 +76,14 @@ ServerEvents.recipes((event) => {
 		.pattern("#create:mechanisms")
 		.material("#tconstruct:casts/red_sand")
 
+	// 球形青铜质铸模
+	tconstruct.casting_table("thermal:chiller_ball_cast")
+		.fluid(Fluid.of("tconstruct:molten_bronze", 360))
+		.cast("#cmi:balls")
+		.cooling_time(57)
+		.cast_consumed(true)
+		.id("thermalconstruct:gold/ball")
+
 	// 安山合金
 	tconstruct.casting_table("create:andesite_alloy")
 		.fluid(Fluid.tag("tag", "cmi:andesite_alloy_material", 10))

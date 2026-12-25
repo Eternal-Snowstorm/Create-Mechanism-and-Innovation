@@ -150,4 +150,22 @@ ServerEvents.recipes((event) => {
 		X: "#minecraft:wooden_slabs",
 		O: "#forge:glass"
 	})
+
+	// 齿轮
+	thermal.press("thermal:quartz_gear", [
+		"4x #forge:gems/quartz",
+		"cmi:gear_mold"
+	])
+	thermal.press("thermal:emerald_gear", [
+		"4x #forge:gems/emerald",
+		"cmi:gear_mold"
+	])
+	thermal.press("thermal:diamond_gear", [
+		"4x #forge:gems/diamond",
+		"cmi:gear_mold"
+	])
+	thermal.press("thermal:lapis_gear", [
+		"4x #forge:gems/lapis",
+		"cmi:gear_mold"
+	])
 })

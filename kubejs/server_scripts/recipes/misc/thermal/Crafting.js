@@ -19,6 +19,7 @@ ServerEvents.recipes((event) => {
 	replaceBombRecipe("thermal:blizz_powder", "ice")
 	replaceBombRecipe("thermal:blitz_powder", "lightning")
 	replaceBombRecipe("thermal:basalz_powder", "earth")
+	replaceBombRecipe("thermal:phytogro", "phyto")
 
 	/**
 	 * 

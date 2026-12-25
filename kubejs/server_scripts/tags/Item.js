@@ -18,7 +18,6 @@ ServerEvents.tags("item", (event) => {
 	event.get("ae2:p2p_attunements/redstone_p2p_tunnel")
 		.add(Mechanisms.REDSTONE.COM.getId())
 		.add("functionalstorage:redstone_upgrade")
-		.add("thermal:rf_coil")
 		.add("mekanism:enriched_redstone")
 		.add("create_rns:redstone_small_dust")
 		.add("thermal:redstone_servo")
@@ -652,12 +651,35 @@ ServerEvents.tags("item", (event) => {
 		.add("thermal:blitz_powder")
 		.add("thermal:blizz_powder")
 
-	// 传送器组件
-	event.get("portality:portality_module")
-		.add("portality:module_energy")
-		.add("portality:module_fluids")
-		.add("portality:module_items")
-		.add("portality:module_interdimensional")
+	// 球型物
+	event.get("cmi:balls")
+		.add([
+			"minecraft:fire_charge",
+			"minecraft:ender_pearl",
+			"minecraft:ender_eye",
+			"minecraft:snowball",
+			"minecraft:heart_of_the_sea",
+			"minecraft:clay_ball",
+			"minecraft:magma_cream",
+			"minecraft:firework_star",
+			"thermal_extra:paraffin_wax",
+			"ae2:fluix_pearl",
+			"thermal:tar",
+			"thermal:florb",
+			"thermal:earth_charge",
+			"thermal:ice_charge",
+			"thermal:lightning_charge",
+			"#forge:slimeballs",
+			"#forge:eggs",
+			"alexscaves:tesla_bulb",
+			"alexscaves:moth_ball", 
+			"cmi:kaolinite_ball", 
+			"kaleidoscope_nether:blaze_heart", 
+			"ad_astra:wheel",
+			"alexscaves:gazing_pearl", 
+			"alexscaves:immortal_embryo", 
+			"alexscaves:pearl"
+		])
 
 	// 再丢一下进了水就会爆炸! 加钠
 	event.get("cmi:sodium_explosive")

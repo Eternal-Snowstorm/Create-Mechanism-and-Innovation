@@ -283,7 +283,11 @@ ServerEvents.recipes((event) => {
 		"mekmm:large_gas_burning_generator",
 		"thermal:machines/smelter/smelter_alloy_enderium",
 		"ae2:transform/entangled_singularity_from_pearl",
-		"thermal_parallel:argument_parallel"
+		"thermal_parallel:argument_parallel",
+		"thermal:chiller_ball_cast",
+		"thermal:chiller_ingot_cast",
+		"thermal:chiller_rod_cast",
+		"thermal_extra:crafting/chiller_plate_cast"
 	])
 
 	let removedMods = [
