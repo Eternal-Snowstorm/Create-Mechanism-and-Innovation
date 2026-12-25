@@ -1,0 +1,74 @@
+
+#Client settings
+[client]
+	#Whether search phrase is remembered and shared between Sophisticated and non-Sophisticated container screens
+	rememberSearchPhrase = true
+
+	#Screen rules accept full class names or prefixes ending in '*'.
+	#They only apply to screens that are safe for inventory interactions.
+	[client.compatibility]
+		#Choose whether compatible screens are allowed unless listed below.
+		#Allowed Values: DENY_BY_DEFAULT, ALLOW_BY_DEFAULT
+		defaultScreenPolicy = "ALLOW_BY_DEFAULT"
+		#Only adds search and container sorting controls to containers with at least this many usable slots. Transfers have no minimum.
+		#With the default, anvils (2) are skipped while dispensers and droppers (9) are included.
+		#Range: > 0
+		minimumActionableContainerSlots = 9
+
+		[client.compatibility.exclude]
+			screenClasses = []
+
+		[client.compatibility.include]
+			screenClasses = []
+
+		[client.compatibility.container]
+
+			[client.compatibility.container.include]
+				#Group-specific rules override the legacy screen rules for that group.
+				#Legacy rules apply to container controls and transfers; player sorting is allowed unless blocked separately.
+				screenClasses = []
+
+			[client.compatibility.container.exclude]
+				screenClasses = []
+
+		[client.compatibility.transfers]
+
+			[client.compatibility.transfers.include]
+				screenClasses = []
+
+			[client.compatibility.transfers.exclude]
+				screenClasses = []
+
+		[client.compatibility.playerSort]
+
+			[client.compatibility.playerSort.include]
+				screenClasses = []
+
+			[client.compatibility.playerSort.exclude]
+				screenClasses = [
+					"com.lowdragmc.*", # LDLib, 按钮显示有 bug
+					"com.jerry.*", # Mekanism: More Machine 包
+					"mekanism.client.gui.machine.*", # Mekanism 机器 GUI 包
+					"mekanism.generators.client.gui.*" # Mekanism: Generator GUI 包
+				] # Mekanism 工厂的 GUI 排列很紧, 再放按钮会排版错乱
+
+		[client.compatibility.slotExclusions]
+			#Lets you leave specific slots out of inventory interactions.
+			#Use screenClass=menuSlotId[,menuSlotId|-range...]. Screen class prefixes can end in '*'.
+			#Excluded slots are ignored by the slot count, search, sorting, and transfer buttons.
+			#Examples: net.minecraft.client.gui.screens.inventory.HorseInventoryScreen=0,1 or com.example.client.*=0-2,5
+			screenSlotOverrides = ["net.minecraft.client.gui.screens.inventory.HorseInventoryScreen=0,1"]
+
+	#Moves the inventory buttons for specific screens.
+	#Use screenClass=x,y.
+	#Example: net.minecraft.client.gui.screens.inventory.DispenserScreen=54,0
+	[client.layout]
+		anchorOffsetOverrides = ["net.minecraft.client.gui.screens.inventory.DispenserScreen=54,0"]
+		#Moves the player inventory sort button for specific screens.
+		#Use screenClass=x,y.
+		#Positive x moves right; positive y moves down.
+		playerSortOffsetOverrides = ["net.p3pp3rf1y.sophisticatedstorage.client.gui.DecorationTableScreen=0,2"]
+		#Moves transfers and player sorting together. Use screenClass=x,y.
+		#Positive x moves right; positive y moves down.
+		playerOffsetOverrides = []
+
