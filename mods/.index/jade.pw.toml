@@ -1,19 +1,20 @@
-filename = 'Jade-1.20.1-Forge-11.13.3.jar'
-name = 'Jade 🔍'
-side = 'server'
+filename = 'Jade-1.20.1-Forge-11.13.4.jar'
+name = 'Jade'
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '[Forge 1.20.1] 11.13.3'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[Forge 1.20.1] 11.13.4'
 
 [download]
-hash = 'd08e64e66521d69e083c8525f1fc507f1c202384'
+hash = 'bc2a19b911ac6c7c13db8454cd58e92639ec2bb5'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8479276
+file-id = 10373603
 project-id = 324717
 
 [[x-prismlauncher-dependencies]]

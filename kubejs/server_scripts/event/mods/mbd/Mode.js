@@ -1,3 +1,5 @@
+// priority: 12
+
 /**
  * @typedef {{
  *     event: Internal.MachineRightClickEvent,

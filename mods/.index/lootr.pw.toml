@@ -1,18 +1,19 @@
-filename = 'lootr-forge-1.20-0.7.35.94.jar'
-name = 'Lootr (Forge & NeoForge)'
-side = ''
+filename = 'lootr-forge-1.20-0.7.36.95.jar'
+name = 'Lootr'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'lootr-forge-1.20-0.7.35.94.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'lootr-forge-1.20-0.7.36.95.jar'
 
 [download]
-hash = '1ec77a7df8adbf3290a296bf25b8f99f37a60020'
+hash = '027865c6f6dd203dcdf60db92fda9668f6be08e7'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 7263076
+file-id = 10492581
 project-id = 361276

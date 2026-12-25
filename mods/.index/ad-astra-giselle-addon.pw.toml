@@ -1,21 +1,49 @@
-filename = 'Ad-Astra-Giselle-Addon-forge-1.20.1-6.28.jar'
+filename = 'Ad-Astra-Giselle-Addon-forge-1.20.1-6.30.jar'
 name = 'Ad Astra: Giselle Addon'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'forge-1.20.1-6.28'
+x-prismlauncher-version-number = 'forge-1.20.1-6.30'
 
 [download]
-hash = 'f5b1f190bf0105097a5a82cfbc1201a51f72b466'
+hash = 'b9ee32052d5a783b80675dd9514399321804053c'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10241896
+file-id = 10394948
 project-id = 714958
+
+[[x-prismlauncher-dependencies]]
+addonId = '624165'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '570073'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1028211'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '341284'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '422301'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '281849'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '714059'
+type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = '310111'
@@ -26,7 +54,7 @@ addonId = '238222'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '281849'
+addonId = '328085'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -34,41 +62,17 @@ addonId = '268560'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '570073'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '624165'
+addonId = '321117'
 type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '341284'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '704113'
-type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = '635042'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
-addonId = '1028211'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '714059'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = '422301'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
 addonId = '74072'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
-addonId = '328085'
-type = 'OPTIONAL'
+addonId = '704113'
+type = 'REQUIRED'

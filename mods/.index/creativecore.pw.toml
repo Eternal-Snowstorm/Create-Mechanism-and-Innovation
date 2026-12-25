@@ -1,18 +1,19 @@
-filename = 'CreativeCore_FORGE_v2.12.42_mc1.20.1.jar'
+filename = 'CreativeCore_FORGE_v2.12.44_mc1.20.1.jar'
 name = 'CreativeCore'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'CreativeCore_FORGE_v2.12.42_mc1.20.1.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'CreativeCore_FORGE_v2.12.44_mc1.20.1.jar'
 
 [download]
-hash = '1df289c0ac3ffb4b924eb73dc3d673af961479a8'
+hash = 'a8f6599957530576aa1d36a259fa44bfec5ad932'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9542632
+file-id = 10405793
 project-id = 257814

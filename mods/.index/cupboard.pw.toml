@@ -1,18 +1,19 @@
-filename = 'cupboard-1.20.1-4.2.jar'
+filename = 'cupboard-1.20.1-4.4.jar'
 name = 'Cupboard utilities'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'cupboard-1.20.1-4.2.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'cupboard-1.20.1-4.4.jar'
 
 [download]
-hash = 'db25dfc4935b7f1bde62c69f13a7b70e2ecd9f2f'
+hash = '0e09689ea38ad09680bff6824efc8650ec973f77'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8889041
+file-id = 10474012
 project-id = 326652

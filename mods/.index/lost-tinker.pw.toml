@@ -1,0 +1,26 @@
+filename = 'lost_tinker-0.2.1.16.jar'
+name = 'Lost Tinker'
+side = 'both'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'lost_tinker-0.2.1.16.jar'
+
+[download]
+hash = '1130f20743d73073796c90e33924dff6cc3dbef7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8978803
+project-id = 1684259
+
+[[x-prismlauncher-dependencies]]
+addonId = '74072'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '74924'
+type = 'REQUIRED'

@@ -1,18 +1,19 @@
-filename = 'supermartijn642configlib-1.1.8-forge-mc1.20.jar'
-name = "SuperMartijn642's Config Lib"
-side = ''
+filename = 'supermartijn642configlib-1.1.8.1-forge-mc1.20.1.jar'
+name = "SuperMartijn642's Config Library"
+side = 'both'
 x-prismlauncher-dependencies = []
-x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = "SuperMartijn642's Config Library 1.1.8 for Forge 1.20"
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = "SuperMartijn642's Config Library 1.1.8.1 for Forge 1.20.1"
 
 [download]
-hash = 'f80f9eed728966adcfbcc848633e789645057281'
+hash = '5bb8014fa7fd0c48d6284aa7a6dbce5f1ff43d4c'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 4715408
+file-id = 10553171
 project-id = 438332

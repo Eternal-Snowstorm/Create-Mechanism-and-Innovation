@@ -21,6 +21,8 @@
 	" largeAntiprotonicNucleosynthesizer " = "500000"
 	#Energy per operation tick (Joules).
 	" largePigmentMixer " = "100"
+	#Energy per operation tick (Joules).
+	presser = "50"
 
 	#Settings for configuring Replicator Energy Usage
 	[usage.replicator]

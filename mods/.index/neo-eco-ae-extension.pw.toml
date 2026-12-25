@@ -1,33 +1,25 @@
-filename = 'neoecoae-20.5.11.jar'
+filename = 'neoecoae-20.5.12.jar'
 name = 'Neo ECO AE Extension'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'Neo ECO AE Extension v20.5.11'
+x-prismlauncher-version-number = 'Neo ECO AE Extension v20.5.12'
 
 [download]
-hash = 'fe71cb9967a9868b97c1567ddf1164a120f26c4d'
+hash = 'ddbc7a159a043382e257b866f33de26d6024d3f5'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10248107
+file-id = 10463279
 project-id = 1460639
-
-[[x-prismlauncher-dependencies]]
-addonId = '238222'
-type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
 addonId = '324717'
 type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '626676'
-type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
 addonId = '223794'
@@ -36,3 +28,11 @@ type = 'REQUIRED'
 [[x-prismlauncher-dependencies]]
 addonId = '1173950'
 type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '626676'
+type = 'REQUIRED'

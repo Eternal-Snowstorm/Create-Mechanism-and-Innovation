@@ -29,6 +29,8 @@
 	largeHeatGenerator = "256600000"
 	#Base energy storage (Joules).
 	largeWindGenerator = "256600000"
+	#Base energy storage (Joules).
+	presser = "20000"
 
 	#Settings for configuring Replicator Energy Storage
 	[storage.replicator]

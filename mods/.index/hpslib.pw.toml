@@ -1,4 +1,4 @@
-filename = 'hpslib-1.20.1-forge-1.6.0.jar'
+filename = 'hpslib-1.20.1-forge-1.12.0.jar'
 name = 'HPSlib'
 side = 'both'
 x-prismlauncher-dependencies = []
@@ -6,14 +6,14 @@ x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = '1.20.1-forge-HPSlib-1.6.0'
+x-prismlauncher-version-number = '1.20.1-forge-HPSlib-1.12.0'
 
 [download]
-hash = '5ff1020cdc76427246b340e9b8c9ebaaaf3ab519'
+hash = '0ecb34035d2554c1d0d27b566781804db88b69f6'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10106342
+file-id = 10591002
 project-id = 1852767
