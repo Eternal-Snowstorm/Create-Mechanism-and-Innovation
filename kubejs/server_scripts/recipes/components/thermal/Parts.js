@@ -168,4 +168,20 @@ ServerEvents.recipes((event) => {
 		"4x #forge:gems/lapis",
 		"cmi:gear_mold"
 	])
+
+	// 槽锲
+	kubejs.shaped("thermal:slot_seal", [
+		"X X",
+		" O ",
+		"X X"
+	], {
+		O: [
+			"#forge:plates/iron",
+			"#forge:plates/andesite_alloy"
+		],
+		X: [
+			"#forge:nuggets/iron",
+			"#forge:nuggets/andesite_alloy"
+		]
+	}).id("thermal:slot_seal")
 })

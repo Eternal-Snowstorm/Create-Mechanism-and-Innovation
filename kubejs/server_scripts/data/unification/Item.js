@@ -16,7 +16,7 @@ ServerEvents.highPriorityData((event) => {
 
 	// 番茄
 	addUnification("tomato", [
-		"#forge:vegetables/tomato"
+		"#forge:crops/tomato"
 	], "kaleidoscope_cookery:tomato")
 
 	// 稻米
@@ -29,6 +29,21 @@ ServerEvents.highPriorityData((event) => {
 	addUnification("rice_panicle", [
 		"farmersdelight:rice_panicle"
 	], "kaleidoscope_cookery:rice_panicle")
+
+	// 茶叶
+	addUnification("tea", [
+		"thermal:tea"
+	], "kaleidoscope_cookery:fresh_tea_leaves")
+
+	// 洋葱
+	addUnification("onion", [
+		"thermal:onion"
+	], "farmersdelight:onion")
+
+	// 面团
+	addUnification("dough", [
+		"#forge:dough/wheat"
+	], "kaleidoscope_cookery:raw_dough")
 
 	// 火箭尾鳍
 	addUnification("rocket_fin", [
@@ -138,23 +153,21 @@ ServerEvents.highPriorityData((event) => {
 	], "cmi:16_parallel_upgrade")
 
 	// 铀
-	addUnification("uranium_shard", [
-		"#mekanism:shards/uranium"
-	], "cmi:uranium_shard")
+	let mekanismMaterials = [
+		"shard",
+		"clump",
+		"crystal",
+		"dirty_dust"
+	]
 
-	addUnification("uranium_clump", [
-		"#mekanism:clumps/uranium"
-	], "cmi:uranium_clump")
+	mekanismMaterials.forEach((material) => {
+		let cmiMaterial = material === "dirty_dust"?
+			`${Cmi.MODID}:dirty_uranium_dust`: `${Cmi.MODID}:uranium_${material}`
 
-	addUnification("uranium_crystal", [
-		"#mekanism:crystals/uranium"
-	], "cmi:uranium_crystal")
-
-	addUnification("uranium_dirty_dust", [
-		"#mekanism:dirty_dusts/uranium"
-	], "cmi:dirty_uranium_dust")
-
-	// TODO: 热力农业的物品/方块需要统一
+		addUnification(`uranium_${material}`, [
+			`#mekanism:${material}s/uranium`
+		], cmiMaterial)
+	})
 
 	/**
 	 * 
