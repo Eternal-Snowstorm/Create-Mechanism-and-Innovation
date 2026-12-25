@@ -1,5 +1,5 @@
 ServerEvents.recipes((event) => {
-	let { minecraft, kubejs, thermal, immersiveengineering, vintageimprovements } = event.getRecipes()
+	let { minecraft, kubejs, thermal, immersiveengineering, vintageimprovements, thermal_extra } = event.getRecipes()
 
 	// 木齿轮
 	kubejs.shaped("cmi:wooden_gear", [
@@ -97,6 +97,7 @@ ServerEvents.recipes((event) => {
 		"cmi:unpack_mold"
 	])
 
+	// 木齿轮
 	vintageimprovements.curving("cmi:wooden_gear", [
 		"#minecraft:logs"
 	]).itemAsHead("cmi:gear_mold")
@@ -116,4 +117,11 @@ ServerEvents.recipes((event) => {
 
 	// 红石二极管基底
 	minecraft.stonecutting("2x cmi:redstone_diode_base", "minecraft:smooth_stone_slab")
+	
+	// 营养注射器
+	thermal_extra.component_assembly("cmi:nutrition_syringe", [
+		Mechanisms.PIG_IRON.COM,
+		"thermal:jar",
+		"#forge:rods/glass"
+	]).energy(10000)
 })

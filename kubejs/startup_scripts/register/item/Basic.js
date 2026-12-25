@@ -222,6 +222,11 @@ StartupEvents.registry("item", (event) => {
 	// 钛合金线圈
 	addMaterial("titanium_alloy_coil")
 
+	// 废料(盒)
+	addMaterial("large_scrap")
+	addMaterial("scrap_box_lid").rarity("uncommon")
+	addMaterial("scrap_box_base").rarity("uncommon")
+
 	// 电子元件
 	let mekTiers = [
 		"basic",

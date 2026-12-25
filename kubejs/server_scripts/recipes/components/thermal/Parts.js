@@ -62,7 +62,7 @@ ServerEvents.recipes((event) => {
 		B: "#forge:plates/silver",
 		C: "thermal:rf_coil",
 		D: Mechanisms.GOLD.COM
-	})//.id("cmi:2_parallel_upgrade")
+	})
 
 	kubejs.shaped("cmi:4_parallel_upgrade", [
 		"ABC"
@@ -84,6 +84,7 @@ ServerEvents.recipes((event) => {
 		"cmi:gear_mold"
 	])
 
+	// 单元
 	thermal.bottler("cmi:blaze_unit", [
 		"cmi:thermal_unit",
 		Fluid.of("tconstruct:blazing_blood", 100)
@@ -103,6 +104,15 @@ ServerEvents.recipes((event) => {
 		"cmi:thermal_unit",
 		Fluid.of("thermalconstruct:blizz_blood", 100)
 	])
+	
+	// 大块废料
+	thermal.press([
+		"cmi:large_scrap",
+		Fluid.of("tconstruct:molten_debris", 1)
+	], [
+		"64x mekmm:scrap",
+		"64x mekmm:scrap"
+	]).energy(10000)
 
 	// 并行 64 128 256
 	neoecoae.integrated_working_station()
@@ -131,4 +141,13 @@ ServerEvents.recipes((event) => {
 			"cmi:ultimate_electronic_components"
 		])
 		.energy(2000)
+
+	// 罐头.jar
+	kubejs.shaped("thermal:jar", [
+		"X",
+		"O"
+	], {
+		X: "#minecraft:wooden_slabs",
+		O: "#forge:glass"
+	})
 })
