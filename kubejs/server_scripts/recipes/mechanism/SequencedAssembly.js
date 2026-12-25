@@ -195,6 +195,16 @@ ServerEvents.recipes((event) => {
 		.deploying(Mechanisms.PART.MECHA)
 		.build()
 
+	// 铜质
+	new SequencedAssemblyRecipe(Mechanisms.COPPER)
+		.input("#forge:plates/copper")
+		.curving("cmi:mechanism_mold")
+		.filling(Fluid.of("minecraft:water", 1000))
+		.filling(Fluid.of("tconstruct:molten_glass", 1000))
+		.deploying("thermal:cured_rubber")
+		.deploying(Mechanisms.PART.MECHA)
+		.build()
+
 	// 青铜
 	new SequencedAssemblyRecipe(Mechanisms.STEAM)
 		.input("#forge:plates/bronze")

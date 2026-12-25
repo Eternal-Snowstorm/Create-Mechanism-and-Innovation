@@ -7,12 +7,7 @@
 	icon: "create:cogwheel"
 	id: "6321CD3C9CD74246"
 	order_index: 1
-	quest_enhance_decorative_lines: [{
-		nodes: [
-			"q:29aceba79b437add"
-			"q:4770fd5523e851d4"
-		]
-	}]
+	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [{
 		dependency: "q:3b5ada1051de6f9a"
 		reveal_on_hover: 0b
@@ -498,7 +493,7 @@
 				item: "create:empty_blaze_burner"
 				type: "item"
 			}]
-			x: -9.0d
+			x: -8.5d
 			y: 14.0d
 		}
 		{
@@ -1284,15 +1279,24 @@
 			icon: "tconstruct:seared_faucet"
 			id: "4770FD5523E851D4"
 			quest_enhance_disable_scroll_paging: false
-			rewards: [{
-				count: 2
-				id: "4DB87FE294FA4F66"
-				item: "tconstruct:seared_faucet"
-				type: "item"
-			}]
+			rewards: [
+				{
+					count: 2
+					id: "4DB87FE294FA4F66"
+					item: "tconstruct:seared_faucet"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4B69DDEDF3324775"
+					item: "tconstruct:seared_channel"
+					type: "item"
+				}
+			]
 			subtitle: "导出来"
 			tasks: [{
 				id: "77D93481AF36197F"
+				title: "匠魂牛逼"
 				type: "checkmark"
 			}]
 			title: "一点冷知识"

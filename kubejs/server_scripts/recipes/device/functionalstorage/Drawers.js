@@ -14,9 +14,10 @@ ServerEvents.recipes((event) => {
 			let drawerId = `${drawer.id}_${type}`
 
 			// 执行配方
-			kubejs.shaped(Item.of(drawerId, type), Drawers.PATTERNS[type], {
-				A: `#minecraft:planks/${drawer.wood}`,
-				B: Mechanisms.WOODEN.COM
+			kubejs.shaped(drawerId, Drawers.PATTERNS[type], {
+				W: `#minecraft:planks/${drawer.wood}`,
+				P: "#forge:plates/andesite",
+				M: Mechanisms.WOODEN.COM
 			}).id(drawerId)
 		})
 	})
@@ -25,9 +26,10 @@ ServerEvents.recipes((event) => {
 	Drawers.TYPES.forEach((type) => {
 		let drawerId = `functionalstorage:fluid_${type}`
 
-		kubejs.shaped(Item.of(drawerId, type), Drawers.PATTERNS[type], {
-			A: "#forge:plates/iron",
-			B: Mechanisms.COPPER.COM
+		kubejs.shaped(drawerId, Drawers.PATTERNS[type], {
+			W: "#forge:plates/iron",
+			P: "#forge:plates/industrial_iron",
+			M: Mechanisms.COPPER.COM
 		}).id(drawerId)
 	})
 

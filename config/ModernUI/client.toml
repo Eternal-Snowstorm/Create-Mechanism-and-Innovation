@@ -41,12 +41,12 @@
 #Tooltip Config
 [tooltip]
 	#Whether to enable Modern UI enhanced tooltip, or back to vanilla default.
-	enable = false
+	enable = true
 	#Whether to use rounded tooltip shapes, or to use vanilla style.
-	roundedShape = true
+	roundedShape = false
 	#True to center the tooltip title if rendering an item's tooltip.
 	#Following lines are not affected by this option.
-	centerTitle = true
+	centerTitle = false
 	#True to add a title break below the tooltip title line.
 	#TitleBreak and CenterTitle will work/appear at the same time.
 	titleBreak = true
@@ -61,10 +61,10 @@
 	#Can be one to four values representing top left, top right, bottom right and bottom left color.
 	#Multiple values produce a gradient effect, whereas one value produces a solid color.
 	#If less than 4 are provided, repeat the last value.
-	colorStroke = ["#FFC2D0D6", "#FFE7DAE5", "#FFCCDAC8", "#FFC8B9AC"]
+	colorStroke = ["#FFAADCF0", "#FFFFC3F7", "#FFBFF2B2", "#FFD27F3D"]
 	#The cycle time of tooltip border color in milliseconds. (0 = OFF)
 	#Range: 0 ~ 5000
-	borderCycleTime = 1000
+	borderCycleTime = 2500
 	#The width of tooltip border, if rounded, in GUI Scale Independent Pixels.
 	#Range: 0.5 ~ 2.5
 	borderWidth = 1.3333333333333333

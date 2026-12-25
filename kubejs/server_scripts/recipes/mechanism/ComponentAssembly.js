@@ -54,48 +54,55 @@ ServerEvents.recipes((event) => {
 	addMechanism(Mechanisms.WOODEN, [
 		"#forge:rods/wooden",
 		"#cmi:tree_barks",
-		"#minecraft:logs"
+		"#minecraft:logs",
+		"#minecraft:planks"
 	]).basic()
 
 	// 热能
 	addMechanism(Mechanisms.STONE, [
 		"tconstruct:scorched_brick",
 		"#forge:clay",
-		"#forge:stone"
+		"#forge:stone",
+		"#forge:plates/stone"
 	]).basic()
 
 	// 流体
 	addMechanism(Mechanisms.COPPER, [
 		Fluid.of("minecraft:water", 1000),
 		"#forge:glass",
-		"thermal:cured_rubber"
+		"thermal:cured_rubber",
+		"#forge:plates/copper"
 	]).mecha()
 
 	// 磁力
 	addMechanism(Mechanisms.IRON, [
 		"#forge:nuggets/iron",
 		"#vintageimprovements:springs/iron",
-		"#forge:wires/iron"
+		"#forge:wires/iron",
+		"#forge:plates/iron"
 	]).basic()
 
 	// 自然
 	addMechanism(Mechanisms.NATURE, [
 		"#minecraft:small_flowers",
 		Fluid.of("minecraft:water", 1000),
-		"#forge:seeds"
+		"#forge:seeds",
+		"minecraft:dirt"
 	]).magic()
 
 	// 生铁
 	addMechanism(Mechanisms.PIG_IRON, [
 		Fluid.of("tconstruct:molten_pig_iron", 810),
-		"#forge:rods/pig_iron"
+		"#forge:rods/pig_iron",
+		"#forge:plates/pig_iron"
 	]).magic()
 
 	// 秘药
 	addMechanism(Mechanisms.POTION, [
 		"minecraft:golden_apple",
 		"minecraft:golden_carrot",
-		"minecraft:glistering_melon_slice"
+		"minecraft:glistering_melon_slice",
+		"#forge:glass"
 	]).magic()
 
 	// 多彩
@@ -103,32 +110,37 @@ ServerEvents.recipes((event) => {
 		"#forge:dyes/red",
 		"#forge:dyes/green",
 		"#forge:dyes/blue",
+		"#minecraft:planks"
 	]).magic()
 
 	// 附魔
 	addMechanism(Mechanisms.ENCHANTED, [
 		"create:experience_nugget",
-		Fluid.of("create_enchantment_industry:experience", 50)
+		Fluid.of("create_enchantment_industry:experience", 50),
+		"#forge:gems/lapis"
 	]).magic()
 
 	// 下界
 	addMechanism(Mechanisms.NETHER, [
 		"minecraft:magma_cream",
 		Fluid.of("tconstruct:liquid_soul"),
-		"#forge:nuggets/gold"
+		"#forge:nuggets/gold",
+		"minecraft:nether_brick"
 	]).magic()
 
 	// 幽匿
 	addMechanism(Mechanisms.SCULK, [
 		"minecraft:echo_shard",
-		"#forge:gems/charged_amethyst"
+		"#forge:gems/charged_amethyst",
+		"minecraft:sculk_catalyst"
 	]).magic()
 
 	// 末影
 	addMechanism(Mechanisms.ENDER, [
 		"#forge:ender_pearls",
 		Fluid.of("thermal:ender", 250),
-		"#forge:gems/sapphire"
+		"#forge:gems/sapphire",
+		"cmi:ender_mechanism_basement"
 	]).magic()
 
 	// 动能
@@ -136,13 +148,15 @@ ServerEvents.recipes((event) => {
 		Fluid.of("cmi:molten_andesite_alloy", 90),
 		"#create:incomplete_cogwheels",
 		"#create:incomplete_large_cogwheels",
+		"#forge:plates/andesite"
 	]).mecha()
 
 	// 铁路
 	addMechanism(Mechanisms.RAILWAY, [
 		Fluid.of("cmi:molten_industrial_iron", 90),
 		"#create:incomplete_cogwheels",
-		"#forge:plates/brass"
+		"#forge:plates/brass",
+		"#forge:plates/dense_obsidian"
 	]).mecha()
 
 	// 线圈
@@ -157,7 +171,8 @@ ServerEvents.recipes((event) => {
 		"#forge:plates/gold",
 		Mechanisms.GOLD.AUG,
 		"#forge:nuggets/gold",
-		"#forge:dusts/cinnabar"
+		"#forge:dusts/cinnabar",
+		"#forge:plates/gold"
 	]).flux()
 
 	// 感光
@@ -165,7 +180,8 @@ ServerEvents.recipes((event) => {
 		"#forge:prisms/polished_quartz",
 		"cmi:resonant_tube",
 		"#forge:prisms/pure_quartz",
-		"#forge:dusts/amethyst"
+		"#forge:dusts/amethyst",
+		"#forge:gems/quartz"
 	]).flux()
 
 	// 热力
@@ -204,15 +220,14 @@ ServerEvents.recipes((event) => {
 	addMechanism(Mechanisms.PRECISION, [
 		"#forge:plates/brass",
 		"create:electron_tube",
-		"#create:cogwheel",
+		"#create:incomplete_cogwheels",
 		Fluid.of("tconstruct:molten_brass", 90)
 	]).mecha()
 
 	// 红石
 	addMechanism(Mechanisms.REDSTONE, [
 		"#forge:plates/lead",
-		"#forge:dusts/redstone",
-		"create_rns:redstone_small_dust",
+		"2x #forge:dusts/redstone",
 		"minecraft:redstone_torch"
 	]).basic()
 

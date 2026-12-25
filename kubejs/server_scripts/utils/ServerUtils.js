@@ -494,19 +494,19 @@ const Drawers = Object.freeze({
 	// 配方模板
 	PATTERNS: Object.freeze({
 		1: Object.freeze([
-			"AAA",
-			"ABA",
-			"AAA"
+			"PWP",
+			"WMW",
+			"PWP"
 		]),
 		2: Object.freeze([
-			"ABA",
-			"AAA",
-			"ABA"
+			"PMP",
+			"WWW",
+			"PMP"
 		]),
 		4: Object.freeze([
-			"ABA",
-			"BAB",
-			"ABA"
+			"PMP",
+			"MWM",
+			"PMP"
 		])
 	})
 })

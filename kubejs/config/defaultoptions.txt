@@ -1,4 +1,4 @@
-resourcePacks:["material_core_materials_assets","config_i18n","fluidlogistics:fluid_proxy_models","vanilla","mod_resources","file/Cu Again 2.1.zip","fluidlogistics:cu_again_for_fluidlogistics","file/Better Create Glass Pipes.zip","file/Pretty X Smart Pipez.zip","file/GTM-RubberWood.zip","quest_enhance","BetterIE.zip","New-AE2.zip","Eternal-Snowstorm-s-MC-i18n-Chinese-pack.zip","PackResource.zip","CreateCasing-TreatedWood.zip","CMITconMaterials.zip","file/OreUI-For-Everyone-1.20.1.zip","OreUI Addons For CMI.zip"]
+resourcePacks:["material_core_materials_assets","config_i18n","fluidlogistics:fluid_proxy_models","vanilla","mod_resources","file/Cu Again 2.1.zip","fluidlogistics:cu_again_for_fluidlogistics","file/Better Create Glass Pipes.zip","file/Pretty X Smart Pipez.zip","file/GTM-RubberWood.zip","quest_enhance","BetterIE.zip","New-AE2.zip","Eternal-Snowstorm-s-MC-i18n-Chinese-pack.zip","PackResource.zip","CreateCasing-TreatedWood.zip","CMITConMaterials.zip","file/OreUI-For-Everyone-1.20.1.zip","OreUI Addons For CMI.zip"]
 
 key_key.vartapack.open:key.keyboard.v
 key_key.modernfix.config:key.keyboard.unknown
