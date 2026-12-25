@@ -141,4 +141,13 @@ ServerEvents.recipes((event) => {
 			"cmi:ultimate_electronic_components"
 		])
 		.energy(2000)
+
+	// 罐头.jar
+	kubejs.shaped("thermal:jar", [
+		"X",
+		"O"
+	], {
+		X: "#minecraft:wooden_slabs",
+		O: "#forge:glass"
+	})
 })

@@ -52,7 +52,7 @@ ServerEvents.recipes((event) => {
 	// 废料盒
 	new InscriberRecipe("mekmm:scrap_box")
 		.top("cmi:scrap_box_lid")
-		.middle(Ingredient.of("mekmm:scrap", 64))
+		.middle("cmi:large_scarp")
 		.bottom("cmi:scrap_box_base")
 		.press()
 		.id("mekmm:compressing/scrap_box")
