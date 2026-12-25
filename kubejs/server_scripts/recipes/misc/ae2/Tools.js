@@ -106,7 +106,7 @@ ServerEvents.recipes((event) => {
 		"constructionwand:infinity_wand"
 	]).id("meplacementtool:multiblock_placement_tool")
 
-	//  线缆放置工具
+	// 线缆放置工具
 	thermal_extra.component_assembly("meplacementtool:me_cable_placement_tool", [
 		"#forge:rods/silver",
 		"ae2:wireless_terminal",

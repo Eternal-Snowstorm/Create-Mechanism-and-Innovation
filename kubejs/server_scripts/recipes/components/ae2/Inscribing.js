@@ -49,6 +49,14 @@ ServerEvents.recipes((event) => {
 		return event.custom(this.recipe)
 	}
 
+	// 废料盒
+	new InscriberRecipe("mekmm:scrap_box")
+		.top("cmi:scrap_box_lid")
+		.middle(Ingredient.of("mekmm:scrap", 64))
+		.bottom("cmi:scrap_box_base")
+		.press()
+		.id("mekmm:compressing/scrap_box")
+
 	// 压印模板	
 	new InscriberRecipe("ae2:silicon_press")
 		.top("ae2:silicon_press")
