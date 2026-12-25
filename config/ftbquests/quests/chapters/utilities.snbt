@@ -236,20 +236,27 @@
 				"不是锻造. "
 				"不是繁衍. "
 				"而是未来正在不断泄漏. "
-				"终有一天, 当所有未来都被提前燃尽时, 我们才会知道, 时间究竟是一种恩赐, 还是一种燃料. "
-				"{@pagebreak}"
-				"详情见测试群群公告"
+				"终有一天, 当所有未来都被提前燃尽时, 我们才会知道, 时间究竟是一种恩赐, 还是一种燃料."
 			]
 			hide_dependency_lines: true
 			hide_dependent_lines: true
+			icon: "torcherino:torcherino"
 			id: "7CF3605CD32CCEED"
 			quest_enhance_disable_scroll_paging: false
 			subtitle: "就是正版的加速火把!"
-			tasks: [{
-				id: "5A6E3C313B4A1442"
-				item: "torcherino:torcherino"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "5A6E3C313B4A1442"
+					item: "torcherino:torcherino"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6CAB2E74A8DEC486"
+					item: "cmi:mystic_pomelo"
+					type: "item"
+				}
+			]
 			title: "!?加速火把?!"
 			x: 0.0d
 			y: 5.0d
