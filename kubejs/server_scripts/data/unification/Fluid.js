@@ -49,9 +49,8 @@ ServerEvents.highPriorityData((event) => {
 	], "mekanism:sulfur_dioxide")
 
 	// 细雪
-	addUnification("power_snow", [
-		"fluidlogistics:powder_snow",
-		"tconstruct:powdered_snow"
+	addUnification("powder_snow", [
+		"fluidlogistics:powder_snow"
 	], "tconstruct:powdered_snow")
 
 	// 熔融末影珍珠
@@ -65,13 +64,11 @@ ServerEvents.highPriorityData((event) => {
 		"tconstruct:honey"
 	], "create:honey")
 
-	// TODO: 流体桶物品没有统一
-
 	/**
 	 * 
 	 * @param {string} name
-	 * @param {Internal.Fluid | Internal.FluidTags | (Internal.Fluid | Internal.FluidTags)[]} from
-	 * @param {Internal.Fluid} to
+	 * @param {(Special.Fluid | `#${Special.FluidTag}`)[]} from
+	 * @param {Special.Fluid} to
 	 */
 	function addUnification(name, from, to) {
 		if (from === null) {
@@ -82,6 +79,31 @@ ServerEvents.highPriorityData((event) => {
 			console.error(`Result ${to} cannot be null`)
 		}
 
+		let targetFluidBucket = Fluid.of(to).getFluid().getBucket().getId()
+
+		/**
+		 * @type {Special.Item[]}
+		 */
+		let replaceFluidBuckets = []
+
+		from.forEach((fluidIngredient) => {
+			if (fluidIngredient.startsWith("#")) {
+				CreateFluidIngredient.ofTagId(fluidIngredient.replace("#", ""), 1)
+					.getMatchingFluidStacks().forEach((fluid) => {
+						replaceFluidBuckets.push(fluid.getFluid().getBucket().getId())
+					})
+			} else {
+				replaceFluidBuckets.push(Fluid.of(fluidIngredient).getFluid().getBucket().getId())
+			}
+		})
+
+		let itemUnification = [
+			{
+				matchItems: replaceFluidBuckets,
+				resultItems: targetFluidBucket
+			}
+		]
+
 		let fluidUnification = [
 			{
 				matchFluid: from,
@@ -90,5 +112,6 @@ ServerEvents.highPriorityData((event) => {
 		]
 
 		event.addJson(`oef:replacements/${name}.json`, fluidUnification)
+		event.addJson(`oei:replacements/${name}_bucket.json`, itemUnification)
 	}
 })
