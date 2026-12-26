@@ -137,4 +137,16 @@ ServerEvents.recipes((event) => {
 		.perTick((recipe) => {
 			recipe.inputFE(10000 / (20 * 3))
 		})
+
+	// 生铁
+	thermal.smelter("2x tconstruct:pig_iron_ingot", [
+		["#forge:dusts/iron", "#forge:ingots/iron"],
+		"thermal_extra:raw_meat_ingot"
+	])
+
+	thermal.smelter("2x tconstruct:pig_iron_ingot", [
+		["#forge:dusts/iron", "#forge:ingots/iron"],
+		"#forge:clay",
+		"2x cmi:blood_slime_ball"
+	]).id("thermal:compat/tconstruct/smelter_alloy_tconstruct_pigiron_ingot")
 })

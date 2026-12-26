@@ -61,7 +61,7 @@ ServerEvents.recipes((event) => {
 	// 生肉?!锭???!!!
 	thermal.press([
 		"thermal_extra:raw_meat_ingot",
-		Fluid.of("cmi:blood", 20)
+		Fluid.of("cmi:blood", 100)
 	], [
 		"2x #forge:foods/meat/raw",
 		"#tconstruct:casts/multi_use/ingot"
