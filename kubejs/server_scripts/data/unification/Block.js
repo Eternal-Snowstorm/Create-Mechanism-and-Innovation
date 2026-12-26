@@ -88,6 +88,7 @@ ServerEvents.highPriorityData((event) => {
 		"mekanism:deepslate_tin_ore"
 	], "thermal:deepslate_tin_ore")
 
+	// 移除
 	addUnification("steel_cluster", [
 		"tconstruct:steel_cluster"
 	], "minecraft:air")
@@ -133,7 +134,7 @@ ServerEvents.highPriorityData((event) => {
 	/**
 	 * 
 	 * @param {string} name 
-	 * @param {Special.Block | Special.BlockTags | (Special.Block | Special.BlockTags)[]} from 
+	 * @param {(Special.Block | `#${Special.BlockTag}`)[]} from 
 	 * @param {Special.Block} to 
 	 */
 	function addUnification(name, from, to) {

@@ -29,8 +29,7 @@ ServerEvents.highPriorityData((event) => {
 	// 生物柴油
 	addUnification("biodiesel", [
 		"createaddition:bioethanol",
-		"immersiveengineering:biodiesel",
-		"mekanismgenerators:bioethanol"
+		"immersiveengineering:biodiesel"
 	], "createdieselgenerators:biodiesel")
 
 	// 凛冰
@@ -73,10 +72,12 @@ ServerEvents.highPriorityData((event) => {
 	function addUnification(name, from, to) {
 		if (from === null) {
 			console.error(`Fluids ${from} cannot be null`)
+			return
 		}
 
 		if (to === null) {
 			console.error(`Result ${to} cannot be null`)
+			return
 		}
 
 		let targetFluidBucket = Fluid.of(to).getFluid().getBucket().getId()

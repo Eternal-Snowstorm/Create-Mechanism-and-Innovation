@@ -172,7 +172,7 @@ ServerEvents.highPriorityData((event) => {
 	/**
 	 * 
 	 * @param {string} name
-	 * @param {Special.Item | Special.ItemTags | (Special.Item | Special.ItemTags)[]} from
+	 * @param {(Special.Item | `#${Special.ItemTag}`)[]} from
 	 * @param {Special.Item} to
 	 */
 	function addUnification(name, from, to) {
