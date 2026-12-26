@@ -31,8 +31,9 @@ const MBDCustomEvents = Object.freeze({
 		}
 
 		// 处理过的 extra
-		let trueName =
-			name.startsWith("cmi:") ? name : `${Cmi.MODID}:${name}`
+		let trueName = name.startsWith("cmi:")
+			? name
+			: `${Cmi.MODID}:${name}`
 
 		// 事件
 		MBDMachineEvents.onRightClick(trueName, ($) => {
