@@ -1062,6 +1062,7 @@
  - `mekmm:scrap_box` 的配方
  - 营养注射器配方调低造价
  - 拆分部分packres内容
+ - 修改`mbd2多方块建造器`配方
 
 ### 删除
  - `nolijium` mod

@@ -948,6 +948,7 @@ ServerEvents.tags("item", (event) => {
 		.add("alexscaves:moth_dust")
 		.add("thermal_extra:ancient_dust")
 		.add("kaleidoscope_nether:star_dust")
+		.add("thermal_extra:soul_sand_dust")
 
 	event.get("forge:dusts/niter")
 		.add("immersiveengineering:dust_saltpeter")

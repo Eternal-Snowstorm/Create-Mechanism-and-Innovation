@@ -184,4 +184,10 @@ ServerEvents.recipes((event) => {
 			"#forge:nuggets/andesite_alloy"
 		]
 	}).id("thermal:slot_seal")
+
+	// 粘性球
+	thermal.chiller("thermal_extra:sticky_ball", [
+		Fluid.of("thermal:resin"),
+		"thermal:chiller_ball_cast"
+	]).id("thermal_extra:machine/chiller/sticky_ball")
 })
