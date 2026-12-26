@@ -1,3 +1,8 @@
+let $TextColor =
+	Java.loadClass("net.minecraft.network.chat.TextColor")
+let $Style =
+	Java.loadClass("net.minecraft.network.chat.Style")
+
 StartupEvents.registry("item", (event) => {
 	/**
 	 * @param {string} name 注册ID
@@ -47,10 +52,33 @@ StartupEvents.registry("item", (event) => {
 		"innovation"
 	]
 
+	const CYCLE_MS = 10000
+	const WITH_COLOR = $Style.EMPTY.getClass().getMethod("m_131148_", $TextColor)
+	const COLORS = [
+		0xFEB6ED, 0xEE8ED7, 0xCE65B5, 0xB14998, 0x983681, 
+		0x752361, 0x983681, 0xB14998, 0xCE65B5, 0xEE8ED7
+	]
+	const DREAMCORE_RARITY = Rarity["create(java.lang.String,java.util.function.UnaryOperator)"]("cmi:dreamcore", (style) => {
+		let ms = Date.now() % CYCLE_MS
+		let pos = ms / CYCLE_MS * COLORS.length
+		let i = Math.floor(pos) % COLORS.length
+		let t = pos - Math.floor(pos)
+		let a = COLORS[i]
+		let b = COLORS[(i + 1) % COLORS.length]
+
+		let r  = Math.round(((a >> 16) & 0xFF) + (((b >> 16) & 0xFF) - ((a >> 16) & 0xFF)) * t)
+		let g  = Math.round(((a >> 8)  & 0xFF) + (((b >> 8)  & 0xFF) - ((a >> 8)  & 0xFF)) * t)
+		let bl = Math.round(( a        & 0xFF) + (( b        & 0xFF) - ( a        & 0xFF)) * t)
+		let nowColor = ((r << 16) | (g << 8) | bl) >>> 0
+
+		return WITH_COLOR.invoke(style, $TextColor.fromRgb(nowColor))
+	})
+
 	dreamcoreTypes.forEach((type) => {
 		addItem(`dreamcore_${type}`)
 			.texture(Cmi.loadResource(`item/material/dreamcores/${type}`))
 			.glow(true)
+			.rarity(DREAMCORE_RARITY)
 	})
 
 	// 红石组件
