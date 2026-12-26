@@ -91,10 +91,17 @@ ServerEvents.highPriorityData((event) => {
 			if (fluidIngredient.startsWith("#")) {
 				CreateFluidIngredient.ofTagId(fluidIngredient.replace("#", ""), 1)
 					.getMatchingFluidStacks().forEach((fluid) => {
-						replaceFluidBuckets.push(fluid.getFluid().getBucket().getId())
+						let bucket = fluid.getFluid().getBucket()
+						if (bucket.getId() !== "minecraft:air") {
+							replaceFluidBuckets.push(bucket.getId())
+						}
+						
 					})
 			} else {
-				replaceFluidBuckets.push(Fluid.of(fluidIngredient).getFluid().getBucket().getId())
+				let bucket = Fluid.of(fluidIngredient).getFluid().getBucket()
+				if (bucket.getId() !== "minecraft:air") {
+					replaceFluidBuckets.push(bucket.getId())
+				}
 			}
 		})
 

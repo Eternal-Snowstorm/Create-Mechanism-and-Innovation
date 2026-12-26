@@ -175,4 +175,18 @@ ServerEvents.recipes((event) => {
 		"2x #forge:plates/cast_iron",
 		Fluid.of("tconstruct:molten_steel", 90 * 4)
 	])
+
+	// 组件批量替换
+	event.forEachRecipe({
+		type: "minecraft:smithing_transform",
+		input: "thermal_extra:augment_smithing_upgrade"
+	}, (recipe) => {
+		thermal_extra.component_assembly(
+			recipe.getOriginalRecipeResult(), [
+				Mechanisms.THERMAL.COM,
+				Ingredient.of(recipe.get("base")),
+				Ingredient.of(recipe.get("addition"))
+			]
+		).energy(50000).id(recipe.getId())
+	})
 })

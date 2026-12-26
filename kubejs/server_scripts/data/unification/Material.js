@@ -320,6 +320,7 @@ ServerEvents.highPriorityData((event) => {
 	// 铝
 	new MaterialUnification("aluminum")
 		.replaceIngot("neoecoae:aluminum_ingot")
+		.replacePlate("vintageimprovements:aluminum_sheet")
 		.replaceDust("neoecoae:aluminum_dust")
 		.replaceBlock("neoecoae:aluminum_block")
 		.replaceRawOreBlock("neoecoae:raw_aluminum_block")
