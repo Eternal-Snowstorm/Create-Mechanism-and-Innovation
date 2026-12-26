@@ -37,7 +37,7 @@ ServerEvents.recipes((event) => {
 		"#forge:plates/bronze"
 	]).id("thermal:dynamo_gourmand")
 
-	// 烧冰的
+	// 烧🧊🧊🧊的
 	addComponRecipe(thermal_extra, "thermal_extra:dynamo_frost", [
 		Mechanisms.COIL.COM,
 		Mechanisms.COBALT.COM,
@@ -72,4 +72,14 @@ ServerEvents.recipes((event) => {
 		"#forge:plates/invar",
 		"#forge:storage_blocks/lapis"
 	]).id("thermal:dynamo_disenchantment")
+
+	// 烧矿的
+	addComponRecipe(thermal_extra, "thermal_extra:dynamo_terraceous", [
+		Mechanisms.COIL.COM,
+		Mechanisms.STONE.COM,
+		"cmi:basalz_unit",
+		"#forge:plates/invar",
+		"#forge:plates/soul_infused",
+		"#forge:plates/twinite"
+	]).id("thermal_extra:crafting/dynamo_terraceous")
 })

@@ -1,5 +1,5 @@
 ServerEvents.recipes((event) => {
-	let { kubejs, thermal_extra } = event.getRecipes()
+	let { kubejs } = event.getRecipes()
 
 	// 树脂提取
 	verticalDevice(kubejs, "thermal:device_tree_extractor", "thermal:device_tree_extractor", {
@@ -64,10 +64,36 @@ ServerEvents.recipes((event) => {
 		C: Mechanisms.POTION.COM
 	})
 
-	//蜂箱漏斗
+	// 蜂箱漏斗
 	verticalDevice(kubejs, "thermal:device_hive_extractor", "thermal:device_hive_extractor", {
 		A: Mechanisms.ANDESITE.COM,
 		B: Casing.ANDESITE,
 		C: "minecraft:shears",
 	})
+
+	// 植育土注能机
+	verticalDevice(kubejs, "thermal:device_soil_infuser", "thermal:device_soil_infuser", {
+		A: Mechanisms.NATURE.COM,
+		B: Casing.ANDESITE,
+		C: "thermal:phytogro"
+	})
+
+	// 工匠台
+	verticalDevice(kubejs, "thermal:tinker_bench", "thermal:tinker_bench", {
+		A: Mechanisms.IRON.COM,
+		B: "minecraft:crafting_table",
+		C: "thermal:rf_coil"
+	})
+
+	// 能量灌注机
+	kubejs.shaped("thermal:charge_bench", [
+		"SSS",
+		"OXO",
+		"SBS"
+	], {
+		X: Mechanisms.REDSTONE.COM,
+		O: "#forge:storage_blocks/redstone",
+		B: "#forge:storage_blocks/lead",
+		S: "#forge:plates/electrum"
+	}).id("thermal:charge_bench")
 })

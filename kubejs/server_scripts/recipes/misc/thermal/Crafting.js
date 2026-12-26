@@ -1,5 +1,5 @@
 ServerEvents.recipes((event) => {
-	let { kubejs } = event.getRecipes()
+	let { kubejs, thermal } = event.getRecipes()
 
 	// 炸弹系列
 	kubejs.shaped("4x thermal:explosive_grenade", [
@@ -46,4 +46,24 @@ ServerEvents.recipes((event) => {
 			C: "cmi:trinitrotoluene"
 		}).id(`thermal:${bombname}_grenade_4`)
 	}
+
+	// 通量培育土
+	kubejs.shaped("thermal:phytosoil", [
+		"XXX",
+		"POP",
+		"PPP"
+	], {
+		O: "farmersdelight:rich_soil",
+		P: "thermal:phytogro",
+		X: "#forge:charcoal"
+	}).id("thermal:phytosoil")
+
+	// 生肉?!锭???!!!
+	thermal.press([
+		"thermal_extra:raw_meat_ingot",
+		Fluid.of("cmi:blood", 20)
+	], [
+		"2x #forge:foods/meat/raw",
+		"#tconstruct:casts/multi_use/ingot"
+	]).id("thermal_extra:machine/press/raw_meat_ingot")
 })
