@@ -4,12 +4,12 @@ ServerEvents.recipes((event) => {
 	/**
 	 * 配方构建器
 	 * @param {Object} mechanism
-	 * @param {Internal.Ingredient[]|(Internal.InputFluid_|InputItem_)[]} ingredients
+	 * @param {(Internal.InputFluid_ | InputItem_)[]} ingredients
 	 */
 	function addMechanism(mechanism, ingredients) {
 		/**
 		 * 
-		 * @param {ConcatArray<Internal.Ingredient>[]} part 
+		 * @param {Internal.ItemStack} part 
 		 * @returns 
 		 */
 		function add(part) {

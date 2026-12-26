@@ -287,7 +287,8 @@ ServerEvents.recipes((event) => {
 		"thermal:chiller_ball_cast",
 		"thermal:chiller_ingot_cast",
 		"thermal:chiller_rod_cast",
-		"thermal_extra:crafting/chiller_plate_cast"
+		"thermal_extra:crafting/chiller_plate_cast",
+		"mekmm:advanced_electrolysis_core"
 	])
 
 	let removedMods = [
@@ -345,5 +346,14 @@ ServerEvents.recipes((event) => {
 	event.remove({
 		type: "minecraft:crafting_shaped",
 		output: /^ae2:(?!.*portable)(?!.*spatial).*cell(?!.*workbench$).+$/
+	})
+
+	event.remove({
+		input: "minecraft:fire_charge",
+		or: [{
+			mod: "thermal"
+		}, {
+			mod:"thermal_extra"
+		}]
 	})
 })

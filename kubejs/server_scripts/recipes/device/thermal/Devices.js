@@ -92,7 +92,7 @@ ServerEvents.recipes((event) => {
 		"SBS"
 	], {
 		X: Mechanisms.REDSTONE.COM,
-		O: "#forge:storage_blocks/redstone",
+		O: "thermal:rf_coil",
 		B: "#forge:storage_blocks/lead",
 		S: "#forge:plates/electrum"
 	}).id("thermal:charge_bench")
