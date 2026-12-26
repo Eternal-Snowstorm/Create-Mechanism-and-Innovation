@@ -1042,13 +1042,27 @@
 
 ## Beta 2.5.2
 
+### 新增
+ - 增加植物集成(`mekmm`种植站, `ie`园艺玻璃罩, `thermal`有机灌注机)配方
+ - 扩展 AE P2P 调谐物品
+ - `thermal_extra:raw_meat_ingot` 的利用
+ - `mekmm` 复制机配方
+
 ### 修复
  - 修复了 `神秘的柚子` 的问题
  - 修复了构件在部件装配机内的配方异常
+ - 修复了 `生物能发电机` 吞物品的 bug
 
 ### 修改
  - 更新了一大批Mod
  - 提升了抽屉的造价
+ - `Sophisticated Sorter` mod 改为官方 `Sophisticated Inventory Interactions` mod
+ - 流体统一会顺带流体桶
+ - 部分青铜质铸模的配方
+ - `mekmm:scrap_box` 的配方
+ - 营养注射器配方调低造价
+ - 拆分部分packres内容
 
 ### 删除
- - nolijium
+ - `nolijium` mod
+ - 火焰弹造强化玻璃的配方
