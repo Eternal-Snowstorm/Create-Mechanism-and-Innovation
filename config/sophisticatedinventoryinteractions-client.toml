@@ -47,6 +47,8 @@
 			[client.compatibility.playerSort.exclude]
 				screenClasses = [
 					"com.lowdragmc.*", # LDLib, 按钮显示有 bug
+					"dev.celestiacraft.cmi.*", # 使用 LDLib
+					"cn.dancingsnow.neoecoae.*", # 使用 LDLib
 					"com.jerry.*", # Mekanism: More Machine 包
 					"mekanism.client.gui.machine.*", # Mekanism 机器 GUI 包
 					"mekanism.generators.client.gui.*" # Mekanism: Generator GUI 包
