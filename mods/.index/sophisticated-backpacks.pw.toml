@@ -1,40 +1,28 @@
-filename = 'sophisticatedbackpacks-1.20.1-3.26.27.2293.jar'
+filename = 'sophisticatedbackpacks-1.20.1-3.26.28.2311.jar'
 name = 'Sophisticated Backpacks'
 side = 'both'
 x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'sophisticatedbackpacks-1.20.1-3.26.27.2293.jar'
+x-prismlauncher-version-number = 'sophisticatedbackpacks-1.20.1-3.26.28.2311.jar'
 
 [download]
-hash = '70ec713232d99a9dffccc6a5c827d22facbb3774'
+hash = '1dc2fb35128dac5dd0e9e00bd333b5c543cd89e6'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10219307
+file-id = 10646790
 project-id = 422301
 
 [[x-prismlauncher-dependencies]]
-addonId = '513769'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '238222'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '309927'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
-addonId = '233071'
-type = 'OPTIONAL'
-
-[[x-prismlauncher-dependencies]]
 addonId = '456956'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '513769'
 type = 'OPTIONAL'
 
 [[x-prismlauncher-dependencies]]
@@ -42,5 +30,17 @@ addonId = '618298'
 type = 'REQUIRED'
 
 [[x-prismlauncher-dependencies]]
+addonId = '309927'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
 addonId = '235577'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '233071'
 type = 'OPTIONAL'

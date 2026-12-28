@@ -45,14 +45,7 @@
 				screenClasses = []
 
 			[client.compatibility.playerSort.exclude]
-				screenClasses = [
-					"com.lowdragmc.*", # LDLib, 按钮显示有 bug
-					"dev.celestiacraft.cmi.*", # 使用 LDLib
-					"cn.dancingsnow.neoecoae.*", # 使用 LDLib
-					"com.jerry.*", # Mekanism: More Machine 包
-					"mekanism.client.gui.machine.*", # Mekanism 机器 GUI 包
-					"mekanism.generators.client.gui.*" # Mekanism: Generator GUI 包
-				] # Mekanism 工厂的 GUI 排列很紧, 再放按钮会排版错乱
+				screenClasses = ["com.lowdragmc.*", "dev.celestiacraft.cmi.*", "cn.dancingsnow.neoecoae.*", "com.jerry.*", "mekanism.client.gui.machine.*", "mekanism.generators.client.gui.*"]
 
 		[client.compatibility.slotExclusions]
 			#Lets you leave specific slots out of inventory interactions.

@@ -324,7 +324,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "27AD25974814CBE5"
-				item: "immersiveengineering:biodiesel_bucket"
+				item: "createdieselgenerators:biodiesel_bucket"
 				type: "item"
 			}]
 			x: 2.5d

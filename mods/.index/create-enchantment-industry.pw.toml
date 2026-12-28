@@ -1,20 +1,20 @@
-filename = 'create-enchantment-industry-2.5.4c.jar'
+filename = 'create-enchantment-industry-2.5.5.jar'
 name = 'Create: Enchantment Industry'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Beta'
-x-prismlauncher-version-number = 'Create: Enchantment Industry 2.5.4c for Create 6.0.8-291'
+x-prismlauncher-version-number = 'Create: Enchantment Industry 2.5.5 for Create 6.0.8-291'
 
 [download]
-hash = '3663494edf874184e895a438e400c7372f7734b8'
+hash = '0efa456e62915d5d234cf7a825d6e4dbfe90d4ae'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10568367
+file-id = 10671354
 project-id = 688768
 
 [[x-prismlauncher-dependencies]]

@@ -5,15 +5,6 @@
 	group: "050255AE19A93344"
 	icon: "createdieselgenerators:oil_scanner"
 	id: "1D9532E61D127AFA"
-	images: [{
-		height: 8.333333333333334d
-		image: "#mbtool:mbtool:mbtool_structures/cmi/chemical_reactor.nbt width:200 height:200 align:center fit:false rotation_speed:20.0"
-		quest_enhance_exclude_from_box_selection: false
-		rotation: 0.0d
-		width: 8.333333333333334d
-		x: 23.5d
-		y: 31.5d
-	}]
 	order_index: 4
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]

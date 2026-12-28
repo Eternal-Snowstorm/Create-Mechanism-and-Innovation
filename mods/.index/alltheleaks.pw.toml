@@ -1,18 +1,19 @@
-filename = 'alltheleaks-1.1.6-1.20.1-forge.jar'
+filename = 'alltheleaks-2.1.0-1.20.1-forge.jar'
 name = 'All The Leaks'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = 'alltheleaks-1.1.6+1.20.1-forge.jar'
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'alltheleaks-2.1.0+1.20.1-forge.jar'
 
 [download]
-hash = 'e61dfd54696a2feaa836c14cb4f523b5d227d3d1'
+hash = '8f92de5580ac54ecfb1808338b4fe372abb92799'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 9640602
+file-id = 10671695
 project-id = 1091339

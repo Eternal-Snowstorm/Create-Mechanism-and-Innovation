@@ -663,7 +663,7 @@
 			subtitle: "氢氧燃料"
 			tasks: [{
 				id: "455D5190A37682EA"
-				item: "ad_astra:cryo_fuel_bucket"
+				item: "cmi:hydrogen_oxygen_fuel_bucket"
 				type: "item"
 			}]
 			x: -13.0d

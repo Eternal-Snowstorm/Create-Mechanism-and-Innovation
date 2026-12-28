@@ -1,19 +1,20 @@
-filename = 'CreateDragonsPlus-1.11.9.jar'
+filename = 'CreateDragonsPlus-1.11.10.jar'
 name = 'Create: Dragons Plus'
-side = 'server'
+side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = 'Create: Dragons Plus 1.11.9 for Create 1.20.1-6.0.8'
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'Create: Dragons Plus 1.11.10 for Create 1.20.1-6.0.8'
 
 [download]
-hash = 'cb249347ad15914619a81371b4cfa35f74f575ed'
+hash = 'd30f380500d2d15b66dac7c902887ae9411022c5'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 8937074
+file-id = 10672261
 project-id = 1216624
 
 [[x-prismlauncher-dependencies]]

@@ -1,20 +1,20 @@
-filename = 'bclib-20.0.23.jar'
+filename = 'bclib-20.0.24.jar'
 name = 'BCLib'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Release'
-x-prismlauncher-version-number = 'BCLib-20.0.23 [1.20.1]'
+x-prismlauncher-version-number = 'BCLib-20.0.24 [1.20.1]'
 
 [download]
-hash = 'ef576fe23a449145843c9944e3e1d88f0c80e750'
+hash = 'd89e0c10ebc2e86ed786d07f5d5d922ea4e0cc81'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10306863
+file-id = 10612882
 project-id = 1435106
 
 [[x-prismlauncher-dependencies]]

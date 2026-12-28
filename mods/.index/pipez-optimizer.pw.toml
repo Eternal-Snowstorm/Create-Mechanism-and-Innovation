@@ -1,20 +1,20 @@
-filename = 'pipez_optimizer-1.0.13-1.20.1.jar'
+filename = 'pipez_optimizer-1.0.14-1.20.1.jar'
 name = 'Pipez Optimizer'
 side = 'both'
 x-prismlauncher-loaders = [ 'forge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.20.1' ]
 x-prismlauncher-release-type = 'Alpha'
-x-prismlauncher-version-number = 'pipez_optimizer-1.0.13-1.20.1.jar'
+x-prismlauncher-version-number = 'pipez_optimizer-1.0.14-1.20.1.jar'
 
 [download]
-hash = '34bf66cab815b8322d2a98e0252485d21f3e6f9b'
+hash = 'c66884b36026f6b3bf7bbe2ec14f3102bf4b39b9'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 url = ''
 
 [update.curseforge]
-file-id = 10345467
+file-id = 10648195
 project-id = 1643017
 
 [[x-prismlauncher-dependencies]]
