@@ -6,7 +6,7 @@ e6c9d9c2cd9c52aec6364d87e78924f6165b7998	mods/ae2ct-1.20.1-1.1.1.jar	https://edg
 450f27d4892f9e0b82df135be728acfa437812ba	mods/aeinfinitybooster-forge-2.1.2-mc1.20.1.jar	https://edge.forgecdn.net/files/9483/350/aeinfinitybooster-forge-2.1.2-mc1.20.1.jar	curseforge:559313	
 a1e5c7b7c7eadda4c8e954acbcbaf75a7b500d53	mods/alexscaves-2.0.2.jar	https://edge.forgecdn.net/files/5848/216/alexscaves-2.0.2.jar	curseforge:924854	
 e356847332205b3ea04b4248e965309a00f287cb	mods/ALICompat-forge-1.20.1-1.4.1.jar	https://edge.forgecdn.net/files/10342/131/ALICompat-forge-1.20.1-1.4.1.jar	curseforge:1700110	
-8f92de5580ac54ecfb1808338b4fe372abb92799	mods/alltheleaks-2.1.0-1.20.1-forge.jar	https://edge.forgecdn.net/files/10671/695/alltheleaks-2.1.0-1.20.1-forge.jar	curseforge:1091339	mods/alltheleaks-1.1.6-1.20.1-forge.jar
+8f92de5580ac54ecfb1808338b4fe372abb92799	mods/alltheleaks-2.1.0-1.20.1-forge.jar	https://edge.forgecdn.net/files/10671/695/alltheleaks-2.1.0-1.20.1-forge.jar	curseforge:1091339	
 81919356f84eab14258db98924b66c3c38e372b1	mods/appleskin-forge-mc1.20.1-2.5.1.jar	https://edge.forgecdn.net/files/4770/828/appleskin-forge-mc1.20.1-2.5.1.jar	curseforge:248787	
 1a546af04844677542b6914191783c7de15364fc	mods/ae2wtlib-15.3.3-forge.jar	https://edge.forgecdn.net/files/7251/206/ae2wtlib-15.3.3-forge.jar	curseforge:459929	
 4e81984691e35c729880a11f72deb52dcc74d41f	mods/appliedenergistics2-forge-15.4.12.jar	https://edge.forgecdn.net/files/9357/405/appliedenergistics2-forge-15.4.12.jar	curseforge:223794	
@@ -16,7 +16,7 @@ a52918a500ff421180a1cbd1a0cabee712134ec4	mods/architectury-9.2.14-forge.jar	http
 2acee24454af859988a691f0506271a465f68f7b	mods/athena-forge-1.20.1-3.1.2.jar	https://edge.forgecdn.net/files/5176/879/athena-forge-1.20.1-3.1.2.jar	curseforge:841890	
 76d6b2d0f2a3c9842587ad20666ba419cd8c1efa	mods/AttributeFix-Forge-1.20.1-21.0.5.jar	https://edge.forgecdn.net/files/7612/291/AttributeFix-Forge-1.20.1-21.0.5.jar	curseforge:280510	
 b3f8a6a5823d3b4f2dce19c8aea9373e24bcb443	mods/balm-forge-1.20.1-7.3.44.jar	https://edge.forgecdn.net/files/8969/708/balm-forge-1.20.1-7.3.44.jar	curseforge:531761	
-d89e0c10ebc2e86ed786d07f5d5d922ea4e0cc81	mods/bclib-20.0.24.jar	https://edge.forgecdn.net/files/10612/882/bclib-20.0.24.jar	curseforge:1435106	mods/bclib-20.0.23.jar
+d89e0c10ebc2e86ed786d07f5d5d922ea4e0cc81	mods/bclib-20.0.24.jar	https://edge.forgecdn.net/files/10612/882/bclib-20.0.24.jar	curseforge:1435106	
 a62ed641fe95d9fea041dea8689f5a037aece597	mods/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar	https://edge.forgecdn.net/files/8569/648/BetterAdvancements-Forge-1.20.1-0.6.0.73.jar	curseforge:272515	
 8e4fe2cd85c08c24ab363b47a63d1c872fc3cc1e	mods/betterfpsdist-1.20.1-6.0.jar	https://edge.forgecdn.net/files/5723/247/betterfpsdist-1.20.1-6.0.jar	curseforge:551520	
 7cec406c736997eea5c7be0e88f625d64313e362	mods/biomespy-1.3.3-all.jar	https://edge.forgecdn.net/files/7488/30/biomespy-1.3.3-all.jar	curseforge:1376024	
@@ -27,10 +27,11 @@ b8cc73db430fa6015671492d4332a65a8c2f5cae	mods/catalogue-forge-1.20.1-1.8.0.jar	h
 fb0b1fa96ce28e4be77b38ad95d83c3da7ec8316	mods/citadel-2.6.3-1.20.1.jar	https://edge.forgecdn.net/files/7476/570/citadel-2.6.3-1.20.1.jar	curseforge:331936	
 9649282f21d2c8c5a9b7be819b42a68f16fb4194	mods/cloth-config-11.1.165-forge.jar	https://edge.forgecdn.net/files/10271/108/cloth-config-11.1.165-forge.jar	curseforge:348521	
 97cc669f68dbe812cb77cc3631339334fc28b877	mods/Clumps-forge-1.20.1-12.0.0.4.jar	https://edge.forgecdn.net/files/5278/538/Clumps-forge-1.20.1-12.0.0.4.jar	curseforge:256717	
+11dfe3c31af78ed708caa20a256a95333efaadc6	mods/CMI Core-1.3.2-1.20.1-all.jar	https://edge.forgecdn.net/files/10682/487/CMI%20Core-1.3.2-1.20.1-all.jar	curseforge:1349729	
 6f7c0056fece31bf393df450d79482810ed444af	mods/cofh_core-1.20.1-11.0.2.56.jar	https://edge.forgecdn.net/files/5374/122/cofh_core-1.20.1-11.0.2.56.jar	curseforge:69162	
 386458190144b431ac0a7151785bb639cdff2a62	mods/colorwheel_patcher-forge-1.0.5+mc1.20.1.jar	https://edge.forgecdn.net/files/7924/940/colorwheel_patcher-forge-1.0.5%2Bmc1.20.1.jar	curseforge:1285475	
 193a56b83ae4b8edb06443018d9f8c8fabc90f39	mods/colorwheel-forge-1.3.3-mc1.20.1.jar	https://edge.forgecdn.net/files/10058/295/colorwheel-forge-1.3.3-mc1.20.1.jar	curseforge:1254143	
-db15db89032355d87ea0f17ca92b71a8f430357f	mods/compressedengineering-1.5.1.jar	https://edge.forgecdn.net/files/10680/594/compressedengineering-1.5.1.jar	curseforge:1052457	mods/compressedengineering-1.5.0.jar
+db15db89032355d87ea0f17ca92b71a8f430357f	mods/compressedengineering-1.5.1.jar	https://edge.forgecdn.net/files/10680/594/compressedengineering-1.5.1.jar	curseforge:1052457	
 065c2d287a52f52fc8d33d780192325ee6f4b6ae	mods/configured-forge-1.20.1-2.2.3.jar	https://edge.forgecdn.net/files/5180/900/configured-forge-1.20.1-2.2.3.jar	curseforge:457570	
 80bd5223cd8984dc1038cb9f2d1cb6b97f31998a	mods/constructionwand-1.20.1-2.11.jar	https://edge.forgecdn.net/files/4684/54/constructionwand-1.20.1-2.11.jar	curseforge:399558	
 f6d3cdd3ec68c5590cf5b2e89c38dbf031824bfd	mods/Controlling-forge-1.20.1-12.0.2.jar	https://edge.forgecdn.net/files/4646/682/Controlling-forge-1.20.1-12.0.2.jar	curseforge:250398	
@@ -45,8 +46,8 @@ c19280d8433f6b855ab2ca4160fd991dde218df8	mods/createcoolingfan-forge-1.20.1-1.4.
 7e53ac63efea1856b19db45529c9b27df35499b3	mods/create_cyber_goggles-forge-1.20.1-8.1.0.jar	https://edge.forgecdn.net/files/10082/283/create_cyber_goggles-forge-1.20.1-8.1.0.jar	curseforge:1233804	
 54c8ad5686b846310bca9e69982a455e668dede3	mods/createdeco-2.0.3-1.20.1-forge.jar	https://edge.forgecdn.net/files/6373/226/createdeco-2.0.3-1.20.1-forge.jar	curseforge:509285	
 416ea3d5c1190246369bbcfa32e5e86597402264	mods/createdieselgenerators-1.20.1-1.3.12.jar	https://edge.forgecdn.net/files/7932/785/createdieselgenerators-1.20.1-1.3.12.jar	curseforge:869316	
-d30f380500d2d15b66dac7c902887ae9411022c5	mods/CreateDragonsPlus-1.11.10.jar	https://edge.forgecdn.net/files/10672/261/CreateDragonsPlus-1.11.10.jar	curseforge:1216624	mods/CreateDragonsPlus-1.11.9.jar
-0efa456e62915d5d234cf7a825d6e4dbfe90d4ae	mods/create-enchantment-industry-2.5.5.jar	https://edge.forgecdn.net/files/10671/354/create-enchantment-industry-2.5.5.jar	curseforge:688768	mods/create-enchantment-industry-2.5.4c.jar
+d30f380500d2d15b66dac7c902887ae9411022c5	mods/CreateDragonsPlus-1.11.10.jar	https://edge.forgecdn.net/files/10672/261/CreateDragonsPlus-1.11.10.jar	curseforge:1216624	
+0efa456e62915d5d234cf7a825d6e4dbfe90d4ae	mods/create-enchantment-industry-2.5.5.jar	https://edge.forgecdn.net/files/10671/354/create-enchantment-industry-2.5.5.jar	curseforge:688768	
 6af03df385f8bb14dd01b862615c5febdff7e6dc	mods/fluidlogistics-1.3.3-mc1.20.1.jar	https://edge.forgecdn.net/files/9712/725/fluidlogistics-1.3.3-mc1.20.1.jar	curseforge:1475079	
 ffa0b23f8259d5871ce3b0e4e36d3a9d2e6926ab	mods/creategearsandtavern-1.2.0-1.20.1.jar	https://edge.forgecdn.net/files/9625/448/creategearsandtavern-1.2.0-1.20.1.jar	curseforge:1504275	
 ac742b60469a081a44a13c8ecb64cc1a2d871f6d	mods/interlocked-1.2.jar	https://edge.forgecdn.net/files/9865/17/interlocked-1.2.jar	curseforge:1600362	
@@ -98,7 +99,7 @@ a50de2b05daa2481ca7886e4425b2c66c3946b8c	mods/GoProne-forge-1.20.1-3.1.1.jar	htt
 9526c49043b9f72997759869f2ad146d83b619fb	mods/hotai-1.0.jar	https://edge.forgecdn.net/files/5071/575/hotai-1.0.jar	curseforge:969060	
 0ecb34035d2554c1d0d27b566781804db88b69f6	mods/hpslib-1.20.1-forge-1.12.0.jar	https://edge.forgecdn.net/files/10591/2/hpslib-1.20.1-forge-1.12.0.jar	curseforge:1852767	
 d551ff55814cfb01403b812459ee5a02b020d87b	mods/Iceberg-1.20.1-forge-1.1.25.jar	https://edge.forgecdn.net/files/5838/149/Iceberg-1.20.1-forge-1.1.25.jar	curseforge:520110	
-bbf42d444ad862885e86adbe7369043faf24a5a1	mods/ImmediatelyFast-Forge-1.5.7-1.20.4.jar	https://edge.forgecdn.net/files/10664/762/ImmediatelyFast-Forge-1.5.7-1.20.4.jar	curseforge:686911	mods/ImmediatelyFast-Forge-1.5.6-1.20.4.jar
+bbf42d444ad862885e86adbe7369043faf24a5a1	mods/ImmediatelyFast-Forge-1.5.7-1.20.4.jar	https://edge.forgecdn.net/files/10664/762/ImmediatelyFast-Forge-1.5.7-1.20.4.jar	curseforge:686911	
 dceb59fc5dbfa30625bfa56256480708e0c58419	mods/immersive_aircraft-1.5.0+1.20.1-forge.jar	https://edge.forgecdn.net/files/8865/821/immersive_aircraft-1.5.0%2B1.20.1-forge.jar	curseforge:666014	
 b6e403e0e5be1802268be366ad1a7791f07fb793	mods/ImmersiveEngineering-1.20.1-10.2.0-183.jar	https://edge.forgecdn.net/files/6206/989/ImmersiveEngineering-1.20.1-10.2.0-183.jar	curseforge:231951	
 9ab4d09b1a3deecfa7999f5422a36f3bcb8f5d7a	mods/immersivefixes-1.10.0.jar	https://edge.forgecdn.net/files/10394/80/immersivefixes-1.10.0.jar	curseforge:1326199	
@@ -118,7 +119,7 @@ b937806f542099faf1b8df9b88ab425158a55183	mods/jei-1.20.1-forge-15.75.0.244.jar	h
 a2d05f0e70ac59ea44f44642f94c0f99f4e80417	mods/jupiter-2.3.7-1.20.1-forge.jar	https://edge.forgecdn.net/files/7738/299/jupiter-2.3.7-1.20.1-forge.jar	curseforge:1072905	
 bca8ba5fbded64af23bd843331c7cf0f6740df59	mods/jecharacters-1.20.1-forge-5.1.0.jar	https://edge.forgecdn.net/files/10433/608/jecharacters-1.20.1-forge-5.1.0.jar	curseforge:250702	
 eb5feb59870574c6f65a3f5a29c8c7a3b187b63e	mods/kaleidoscopecookery_automation-1.0.1.jar	https://edge.forgecdn.net/files/7685/895/kaleidoscopecookery_automation-1.0.1.jar	curseforge:1467064	
-84f26856ecfe451247b3ae5173aed1cbb7f1b462	mods/kaleidoscopecookery-1.8.0-forge-mc1.20.1.jar	https://edge.forgecdn.net/files/10597/287/kaleidoscopecookery-1.8.0-forge-mc1.20.1.jar	curseforge:1309203	mods/kaleidoscopecookery-1.7.0-forge-mc1.20.1.jar
+84f26856ecfe451247b3ae5173aed1cbb7f1b462	mods/kaleidoscopecookery-1.8.0-forge-mc1.20.1.jar	https://edge.forgecdn.net/files/10597/287/kaleidoscopecookery-1.8.0-forge-mc1.20.1.jar	curseforge:1309203	
 4998ecd33f97f11dbec4d256fa424502de553aa8	mods/kaleidoscope_end-1.0.14-forge+mc1.20.1.jar	https://edge.forgecdn.net/files/8323/717/kaleidoscope_end-1.0.14-forge%2Bmc1.20.1.jar	curseforge:1456076	
 ad07ae00e6a1d9270fda145fb72c3fb87fc80473	mods/kaleidoscope_nether-1.1.8-forge+mc1.20.1.jar	https://edge.forgecdn.net/files/8252/557/kaleidoscope_nether-1.1.8-forge%2Bmc1.20.1.jar	curseforge:1417862	
 2e8f6370fb4acae9796705b6e84716c4a398b9c5	mods/kaleidoscopetavern-1.2.0-forge+mc1.20.1.jar	https://edge.forgecdn.net/files/8350/841/kaleidoscopetavern-1.2.0-forge%2Bmc1.20.1.jar	curseforge:1475175	
@@ -151,7 +152,7 @@ e41e9c7399c6ea24e3766f7c9f33f6e0711e2783	mods/mezz_config-1.20.1-forge-0.7.6.jar
 564a52516ffb30e14dd13cf51ad879722b1a0cac	mods/mezz_config_gui-1.20.1-forge-mc1.20.1-0.7.2.jar	https://edge.forgecdn.net/files/9715/338/mezz_config_gui-1.20.1-forge-mc1.20.1-0.7.2.jar	curseforge:1700987	
 5bdda0781bf9dfb5f992a7aa2bee64d5d3fe0b84	mods/modelfix-1.15.jar	https://edge.forgecdn.net/files/5200/949/modelfix-1.15.jar	curseforge:676136	
 fcebe51e3c2ca34793f9b132fa05b5494ffc76a4	mods/ModernUI-Forge-1.20.1-3.12.0.1-universal.jar	https://edge.forgecdn.net/files/6956/345/ModernUI-Forge-1.20.1-3.12.0.1-universal.jar	curseforge:352491	
-aab1c2f3d4b67c8ac28690550038130d65001f13	mods/modernfix-forge-5.29.2-mc1.20.1.jar	https://edge.forgecdn.net/files/10637/104/modernfix-forge-5.29.2-mc1.20.1.jar	curseforge:790626	mods/modernfix-forge-5.29.1-mc1.20.1.jar
+aab1c2f3d4b67c8ac28690550038130d65001f13	mods/modernfix-forge-5.29.2-mc1.20.1.jar	https://edge.forgecdn.net/files/10637/104/modernfix-forge-5.29.2-mc1.20.1.jar	curseforge:790626	
 31f9486bebffd731966227c526d7363f27ba5c8f	mods/moreburners-1.20.1-0.3.5.jar	https://edge.forgecdn.net/files/7395/216/moreburners-1.20.1-0.3.5.jar	curseforge:1111030	
 d751153e722a4e014691c83f39f5b07c6ec5333c	mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar	https://edge.forgecdn.net/files/5338/457/MouseTweaks-forge-mc1.20.1-2.25.1.jar	curseforge:60089	
 f353c3f44dbc80703957bda75fc854204ff52ddc	mods/MultiBuilderTool-1.20.1-1.0.35.jar	https://edge.forgecdn.net/files/10497/142/MultiBuilderTool-1.20.1-1.0.35.jar	curseforge:827020	
@@ -159,7 +160,7 @@ b065ae0efa569626ef2b29d5a2bf7f6aa0ddba38	mods/multiblocked2-1.20.1-1.0.40.jar	ht
 661313382f1764e14df775b0061050d946699de6	mods/MyNethersDelight-1.20.1-1.10.4-backport.1.jar	https://edge.forgecdn.net/files/8636/385/MyNethersDelight-1.20.1-1.10.4-backport.1.jar	curseforge:1003673	
 a8589de59cdd8fed9c29610e624063a2990e422b	mods/NaturesCompass-1.20.1-1.12.0-forge.jar	https://edge.forgecdn.net/files/7892/948/NaturesCompass-1.20.1-1.12.0-forge.jar	curseforge:252848	
 34be10f0cb83fcfe69a439aca8be4b94af9d9395	mods/nbt_exporter-1.0.4.jar	https://edge.forgecdn.net/files/9968/458/nbt_exporter-1.0.4.jar	curseforge:1566447	
-dc4c7544c24246b3dd8acbe48db5cffc228d0b15	mods/neoecoae-20.5.13.jar	https://edge.forgecdn.net/files/10617/545/neoecoae-20.5.13.jar	curseforge:1460639	mods/neoecoae-20.5.12.jar
+dc4c7544c24246b3dd8acbe48db5cffc228d0b15	mods/neoecoae-20.5.13.jar	https://edge.forgecdn.net/files/10617/545/neoecoae-20.5.13.jar	curseforge:1460639	
 b110e4590177475dcde70dd9dafd5257116ad9f8	mods/netherportalfix-forge-1.20-13.0.1.jar	https://edge.forgecdn.net/files/4939/735/netherportalfix-forge-1.20-13.0.1.jar	curseforge:241160	
 34130d62dac472eae1357a1f0d64867a19fd3402	mods/noisiumed-forge-3.0.6+mc1.20-1.20.1.jar	https://edge.forgecdn.net/files/8475/241/noisiumed-forge-3.0.6%2Bmc1.20-1.20.1.jar	curseforge:1430156	
 5d786730c1aee28751d480d497ce893cdff0bb87	mods/notenoughcrashes-4.4.9+1.20.1-forge.jar	https://edge.forgecdn.net/files/6598/273/notenoughcrashes-4.4.9%2B1.20.1-forge.jar	curseforge:442354	
@@ -173,7 +174,7 @@ c37f01f9fd000a21fdb280a596ccb40ba475b86c	mods/OneEnoughItem-forge-1.20.1-1.0.10.
 7616deeb511132de1c071a47bd6811b8e7a8d7e0	mods/Paintings-forge-1.20.1-11.0.0.2.jar	https://edge.forgecdn.net/files/5196/35/Paintings-forge-1.20.1-11.0.0.2.jar	curseforge:252042	
 d4614507d6e4c7cb464bba5eca891978272062ef	mods/Patchouli-1.20.1-85-FORGE.jar	https://edge.forgecdn.net/files/7731/17/Patchouli-1.20.1-85-FORGE.jar	curseforge:306770	
 a3a7008e07a27b3c831af7e4c82fbbc10a4da328	mods/Paxi-1.20-Forge-4.0.jar	https://edge.forgecdn.net/files/4749/994/Paxi-1.20-Forge-4.0.jar	curseforge:515708	
-c66884b36026f6b3bf7bbe2ec14f3102bf4b39b9	mods/pipez_optimizer-1.0.14-1.20.1.jar	https://edge.forgecdn.net/files/10648/195/pipez_optimizer-1.0.14-1.20.1.jar	curseforge:1643017	mods/pipez_optimizer-1.0.13-1.20.1.jar
+c66884b36026f6b3bf7bbe2ec14f3102bf4b39b9	mods/pipez_optimizer-1.0.14-1.20.1.jar	https://edge.forgecdn.net/files/10648/195/pipez_optimizer-1.0.14-1.20.1.jar	curseforge:1643017	
 1c32e2fff406f1e8ee6b0689eca257f6bc28e4c7	mods/pipez-forge-1.20.1-1.2.26.jar	https://edge.forgecdn.net/files/6945/379/pipez-forge-1.20.1-1.2.26.jar	curseforge:443900	
 e85f53de2e582a79ce25ff1df1e7b5b5fc08440f	mods/Placebo-1.20.1-8.6.3.jar	https://edge.forgecdn.net/files/6274/231/Placebo-1.20.1-8.6.3.jar	curseforge:283644	
 16808f94a41d45d8e986b4e4ea6b02ba57fa058a	mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar	https://edge.forgecdn.net/files/4587/214/player-animation-lib-forge-1.0.2-rc1%2B1.20.jar	curseforge:658587	
@@ -195,15 +196,15 @@ ed5a23ec30c90fd06b3f1d8140614028e1fafaee	mods/Searchables-forge-1.20.1-1.0.3.jar
 e963794076d2799db02eb91c4d61278ae8d4f179	mods/OctoLib-FORGE-0.5.0.2-1.20.1.jar	https://edge.forgecdn.net/files/9588/804/OctoLib-FORGE-0.5.0.2-1.20.1.jar	curseforge:916747	
 c6a8b553bc95a39b16af4d272c8afccf6df55d70	mods/smartercontraptionstorage-1.20.1-6.0.0-1.4.5.jar	https://edge.forgecdn.net/files/7383/922/smartercontraptionstorage-1.20.1-6.0.0-1.4.5.jar	curseforge:1050582	
 3fd79132dba444bd109b5de4ad75dee06a48e130	mods/smoothboot(reloaded)-mc1.20.1-0.0.4.jar	https://edge.forgecdn.net/files/5016/280/smoothboot%28reloaded%29-mc1.20.1-0.0.4.jar	curseforge:633412	
-1dc2fb35128dac5dd0e9e00bd333b5c543cd89e6	mods/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar	https://edge.forgecdn.net/files/10646/790/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar	curseforge:422301	mods/sophisticatedbackpacks-1.20.1-3.26.27.2293.jar
-9f974171b0c72780990e29bf295ac4fcca24a1b2	mods/sophisticatedcore-1.20.1-1.5.53.2562.jar	https://edge.forgecdn.net/files/10659/162/sophisticatedcore-1.20.1-1.5.53.2562.jar	curseforge:618298	mods/sophisticatedcore-1.20.1-1.5.50.2543.jar
+1dc2fb35128dac5dd0e9e00bd333b5c543cd89e6	mods/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar	https://edge.forgecdn.net/files/10646/790/sophisticatedbackpacks-1.20.1-3.26.28.2311.jar	curseforge:422301	
+9f974171b0c72780990e29bf295ac4fcca24a1b2	mods/sophisticatedcore-1.20.1-1.5.53.2562.jar	https://edge.forgecdn.net/files/10659/162/sophisticatedcore-1.20.1-1.5.53.2562.jar	curseforge:618298	
 b67df29fbeb6620ca8827ac4ade4f3cfe6c42262	mods/sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar	https://edge.forgecdn.net/files/9651/728/sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar	curseforge:1491239	
 231fb325368c0660954f47bfb03493f5246fa4d1	mods/spark-1.10.53-forge.jar	https://edge.forgecdn.net/files/4738/952/spark-1.10.53-forge.jar	curseforge:361579	
 f7fa1fd0c633b10f98d7f0f97766b95aac1a2dc0	mods/solcarrot-1.20.1-1.15.1.jar	https://edge.forgecdn.net/files/4888/575/solcarrot-1.20.1-1.15.1.jar	curseforge:277616	
 0394d6b62e7e3032c3256ccca9d4ac3c42cf8db8	mods/Steam-Letters-2.1.8-1.20.1-forge.jar	https://edge.forgecdn.net/files/10187/787/Steam-Letters-2.1.8-1.20.1-forge.jar	curseforge:1650746	
 40ececea4c693b135162814d7af85a822a944522	mods/Storage Tweaks-1.1.jar	https://edge.forgecdn.net/files/10356/667/Storage%20Tweaks-1.1.jar	curseforge:1593079	
 5bb8014fa7fd0c48d6284aa7a6dbce5f1ff43d4c	mods/supermartijn642configlib-1.1.8.1-forge-mc1.20.1.jar	https://edge.forgecdn.net/files/10553/171/supermartijn642configlib-1.1.8.1-forge-mc1.20.1.jar	curseforge:438332	
-3cd6b1e982a36867a08bcb6655c62b8ae9aa91b4	mods/supermartijn642corelib-1.1.30-forge-mc1.20.1.jar	https://edge.forgecdn.net/files/10612/85/supermartijn642corelib-1.1.30-forge-mc1.20.1.jar	curseforge:454372	mods/supermartijn642corelib-1.1.29-forge-mc1.20.1.jar
+3cd6b1e982a36867a08bcb6655c62b8ae9aa91b4	mods/supermartijn642corelib-1.1.30-forge-mc1.20.1.jar	https://edge.forgecdn.net/files/10612/85/supermartijn642corelib-1.1.30-forge-mc1.20.1.jar	curseforge:454372	
 ec567d383778b35f8f5c85f0bc55ecf389682336	mods/tconstruct_js-1.0.6.jar	https://edge.forgecdn.net/files/8352/452/tconstruct_js-1.0.6.jar	curseforge:1210790	
 719999a5c4172ac4e59ae43f0c33132e9fd7c570	mods/thermalconstruct-1.20.1-0.0.5.jar	https://edge.forgecdn.net/files/8902/176/thermalconstruct-1.20.1-0.0.5.jar	curseforge:1280482	
 1973b5142aedca44aefa66d2406643e7d00205c7	mods/thermal_cultivation-1.20.1-11.0.1.24.jar	https://edge.forgecdn.net/files/5372/746/thermal_cultivation-1.20.1-11.0.1.24.jar	curseforge:271835	
