@@ -328,6 +328,10 @@ StartupEvents.registry("item", (event) => {
 	// 霜原芽
 	addMaterial("glacian_sprout")
 
+	// 260
+	// 幽匿碎块
+	addMaterial("sculk_chunk")
+
 	/**
 	 * 
 	 * @param {string} type 
