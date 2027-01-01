@@ -32,7 +32,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	addFluidLang("fluid_nitroglycerine", "液态硝化甘油")
 	addFluidLang("crystal_catalyt", "晶体催生剂")
 	addFluidLang("sludge_suspension", "淤泥悬浊液")
-	addFluidLang("photosyn_fluid", "光合反应液")
+	// addFluidLang("photosyn_fluid", "光合反应液")
 	addFluidLang("radon", "液态氡")
 	addFluidLang("mercury", "液态汞")
 	addFluidLang("light_olefin", "轻烯烃")

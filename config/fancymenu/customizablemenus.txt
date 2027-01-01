@@ -69,3 +69,6 @@ com.mrcrayfish.catalogue.client.screen.CatalogueModListScreen {
 net.minecraft.client.gui.screens.worldselection.SelectWorldScreen {
 }
 
+net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen {
+}
+

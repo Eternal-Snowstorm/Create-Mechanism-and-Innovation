@@ -332,6 +332,38 @@ StartupEvents.registry("item", (event) => {
 	// 幽匿碎块
 	addMaterial("sculk_chunk")
 
+	// 植物碎块
+	addMaterial("weeping_vines_chunk")
+	addMaterial("twisting_vines_chunk")
+	addMaterial("nether_wart_chunk")
+		// sugarcane_fiber
+	addMaterial("beetroot_chunk")
+	addMaterial("carrot_chunk")
+	addMaterial("potato_chunk")
+		// wheat_flour
+	addMaterial("cornflower_chunk")
+	addMaterial("blue_orchid_chunk")
+		// sawdust
+	addMaterial("moss_chunk")
+	addMaterial("brown_mushroom_chunk")
+	addMaterial("red_mushroom_chunk")
+
+	// 富矿植物碎块
+	addMaterial("enriched_weeping_vines_chunk")
+	addMaterial("enriched_twisting_vines_chunk")
+	addMaterial("enriched_nether_wart_chunk")
+	addMaterial("enriched_sugarcane_fiber")
+	addMaterial("enriched_beetroot_chunk")
+	addMaterial("enriched_carrot_chunk")
+	addMaterial("enriched_potato_chunk")
+	addItem("enriched_wheat_flour")
+	addMaterial("enriched_cornflower_chunk")
+	addMaterial("enriched_blue_orchid_chunk")
+	addMaterial("enriched_sawdust")
+	addMaterial("enriched_moss_chunk")
+	addMaterial("enriched_brown_mushroom_chunk")
+	addMaterial("enriched_red_mushroom_chunk")
+
 	/**
 	 * 
 	 * @param {string} type 
