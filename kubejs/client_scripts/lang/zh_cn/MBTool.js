@@ -5,6 +5,7 @@ ClientEvents.lang("zh_cn", (event) => {
 	addCmiLang("water_well", "水井")
 	addCmiLang("eden_portal", "伊甸传送门")
 	addCmiLang("_electrolyzer", "三相电解机")
+	addCmiLang("_chemical_reactor", "化学反应釜")
 
 	// IE
 	addIELang("alloy_smelter", "合金窑")
